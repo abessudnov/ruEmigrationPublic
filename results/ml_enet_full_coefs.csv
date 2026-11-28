@@ -1,0 +1,80 @@
+term,coef,variable,block,subgroup,label,selection_freq
+fQ8526-30 hours,0.8838257289532556,fQ85,B4,time_use,"Doing homework, reading compulsory literature",0.988
+"bQ64_330.Waiter, barman",0.7409828763797309,bQ64_3,B3,aspirations_expectations,"Q64_1Whom are you going to be (work)?/ 30.Waiter, barman",0.944
+aS9_5Two,0.517371415144942,aS9_5,B1,home_possessions,s9_5Number of bathrooms,0.974
+cQ76_1_49Other universities of St. Petersburg,0.5171248047659368,cQ76_1_49,B3,higher_education,Option 2.Educational institution/Other universities of St. Petersburg,0.964
+hQ16at an advanced level (I can read and communicate on everyday and professional topics without any difficulties),0.5116431068169142,hQ16,B4,education_status,English proficiency level,1
+fQ38Required on most classes,0.5037404379297283,fQ38,B4,education_experience,Are you allowed to use notebook during lessons in your educational institution?,0.986
+"iQ28_59660.Assistant of director or head (of the department, for example)",0.47514940133389677,iQ28_59,B4,occupation,"Your profession and position at work / 660.Assistant of director or head (of the department, for example)",0.906
+Corrected_iQ1(rare),0.44563458939827283,Corrected_iQ1,B4,higher_education,"Do you study anywhere now? If study, then in what type of educational institution?",0.802
+jQ89to another country,0.40346015729238804,jQ89,B4,migration_intentions,"Ready to move somewhere for the sake of a more interesting or profitable job, success in career or any other sphere of life? Where would you rather move?",1
+fQ62More than five,0.3951858685705164,fQ62,B4,employment,How many jobs did you have (including current job)?,0.984
+"Corrected_kQ60_mergedfitness, sports",0.36059379747942194,Corrected_kQ60_merged,B4,job_characteristics,"Industry of employer, 2021",0.544
+kQ31_18to engage with a psychologist / psychotherapist,0.3122784449468903,kQ31_18,B4,leisure_culture,What have you had to do over the past year / engage with a psychologist,1
+"kQ31_12take online courses (Coursera, Stepic, ""Open Education"", etc.)",0.3011619684825238,kQ31_12,B4,leisure_culture,What have you had to do over the past year / take online courses,1
+fQ66_1Irregular job,0.2996641783336706,fQ66_1,B4,job_characteristics,Is it a full- or part-time job?,1
+iQ68_6Credit card opened by you (possible to take a loan with it),0.28741821499797654,iQ68_6,B4,income_adult,What financial services do you use now? / Credit card opened by you (possible to take a loan with it),0.996
+bQ49_27340.Other higher education institutions of Saint-Petersburg,0.26206883066207515,bQ49_27,B3,aspirations_expectations,Q49_27 I'm planning to enter/ 340.Other higher education institutions of Saint-Petersburg,0.898
+"bQ54_11_110.Computer technology, programming",0.2560380740749469,bQ54_11_1,B3,aspirations_expectations,"Q54_11_1.Field of future major/ 10.Computer technology, programming",0.822
+Corrected_jQ31_3I started working remotely,0.24998109155693035,Corrected_jQ31_3,B4,employment,Has COVID affected your main job? / I started working remotely,0.996
+metro_wave10other,-0.2420711547862362,metro_wave10,B4,residence,"Lives in Moscow / St Petersburg / elsewhere, 2021",0.998
+hQ15_5private tutoring,0.23317178694155105,hQ15_5,B4,adult_training,Have you studied at any courses in the last year? / private tutoring,0.81
+"kQ31_7go to museums, on excursions",0.22310649500981358,kQ31_7,B4,leisure_culture,"What have you had to do over the past year / go to museums, on excursions",1
+PROPMA5A0.286,0.2215337924258157,PROPMA5A,B3,teacher_characteristics,Proportion of math teachers with ISCED 5A (math major),0.822
+cQ86Master’s degree,0.21208619270135784,cQ86,B3,aspirations_expectations,Maximum level of educations that you parents want you to get,0.954
+bQ81Several times a week,0.20626449224069093,bQ81,B1,family_relations,Q81How often do you argue with (step)mother?,0.912
+jQ37_corrected_codedtourism and hospitality,0.2001502703072177,jQ37_corrected_coded,B4,job_characteristics,"Industry of employer, 2020",0.788
+hQ38_39490.Programmer,0.19780974044030977,hQ38_39,B4,occupation,Your profession and position at work / 490.Programmer,0.822
+ST27Q05Two,0.17793762297006663,ST27Q05,B1,home_possessions,How many - rooms bath or shower,0.83
+GQ832.,0.1708793837327784,GQ83,B4,personality,"I consider myself a sympathetic person, heartfelt.",0.704
+SC34Q15More than once a week,0.16987321744382658,SC34Q15,B3,school_characteristics,School Leadership - Goal-oriented curriculum,0.76
+"GQ8_5Information technology specialist, IT technologies",0.16123684266137223,GQ8_5,B4,higher_education,"Specialty (training direction / profession) / 50. Information technology specialist, IT technologies",0.794
+GQ51_16proximity to power,0.15867778020727724,GQ51_16,B4,attitudes_values,What is most important for you when choosing a job?/ proximity to power,0.606
+kQ129to another country,0.15253641154769668,kQ129,B4,migration_intentions,"Willingness to move for the sake of a more interesting / profitable job, success in career or any other sphere of life",0.968
+kQ106_12_open_othersomeone else,0.1492086184376727,kQ106_12_open_other,B4,housing,Whom do you live with / someone else,0.586
+aS10201-500 books,0.14582868095692203,aS10,B1,home_possessions,s10Number of books at home,0.862
+BSBG13CA FEW TIMES A YEAR,0.14220489955361462,BSBG13C,B3,peers_climate,GEN\HOW OFTEN\SPREADING LIES ABOUT ME,0.96
+metro_jQ48St Petersburg,0.13034410266955443,metro_jQ48,B4,residence,Where do you live now? Region (Moscow / St Petersburg / other),0.792
+isco1_wave102,0.12874717601749283,isco1_wave10,B4,occupation,"Occupation, ISCO-08 major group, 2021",0.962
+father_eduDont have higher education,-0.12587008053366408,father_edu,B1,parental_education,"Dads higher education based on NP, PISA, TIMSS (in that order)",0.952
+aQ28_152 Disagree,0.12467973067677257,aQ28_15,B3,self_concept,q28_15I am persistent in work,0.694
+aS7More than 80 thousand roubles,0.11429626694453844,aS7,B1,family_income_living,s7 Appx. level of the monthly family income,0.656
+GQ9121 -25 hours,0.11219608879382585,GQ91,B4,time_use,Hobbies (including attending courses related to creative development).,0.55
+iQ72to another country,0.10333007422050776,iQ72,B4,migration_intentions,"Are you ready to move somewhere for the sake of an more interesting / profitable job, success in career or any other sphere of life? If so, where would you rather move?",0.922
+fQ94_1Russian print mass-media (online versions),0.1004595774048873,fQ94_1,B4,internet_media,Which sources of information do you use to learn about news in your country and abroad? (1),0.786
+"kQ31_9listen, watch scientific and educational programs",0.09472694034485771,kQ31_9,B4,leisure_culture,"What have you had to do over the past year / listen, watch educational programs",0.87
+iQ20I work part time,0.09461296771878151,iQ20,B4,employment,Do you work now (including paid part-time work)?,0.72
+"cQ101_3sent my works to the contest (artistic, scientific, etc..).",0.08534786283398312,cQ101_3,B3,olympiads,What from mentioned happened with you for past 2 years? / sent my works to contests,0.752
+GQ103_10move to another city / to another country,0.07973640516263913,GQ103_10,B4,migration_intentions,What are you striving for in life? / move to another city / to another country,0.782
+"GQ26_2has started a massive open online course, but has not completed it",0.07737864953817407,GQ26_2,B4,higher_education,"What of the following did you do in the last academic year (2016/2017)? / started (a) open online course, but did not complete it (a)",0.652
+metro_fQ71_codedSt Petersburg,0.07664911615124796,metro_fQ71_coded,B4,residence,Region of residency (coded) (Moscow / St Petersburg / other),0.656
+eQ61I work on irregular basis,0.07038663297131391,eQ61,B4,employment,Do you work now? Is it a full- or part-time job?,0.636
+bQ32_8Other,0.06688209468969912,bQ32_8,B3,tutoring,Q32_8Do you have lessons with a tutor? / In other subject,0.72
+"Corrected_kQ60_mergedmass media, marketing, advertising, PR",0.06632626726497583,Corrected_kQ60_merged,B4,job_characteristics,"Industry of employer, 2021",0.544
+cQ52_5Friends did not study in foreign universities,0.06444395009209115,cQ52_5,B3,migration_intentions,Where did you get information on foreign educational institutions?  Friends did not study in foreign universities,0.668
+eQ53I've just entered and haven't studied yet,0.05710232718717541,eQ53,B4,study_performance,what marks did you get for exams in 2014-2015 study year?,0.514
+GQ12_coded other,0.05275745657265319,GQ12_coded,B4,higher_education,"Do you study anywhere else besides the main place of study? If so, on what program do you study?",0.576
+"iQ31I work informally, without a contract",0.05132118985015308,iQ31,B4,occupation,What is your position at this job?,0.494
+ST27Q02Three or more,0.03908868200995,ST27Q02,B1,home_possessions,How many - televisions,0.624
+eQ_as_vo_2Studies now (full time),0.036941053289645226,eQ_as_vo_2,B4,higher_education,Academic status (higher education: intra- or extramurral),0.592
+"cQ14yes, it sometimes happens",0.02899377123789667,cQ14,B3,academic_behaviour,Do you copy answers from books with solved test or the Internet?,0.452
+hQ69to another country,0.027595715192778952,hQ69,B4,migration_intentions,Are you ready to move somewhere for the sake of an interesting / more profitable job ? Where?,0.634
+BSBG11AONCE OR TWICE A WEEK,0.022905398823448733,BSBG11A,B1,parental_involvement,GEN\HOW OFTEN\HOME\PARENTS ASK LEARNING,0.446
+"Corrected_jQ18_7listen to, watch webinars, online lectures, master classes related to my work",0.019932383224624928,Corrected_jQ18_7,B4,self_education,"Activities you were engaged in for last 6 months / listen to, watch webinars, online lectures, master classes related to my work",0.512
+kQ113definitely yes,0.014431494619751793,kQ113,B4,attitudes_values,"The time for trying new things, experimenting,  learning about yourself and the world?",0.392
+TCFOCST-0.0393,-0.012089661279648216,TCFOCST,B3,teacher_characteristics,Teacher focus,0.358
+jQ37_corrected_codedinformation technologies,0.010151015979598034,jQ37_corrected_coded,B4,job_characteristics,"Industry of employer, 2020",0.788
+jQ37_corrected_codedadvertising and media communications,0.008989301518670938,jQ37_corrected_coded,B4,job_characteristics,"Industry of employer, 2020",0.788
+"kQ35_11biographies, autobiographies, memoirs, autobiography",0.00858711583471116,kQ35_11,B4,leisure_culture,"Favorite genres of literature / biographies, autobiographies, memoirs",0.444
+fQ12Different institution or specialty,0.006189832418270152,fQ12,B4,education_reflection,"If you could choose again, would it be different institution or specialty?",0.45
+eQ_as_cur_mainStudy in higher education institution,0.0029736185000811847,eQ_as_cur_main,B4,education_status,Current academic status,0.352
+pvmean_SCIE,8.663032916275008e-4,pvmean_SCIE,B2,test_scores,Mean of the five plausible values: SCIE,0.998
+pvmean_MACQ,8.61376641028506e-4,pvmean_MACQ,B2,test_scores,Mean of the five plausible values: MACQ,1
+pvmean_MAPI,4.094548143544993e-4,pvmean_MAPI,B2,test_scores,Mean of the five plausible values: MAPI,0.89
+pvmean_MACU,2.711506356652699e-4,pvmean_MACU,B2,test_scores,Mean of the five plausible values: MACU,0.804
+pvmean_READ,1.5416976453790955e-4,pvmean_READ,B2,test_scores,Mean of the five plausible values: READ,0.63
+iQ79Not like me,7.491754641161028e-5,iQ79,B4,attitudes_values,Important to live in secure and safe surroundings,0.354
+pvmean_MATH,2.9314560956821532e-5,pvmean_MATH,B2,test_scores,Mean of the five plausible values: MATH,0.444
+iQ58_open,2.1476049061518554e-6,iQ58_open,B4,income_adult,Your / joint with a partner approximate expenses in rubles per month for leisure,0.662
+jQ83,2.1039409927207047e-6,jQ83,B4,income_adult,Personal monthly income? / basic salary,0.95
+jQ83_numbers,4.776087032404186e-7,jQ83_numbers,B4,income_adult,Personal monthly income? / basic salary,0.756

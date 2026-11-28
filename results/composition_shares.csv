@@ -1,0 +1,153 @@
+variable,variable_label,category,group,share,ci_lower,ci_upper,n_valid,n_category,n_missing,a_priori,sheet,in_figure,variable_order
+sex_timss,Sex (2011),female,Emigrant,0.4591227162437988,0.3248566208410299,0.5995982385245184,83,45,0,TRUE,1,FALSE,1
+sex_timss,Sex (2011),female,Stayer,0.5035510676383367,0.4802548634424931,0.5268318635660852,2929,1616,0,TRUE,1,FALSE,1
+sex_timss,Sex (2011),male,Emigrant,0.5408772837562014,0.4004017614754817,0.6751433791589702,83,38,0,TRUE,1,TRUE,1
+sex_timss,Sex (2011),male,Stayer,0.4964489323616632,0.4731681364339146,0.5197451365575069,2929,1313,0,TRUE,1,TRUE,1
+ethnic_russian_wave1,Ethnicity (2011/12),ethnic Russian,Emigrant,0.7852148549078724,0.5995947401064298,0.8992448052194989,52,41,31,TRUE,1,FALSE,2
+ethnic_russian_wave1,Ethnicity (2011/12),ethnic Russian,Stayer,0.8113308003546967,0.7511818901469653,0.8596559837385283,2109,1715,820,TRUE,1,FALSE,2
+ethnic_russian_wave1,Ethnicity (2011/12),not ethnic Russian,Emigrant,0.21478514509212762,0.10075519478050117,0.40040525989357023,52,11,31,TRUE,1,TRUE,2
+ethnic_russian_wave1,Ethnicity (2011/12),not ethnic Russian,Stayer,0.18866919964530304,0.1403440162614716,0.24881810985303457,2109,394,820,TRUE,1,TRUE,2
+mother_education_timss,Mother's education (2011),higher education,Emigrant,0.6769771334067783,0.5294412494715002,0.7960727684316526,80,53,3,TRUE,1,TRUE,3
+mother_education_timss,Mother's education (2011),higher education,Stayer,0.41763311552482324,0.38579316460670104,0.4501748515419945,2545,1153,384,TRUE,1,TRUE,3
+mother_education_timss,Mother's education (2011),less than higher education,Emigrant,0.3230228665932216,0.20392723156834733,0.4705587505284999,80,27,3,TRUE,1,FALSE,3
+mother_education_timss,Mother's education (2011),less than higher education,Stayer,0.5823668844751768,0.5498251484580056,0.614206835393299,2545,1392,384,TRUE,1,FALSE,3
+father_education_timss,Father's education (2011),higher education,Emigrant,0.6064719583187839,0.4671035953736865,0.7304266530244644,68,45,15,TRUE,NA,FALSE,4
+father_education_timss,Father's education (2011),higher education,Stayer,0.33512263665243003,0.3060632318732677,0.3654879419192176,2141,789,788,TRUE,NA,FALSE,4
+father_education_timss,Father's education (2011),less than higher education,Emigrant,0.393528041681216,0.2695733469755354,0.5328964046263134,68,23,15,TRUE,NA,FALSE,4
+father_education_timss,Father's education (2011),less than higher education,Stayer,0.6648773633475699,0.6345120580807823,0.6939367681267321,2141,1352,788,TRUE,NA,FALSE,4
+managerial_professional_mother_pisa,Mother's occupation (2012),managerial / professional,Emigrant,0.5149955085093549,0.38207134942435395,0.6458314631276054,72,40,11,TRUE,1,TRUE,5
+managerial_professional_mother_pisa,Mother's occupation (2012),managerial / professional,Stayer,0.3177888941636872,0.28835893142414776,0.3487505109473516,2572,866,357,TRUE,1,TRUE,5
+managerial_professional_mother_pisa,Mother's occupation (2012),other,Emigrant,0.48500449149064495,0.35416853687239447,0.6179286505756459,72,32,11,TRUE,1,FALSE,5
+managerial_professional_mother_pisa,Mother's occupation (2012),other,Stayer,0.6822111058363127,0.6512494890526483,0.7116410685758522,2572,1706,357,TRUE,1,FALSE,5
+managerial_professional_father_pisa,Father's occupation (2012),managerial / professional,Emigrant,0.5729963087303275,0.40164125951851914,0.7284562710770732,63,36,20,TRUE,NA,FALSE,6
+managerial_professional_father_pisa,Father's occupation (2012),managerial / professional,Stayer,0.23648386638104843,0.2127197315710188,0.26201926004725407,2286,588,643,TRUE,NA,FALSE,6
+managerial_professional_father_pisa,Father's occupation (2012),other,Emigrant,0.4270036912696725,0.2715437289229269,0.598358740481481,63,27,20,TRUE,NA,FALSE,6
+managerial_professional_father_pisa,Father's occupation (2012),other,Stayer,0.7635161336189515,0.737980739952746,0.7872802684289812,2286,1698,643,TRUE,NA,FALSE,6
+family_income_wave1_en,Family income (2011/12),50k+ rub,Emigrant,0.33530345128001326,0.15728509843079114,0.5768802058209472,45,14,38,TRUE,1,TRUE,7
+family_income_wave1_en,Family income (2011/12),50k+ rub,Stayer,0.08254564978873406,0.06089986616541245,0.11097587165665979,1997,181,932,TRUE,1,TRUE,7
+family_income_wave1_en,Family income (2011/12),less than 50k rub,Emigrant,0.6646965487199866,0.42311979417905227,0.8427149015692087,45,31,38,TRUE,1,FALSE,7
+family_income_wave1_en,Family income (2011/12),less than 50k rub,Stayer,0.9174543502112659,0.8890241283433401,0.9391001338345873,1997,1816,932,TRUE,1,FALSE,7
+marital_status_wave10_en,Marital status (2021),divorced or widowed,Emigrant,0.029533901317578597,0.007268984161702335,0.11228283901757397,79,3,4,TRUE,1,FALSE,8
+marital_status_wave10_en,Marital status (2021),divorced or widowed,Stayer,0.0352398910653737,0.0286793866443368,0.04323433341751513,2804,103,125,TRUE,1,FALSE,8
+marital_status_wave10_en,Marital status (2021),married,Emigrant,0.2383666585231606,0.15062238020010169,0.3558133029569219,79,19,4,TRUE,1,TRUE,8
+marital_status_wave10_en,Marital status (2021),married,Stayer,0.3574048966999147,0.33883036479705436,0.37641796617779294,2804,982,125,TRUE,1,TRUE,8
+marital_status_wave10_en,Marital status (2021),never married,Emigrant,0.7320994401595888,0.6075206614652054,0.8283102454366742,79,57,4,TRUE,1,FALSE,8
+marital_status_wave10_en,Marital status (2021),never married,Stayer,0.6073552122347645,0.5862515716041479,0.628065347330315,2804,1719,125,TRUE,1,FALSE,8
+has_children_wave10,Children (2021),has children,Emigrant,0.03533748588811172,0.011774529573084077,0.101224197175647,80,4,3,TRUE,NA,FALSE,9
+has_children_wave10,Children (2021),has children,Stayer,0.253479315658391,0.22953469998581905,0.2790172107966156,2842,667,87,TRUE,NA,FALSE,9
+has_children_wave10,Children (2021),no children,Emigrant,0.9646625141118882,0.8987758028243531,0.9882254704269159,80,76,3,TRUE,NA,FALSE,9
+has_children_wave10,Children (2021),no children,Stayer,0.746520684341609,0.7209827892033843,0.7704653000141809,2842,2175,87,TRUE,NA,FALSE,9
+education_level_wave10_en,Education (2021),higher education,Emigrant,0.7749001816734484,0.6502471946334436,0.8643916026891789,80,65,3,TRUE,1,TRUE,10
+education_level_wave10_en,Education (2021),higher education,Stayer,0.5074108010991382,0.47759085678215923,0.5371781077130914,2852,1586,77,TRUE,1,TRUE,10
+education_level_wave10_en,Education (2021),secondary general and below,Emigrant,0.130289373433832,0.06614396806173364,0.2406139219150642,80,10,3,TRUE,1,TRUE,10
+education_level_wave10_en,Education (2021),secondary general and below,Stayer,0.14683498426421368,0.13088011958485699,0.16436698714141884,2852,401,77,TRUE,1,TRUE,10
+education_level_wave10_en,Education (2021),secondary vocational,Emigrant,0.09481044517644421,0.03160617892321936,0.2515724524413004,80,5,3,TRUE,1,TRUE,10
+education_level_wave10_en,Education (2021),secondary vocational,Stayer,0.34575421465159983,0.31987837584358053,0.3725765655419187,2852,865,77,TRUE,1,TRUE,10
+top_50_university_ever,Top-50 university (2016-21),No,Emigrant,0.5390140859991115,0.40088482092560546,0.6714009406678424,78,42,5,TRUE,1,FALSE,11
+top_50_university_ever,Top-50 university (2016-21),No,Stayer,0.7918153900810797,0.7490266158159793,0.8289747445609238,2381,1843,548,TRUE,1,FALSE,11
+top_50_university_ever,Top-50 university (2016-21),Yes,Emigrant,0.46098591400088845,0.3285990593321577,0.5991151790743944,78,36,5,TRUE,1,TRUE,11
+top_50_university_ever,Top-50 university (2016-21),Yes,Stayer,0.2081846099189203,0.17102525543907623,0.2509733841840208,2381,538,548,TRUE,1,TRUE,11
+top_100_university_ever,Top-100 university (2016-21),No,Emigrant,0.3758792049777672,0.26059413148034716,0.5071821640126433,78,29,5,TRUE,NA,FALSE,12
+top_100_university_ever,Top-100 university (2016-21),No,Stayer,0.6601338521649626,0.6088749593379126,0.7078977825618052,2381,1523,548,TRUE,NA,FALSE,12
+top_100_university_ever,Top-100 university (2016-21),Yes,Emigrant,0.6241207950222327,0.49281783598735673,0.7394058685196527,78,49,5,TRUE,NA,FALSE,12
+top_100_university_ever,Top-100 university (2016-21),Yes,Stayer,0.3398661478350375,0.29210221743819476,0.3911250406620875,2381,858,548,TRUE,NA,FALSE,12
+army_service_2019,Military service (2016-19),No,Emigrant,0.8242740882790252,0.6442562984078928,0.9239501585711435,83,73,0,TRUE,1,FALSE,13
+army_service_2019,Military service (2016-19),No,Stayer,0.760044473602408,0.733787436717457,0.7844723990617782,2915,2308,14,TRUE,1,FALSE,13
+army_service_2019,Military service (2016-19),Yes,Emigrant,0.17572591172097501,0.07604984142885667,0.3557437015921072,83,10,0,TRUE,1,TRUE,13
+army_service_2019,Military service (2016-19),Yes,Stayer,0.239955526397592,0.2155276009382218,0.266212563282543,2915,607,14,TRUE,1,TRUE,13
+moscow_spb_wave10,Location (2021),Moscow / St Petersburg,Emigrant,0.41794122649631094,0.2856646621393034,0.5631786701806396,80,33,3,TRUE,1,TRUE,14
+moscow_spb_wave10,Location (2021),Moscow / St Petersburg,Stayer,0.13036093798410073,0.11373323991766852,0.1490108664761817,2867,391,62,TRUE,1,TRUE,14
+moscow_spb_wave10,Location (2021),other region,Emigrant,0.5820587735036892,0.4368213298193603,0.7143353378606967,80,47,3,TRUE,1,FALSE,14
+moscow_spb_wave10,Location (2021),other region,Stayer,0.8696390620158992,0.8509891335238183,0.8862667600823315,2867,2476,62,TRUE,1,FALSE,14
+income_group_wave10,Income (2021),Bottom (<= 20th pct),Emigrant,0.06813635346310198,0.034816974799746665,0.12907766635087808,74,7,9,TRUE,1,FALSE,15
+income_group_wave10,Income (2021),Bottom (<= 20th pct),Stayer,0.23059120093170657,0.20235819990719478,0.26147201739379605,2657,617,272,TRUE,1,FALSE,15
+income_group_wave10,Income (2021),Middle,Emigrant,0.46117945285640954,0.3024441278901197,0.6281983316531689,74,31,9,TRUE,1,FALSE,15
+income_group_wave10,Income (2021),Middle,Stayer,0.5578228521963537,0.5377648092359986,0.5776940211561357,2657,1482,272,TRUE,1,FALSE,15
+income_group_wave10,Income (2021),Top (>= 80th pct),Emigrant,0.47068419368196596,0.31715165083198277,0.6299720704836309,74,36,9,TRUE,1,TRUE,15
+income_group_wave10,Income (2021),Top (>= 80th pct),Stayer,0.2115859466138819,0.188215121194085,0.23701147617627824,2657,558,272,TRUE,1,TRUE,15
+subjective_status_group_wave10,Subjective status (2021),Bottom (<= 20th pct),Emigrant,0.14049141722643546,0.0662355016198068,0.27360248140874516,80,12,3,TRUE,1,FALSE,16
+subjective_status_group_wave10,Subjective status (2021),Bottom (<= 20th pct),Stayer,0.32642418334451373,0.302962551997993,0.3507883412961101,2870,932,59,TRUE,1,FALSE,16
+subjective_status_group_wave10,Subjective status (2021),Middle,Emigrant,0.4675855593441452,0.3350624717282832,0.6048455344844776,80,38,3,TRUE,1,FALSE,16
+subjective_status_group_wave10,Subjective status (2021),Middle,Stayer,0.4231992244018338,0.401250405191457,0.44545543183534,2870,1205,59,TRUE,1,FALSE,16
+subjective_status_group_wave10,Subjective status (2021),Top (>= 80th pct),Emigrant,0.3919230235908333,0.2622898010675092,0.538828911716091,80,30,3,TRUE,1,TRUE,16
+subjective_status_group_wave10,Subjective status (2021),Top (>= 80th pct),Stayer,0.2503765922552781,0.23195614702807665,0.26974610534240623,2870,733,59,TRUE,1,TRUE,16
+ready_abroad_wave10,Readiness to move abroad (2021),Not ready to move abroad,Emigrant,0.11682728641036823,0.05011581439619001,0.24905759392414806,74,8,9,TRUE,NA,FALSE,17
+ready_abroad_wave10,Readiness to move abroad (2021),Not ready to move abroad,Stayer,0.49039105518268794,0.46197704338903556,0.5188672885818402,2371,1129,558,TRUE,NA,FALSE,17
+ready_abroad_wave10,Readiness to move abroad (2021),Ready to move abroad,Emigrant,0.8831727135896319,0.750942406075852,0.94988418560381,74,66,9,TRUE,NA,FALSE,17
+ready_abroad_wave10,Readiness to move abroad (2021),Ready to move abroad,Stayer,0.509608944817312,0.48113271141815983,0.5380229566109644,2371,1242,558,TRUE,NA,FALSE,17
+russia_direction3_wave11,Is Russia heading in the right direction? (2022),Hard to say,Emigrant,0.32763459001535783,0.22931337272443184,0.4438346110315495,83,27,0,TRUE,1,FALSE,18
+russia_direction3_wave11,Is Russia heading in the right direction? (2022),Hard to say,Stayer,0.41830454062887135,0.39944784157081714,0.43740306691002706,2929,1238,0,TRUE,1,FALSE,18
+russia_direction3_wave11,Is Russia heading in the right direction? (2022),Right direction,Emigrant,0.07741060516354406,0.02400196499707675,0.22256235992002005,83,5,0,TRUE,1,FALSE,18
+russia_direction3_wave11,Is Russia heading in the right direction? (2022),Right direction,Stayer,0.3668023354237708,0.34197375022236565,0.39235871123556587,2929,1031,0,TRUE,1,FALSE,18
+russia_direction3_wave11,Is Russia heading in the right direction? (2022),Wrong direction,Emigrant,0.5949548048212732,0.4702014841624978,0.7085410994863488,83,51,0,TRUE,1,TRUE,18
+russia_direction3_wave11,Is Russia heading in the right direction? (2022),Wrong direction,Stayer,0.21489312394778448,0.19758907021616803,0.2332720434093903,2929,660,0,TRUE,1,TRUE,18
+isco_major_wave10,Occupation: ISCO-08 major group (2021),0 Armed forces occupations,Emigrant,0,NA,NA,78,0,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),0 Armed forces occupations,Stayer,0.01946173760477846,0.015488694828503376,0.024428627505279608,2782,60,147,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),1 Managers,Emigrant,0.05222882755986625,0.018482462205908448,0.1388733276467235,78,4,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),1 Managers,Stayer,0.04579077423812836,0.038360513032943556,0.05457856072661373,2782,135,147,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),2 Professionals,Emigrant,0.5937506356066141,0.4454770306123688,0.7267006775431081,78,49,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),2 Professionals,Stayer,0.21670996023950448,0.19532626649172644,0.23973721045779864,2782,672,147,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),3 Technicians and associate professionals,Emigrant,0.1555661082313651,0.07909664974080177,0.2832277538836626,78,11,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),3 Technicians and associate professionals,Stayer,0.18722378012640759,0.1748856236352068,0.20022116832680617,2782,528,147,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),4 Clerical support workers,Emigrant,0.013708911620468367,0.001508868765590209,0.11335443679666957,78,1,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),4 Clerical support workers,Stayer,0.08694994769033795,0.07496208447536723,0.10064631462113627,2782,251,147,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),5 Service and sales workers,Emigrant,0.057580593798336896,0.018219848991596826,0.1674687748373516,78,4,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),5 Service and sales workers,Stayer,0.13684759180353895,0.12081173518996514,0.1546375797066373,2782,366,147,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),6 Skilled agricultural workers,Emigrant,0,NA,NA,78,0,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),6 Skilled agricultural workers,Stayer,0.0045137509289366684,0.0021460828398264737,0.009468764400737979,2782,9,147,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),7 Craft and related trades workers,Emigrant,0,NA,NA,78,0,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),7 Craft and related trades workers,Stayer,0.0948505600296567,0.0829192198197976,0.10829597960490042,2782,219,147,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),8 Plant and machine operators,Emigrant,0.01685834874560833,0.0019758073097779095,0.12931668929242873,78,1,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),8 Plant and machine operators,Stayer,0.05979678993517806,0.04761166726405654,0.07485531085837656,2782,130,147,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),9 Elementary occupations,Emigrant,0,NA,NA,78,0,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),9 Elementary occupations,Stayer,0.0183300921432178,0.012507613832348555,0.026789488543880916,2782,52,147,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),Not employed,Emigrant,0.11030657746927676,0.04650010273345412,0.23966045377299222,78,8,5,TRUE,2,TRUE,19
+isco_major_wave10,Occupation: ISCO-08 major group (2021),Not employed,Stayer,0.12952501682409837,0.11364379335967138,0.147256858028869,2782,360,147,TRUE,2,TRUE,19
+industry_group_wave10,Industry group (2021),Construction,Emigrant,0.02050141273190331,0.004470643284753606,0.08888289704532763,67,2,16,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Construction,Stayer,0.07504992079498901,0.060821612453184265,0.09227968515807693,2164,149,765,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Education,Emigrant,0.15160213066455314,0.07652278625342593,0.27815683202926367,67,9,16,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Education,Stayer,0.06049497690577475,0.05010679253988895,0.07287162737343707,2164,140,765,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Healthcare,Emigrant,0.05063197545202082,0.013592838726987848,0.1710930528434208,67,3,16,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Healthcare,Stayer,0.06977147413824288,0.058407927480927165,0.08315061866517463,2164,168,765,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),IT,Emigrant,0.1648677086620459,0.08597086373001604,0.292962412567515,67,13,16,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),IT,Stayer,0.05492014670232297,0.04203697762872015,0.07145713291572456,2164,136,765,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Military/security,Emigrant,0,NA,NA,67,0,16,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Military/security,Stayer,0.06900507092169349,0.05886601486099116,0.08074065297142353,2164,147,765,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Other,Emigrant,0.6003159569634887,0.4635115435144097,0.7230772133915987,67,39,16,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Other,Stayer,0.554661244649232,0.5317842514777201,0.5773089325625788,2164,1174,765,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Trade/retail,Emigrant,0.01208081721461833,0.0013640888216560419,0.09867266576340018,67,1,16,FALSE,2,TRUE,20
+industry_group_wave10,Industry group (2021),Trade/retail,Stayer,0.11609716587929597,0.09922465282610601,0.13540745441804272,2164,250,765,FALSE,2,TRUE,20
+sector_wave10,Sector (2021),Private sector,Emigrant,0.6417538509684212,0.474681071577161,0.7802855882817928,65,45,18,TRUE,2,TRUE,21
+sector_wave10,Sector (2021),Private sector,Stayer,0.5260688787922032,0.4959512924567116,0.5559979665172532,1940,1000,989,TRUE,2,TRUE,21
+sector_wave10,Sector (2021),Self-employed/freelance,Emigrant,0.1419817031799858,0.06494969893426307,0.28274880475199016,65,9,18,TRUE,2,TRUE,21
+sector_wave10,Sector (2021),Self-employed/freelance,Stayer,0.10880297062224806,0.09456972697385221,0.12488292924816163,1940,223,989,TRUE,2,TRUE,21
+sector_wave10,Sector (2021),State sector,Emigrant,0.21626444587710858,0.10207448099005909,0.40113094258406745,65,11,18,TRUE,2,TRUE,21
+sector_wave10,Sector (2021),State sector,Stayer,0.3651281506547769,0.33822240205831194,0.39290350956013687,1940,717,989,TRUE,2,TRUE,21
+army_police_wave10,"Army, police or security services (2021)","Army, police or security services",Emigrant,0,NA,NA,67,0,16,TRUE,NA,FALSE,22
+army_police_wave10,"Army, police or security services (2021)","Army, police or security services",Stayer,0.06900507092169349,0.05886601486099116,0.08074065297142353,2164,147,765,TRUE,NA,FALSE,22
+army_police_wave10,"Army, police or security services (2021)",Other industry,Emigrant,1,NA,NA,67,67,16,TRUE,NA,FALSE,22
+army_police_wave10,"Army, police or security services (2021)",Other industry,Stayer,0.9309949290783065,0.9192593470285765,0.9411339851390088,2164,2017,765,TRUE,NA,FALSE,22
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 0: armed forces,Emigrant,0,NA,NA,70,0,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 0: armed forces,Stayer,0.022357606910860084,0.017739021255801443,0.02814424670026911,2422,60,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 1: managers,Emigrant,0.058704297649643834,0.02031276313434978,0.15795745331463001,70,4,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 1: managers,Stayer,0.05260435354016395,0.04415152815843819,0.06256954210025781,2422,135,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),"ISCO 21,25: science/engineering prof., ICT professionals",Emigrant,0.2520220163303935,0.16422994412822908,0.36618273341767943,70,23,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),"ISCO 21,25: science/engineering prof., ICT professionals",Stayer,0.10234000039246517,0.08744008866070865,0.11944654804231411,2422,272,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),"ISCO 22,23,26: teaching, legal/social/cultural prof.",Emigrant,0.19717617236180182,0.11082718727948727,0.3261267572636278,70,13,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),"ISCO 22,23,26: teaching, legal/social/cultural prof.",Stayer,0.10200903722759136,0.08773569790129435,0.11830331612505343,2422,275,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 24: business/admin prof.,Emigrant,0.2181672436886323,0.11590835887278442,0.37261913960878135,70,13,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 24: business/admin prof.,Stayer,0.04460695288256718,0.036960971100204486,0.05374635804865998,2422,125,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 3: technicians/associates,Emigrant,0.17485360922962317,0.08453513830243359,0.3271819008515071,70,11,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 3: technicians/associates,Stayer,0.21508232142892364,0.20130649188499414,0.22952994273958238,2422,528,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 4: clerks,Emigrant,0.015408579262485839,0.0015861552861082778,0.13357067845866813,70,1,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 4: clerks,Stayer,0.09988793449394562,0.08678467471437068,0.11472106746695732,2422,251,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 5: service/sales workers,Emigrant,0.06471959028748525,0.020085400115947068,0.18937250142040074,70,4,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 5: service/sales workers,Stayer,0.15721025238915817,0.13833342019494438,0.17813048425878103,2422,366,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 6: agriculture/forestry,Emigrant,0,NA,NA,70,0,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 6: agriculture/forestry,Stayer,0.005185388455919585,0.0024632575172586512,0.010882910853814322,2422,9,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 7: craft/trade workers,Emigrant,0,NA,NA,70,0,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 7: craft/trade workers,Stayer,0.10896414166582093,0.09495980107974752,0.12474911479906757,2422,219,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 8: plant/machine operators,Emigrant,0.018948491397840807,0.002097067702487847,0.150755819144382,70,1,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 8: plant/machine operators,Stayer,0.06869443819505872,0.054482840711884,0.08627481304715354,2422,130,507,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 9: elementary occupations,Emigrant,0,NA,NA,70,0,13,FALSE,NA,FALSE,23
+isco_group_wave10,Occupation: ISCO groups formed with the outcome (2021),ISCO 9: elementary occupations,Stayer,0.021057574627837517,0.014376373845143363,0.030746900497077134,2422,52,507,FALSE,NA,FALSE,23

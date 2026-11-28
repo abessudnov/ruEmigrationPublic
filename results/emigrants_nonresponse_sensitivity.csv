@@ -1,0 +1,9 @@
+check,specification,n,n_emigrants,rate,total,pct_diff_from_main
+Main estimate,"Known outcomes, wave-12 weight, baseline 2021 or 2020",3012,83,0.023015745879507492,830852.2853881151,0
+Definition of the rate,Baseline 2021 only (no fallback to 2020),2950,80,0.022279091133967994,804259.5656875364,-3.2006555398901626
+Definition of the rate,Abroad in 2023 (those who returned by 2023 not counted),3012,77,0.021107364933993268,761961.0715959355,-8.291631978841874
+Definition of the rate,Two years separately (keeps emigrants of 2022 not interviewed in 2023),3284,90,0.023695411060684957,855387.7217818066,2.9530443407555174
+Unknown outcomes (wave-10 weights),Those with unknown outcomes emigrated at half the rate of the others,2956,86,0.021929576505516846,791642.3327138366,-4.719244727835381
+Unknown outcomes (wave-10 weights),Those with unknown outcomes emigrated at the same rate as the others,2956,86,0.023846118677127992,860828.1610446757,3.607846567161821
+Unknown outcomes (wave-10 weights),Those with unknown outcomes emigrated at twice the rate of the others,2956,86,0.027679203020350276,999199.8177063535,20.262029157156203
+Unknown outcomes (wave-10 weights),Those with unknown outcomes emigrated at three times the rate of the others,2956,86,0.03151228736357256,1137571.4743680314,36.916211747150584

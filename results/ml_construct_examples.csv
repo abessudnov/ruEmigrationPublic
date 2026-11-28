@@ -1,0 +1,130 @@
+construct,variable,label,type,selection_freq,group,n_group,emigrants_group,rate_group,rate_overall
+academic_behaviour,cQ14,Do you copy answers from books with solved test or the Internet?,factor,0.452,"yes, it sometimes happens",436,26,0.05963302752293578,0.029811195760185493
+academic_behaviour,cQ13,Do you cheat during examinations?,factor,0.272,"yes, it often happens",201,9,0.04477611940298507,0.029811195760185493
+activities,IC10Q09,At School - Group work,factor,0.374,Every day,76,6,0.07894736842105263,0.029811195760185493
+activities,bQ87,"Q87Do you attend music school regularly, for how long?",factor,0.33,"Yes, for less than six months",46,5,0.10869565217391304,0.029811195760185493
+activities,bQ88,"Q88Do you attend sports group regularly, for how long?",factor,0.256,"Yes, for more than a year",734,23,0.031335149863760216,0.029811195760185493
+adult_training,hQ15_5,Have you studied at any courses in the last year? / private tutoring,factor,0.81,private tutoring,83,10,0.12048192771084337,0.029811195760185493
+adult_training,hQ15_8,Have you studied at any courses in the last year? / difficult to answer,factor,0.116,NA,NA,NA,NA,0.029811195760185493
+aspirations_expectations,cQ86,Maximum level of educations that you parents want you to get,factor,0.954,Master’s degree,256,22,0.0859375,0.029811195760185493
+aspirations_expectations,bQ64_3,"Q64_1Whom are you going to be (work)?/ 30.Waiter, barman",factor,0.944,"30.Waiter, barman",30,5,0.16666666666666666,0.029811195760185493
+aspirations_expectations,bQ49_27,Q49_27 I'm planning to enter/ 340.Other higher education institutions of Saint-Petersburg,factor,0.898,340.Other higher education institutions of Saint-Petersburg,94,13,0.13829787234042554,0.029811195760185493
+attitudes_learning,BSBE22A,EAR\AGREE\ENJOY LEARNING EARTH SCIENCE,factor,0.322,DISAGREE A LOT,129,11,0.08527131782945736,0.029811195760185493
+attitudes_learning,BSBB19B,BIO\AGREE\THINGS NOT RELATED TO LESSON,factor,0.062,AGREE A LITTLE,650,31,0.047692307692307694,0.029811195760185493
+attitudes_learning,BSBE23C,EAR\AGREE\TEACHER EASY TO UNDERSTAND,factor,0.03,DISAGREE A LOT,142,9,0.06338028169014084,0.029811195760185493
+attitudes_values,GQ51_16,What is most important for you when choosing a job?/ proximity to power,factor,0.606,proximity to power,73,7,0.0958904109589041,0.029811195760185493
+attitudes_values,kQ113,"The time for trying new things, experimenting,  learning about yourself and the world?",factor,0.392,definitely yes,943,52,0.05514316012725345,0.029811195760185493
+attitudes_values,iQ79,Important to live in secure and safe surroundings,factor,0.354,Not like me,421,21,0.0498812351543943,0.029811195760185493
+civic_participation,GQ100_14,"In the past year, have you been involved in social, volunteer activities? / did not engage in social volunteering",factor,0.032,"I did not engage in social, volunteer activities",1460,31,0.021232876712328767,0.029811195760185493
+civic_participation,GQ100_9,"In the past year, have you been involved in social, volunteer activities? / participation in mass actions, demonstrations, strikes,",factor,0.032,"participation in mass actions, demonstrations, strikes, processions",180,13,0.07222222222222222,0.029811195760185493
+demographics,BSBG09A,GEN\BORN IN <COUNTRY>,factor,0.004,NO,97,6,0.061855670103092786,0.029811195760185493
+demographics,aQ2mec,q2mecWhen were you born?Month,factor,0.002,November,172,9,0.05232558139534884,0.029811195760185493
+education_experience,fQ38,Are you allowed to use notebook during lessons in your educational institution?,factor,0.986,Required on most classes,90,12,0.13333333333333333,0.029811195760185493
+education_experience,fQ41,How many subjects included using the internet for educational purposes?,factor,0.28,More than a half classes,85,7,0.08235294117647059,0.029811195760185493
+education_experience,fQ36_1,Did you use these devices during lessons (not only for educational purposes)? For what? (1),factor,0.234,To get information related to the course subject,1591,75,0.04714016341923319,0.029811195760185493
+education_reflection,fQ12,"If you could choose again, would it be different institution or specialty?",factor,0.45,Different institution or specialty,325,22,0.06769230769230769,0.029811195760185493
+education_reflection,fQ10,Did you plan to study in this educational institution while studying at school?,factor,0.02,"Same specialty, different institution",238,17,0.07142857142857142,0.029811195760185493
+education_status,hQ16,English proficiency level,factor,1,at an advanced level (I can read and communicate on everyday and professional topics without any difficulties),224,30,0.13392857142857142,0.029811195760185493
+education_status,eQ_as_cur_main,Current academic status,factor,0.352,Study in higher education institution,1481,76,0.05131667792032411,0.029811195760185493
+education_status,Academicstatus,Academic status: where the student is studying now?,factor,0.322,in another academic school,269,16,0.05947955390334572,0.029811195760185493
+employment,Corrected_jQ31_3,Has COVID affected your main job? / I started working remotely,factor,0.996,I started working remotely,434,38,0.08755760368663594,0.029811195760185493
+employment,fQ62,How many jobs did you have (including current job)?,factor,0.984,More than five,171,15,0.08771929824561403,0.029811195760185493
+employment,iQ20,Do you work now (including paid part-time work)?,factor,0.72,I work part time,254,19,0.07480314960629922,0.029811195760185493
+family_formation,kQ108,Are you currently in a long-term partnership or a civil marriage?,factor,0.232,yes,950,32,0.03368421052631579,0.029811195760185493
+family_formation,iQ47,Are you in a long-term partnership (more than six months) or a civil marriage?,factor,0.082,Yes,1083,38,0.03508771929824561,0.029811195760185493
+family_formation,kQ109_2,What is your spouse/partner currently doing / studying at an educational institution,factor,0.002,tudying at an educational institution (even if currently on vacation),246,3,0.012195121951219513,0.029811195760185493
+family_income_living,aS7,s7 Appx. level of the monthly family income,factor,0.656,More than 80 thousand roubles,61,9,0.14754098360655737,0.029811195760185493
+family_relations,bQ81,Q81How often do you argue with (step)mother?,factor,0.912,Several times a week,234,19,0.0811965811965812,0.029811195760185493
+family_relations,bQ79,Q79How well do you get along with your (step)mother?,factor,0.252,I do not live with this parent/do not have this parent,32,3,0.09375,0.029811195760185493
+future_expectations,iQ50,When would you like to have your first child?,factor,0.262,in 4-5 years,554,30,0.05415162454873646,0.029811195760185493
+future_expectations,GQ34_coded,"After graduation, are you planning to work in specialty you study?",factor,0.204,‘probably not going to work by specialty',245,16,0.0653061224489796,0.029811195760185493
+future_expectations,Corrected_jQ99_2,What might prevent you from achieving a prosperous life in the future? / political or legal situation in the country,factor,0.104,political / legal situation in the country,581,33,0.05679862306368331,0.029811195760185493
+health,kQ117_1,What happened and what have you been doing during the pandemic / had a coronavirus at home,factor,0.242,had a coronavirus at home,873,44,0.050400916380297825,0.029811195760185493
+health,jQ90,How often concerned about following issues in the last two weeks? / Wanted to do nothing,factor,0.156,over a week,166,13,0.0783132530120482,0.029811195760185493
+health,hQ71,How often in the last two weeks did you have a bad mood / feel a sense of hopelessness?,factor,0.02,almost every day,193,7,0.03626943005181347,0.029811195760185493
+higher_education,cQ76_1_49,Option 2.Educational institution/Other universities of St. Petersburg,factor,0.964,Other universities of St. Petersburg,34,7,0.20588235294117646,0.029811195760185493
+higher_education,Corrected_iQ1,"Do you study anywhere now? If study, then in what type of educational institution?",factor,0.802,I study in higher education institution,1099,40,0.036396724294813464,0.029811195760185493
+higher_education,GQ8_5,"Specialty (training direction / profession) / 50. Information technology specialist, IT technologies",factor,0.794,"Information technology specialist, IT technologies",180,19,0.10555555555555556,0.029811195760185493
+home_possessions,aS9_5,s9_5Number of bathrooms,factor,0.974,Two,56,9,0.16071428571428573,0.029811195760185493
+home_possessions,aS10,s10Number of books at home,factor,0.862,201-500 books,215,18,0.08372093023255814,0.029811195760185493
+home_possessions,ST27Q05,How many - rooms bath or shower,factor,0.83,Two,140,15,0.10714285714285714,0.029811195760185493
+housing,kQ106_12_open_other,Whom do you live with / someone else,factor,0.586,someone else,47,5,0.10638297872340426,0.029811195760185493
+housing,fQ74_1,Who do you live with? (1),factor,0.004,I live alone,252,13,0.051587301587301584,0.029811195760185493
+housing,eQ89_1,Who do you live with? (1),factor,0.002,"brother (or brothers, including step-brothers)",36,2,0.05555555555555555,0.029811195760185493
+income_adult,iQ68_6,What financial services do you use now? / Credit card opened by you (possible to take a loan with it),factor,0.996,Credit card opened by you (possible to take a loan with it),437,30,0.06864988558352403,0.029811195760185493
+income_adult,jQ83,Personal monthly income? / basic salary,numeric,0.95,top quarter,577,36,0.06239168110918544,0.029811195760185493
+income_adult,jQ83_numbers,Personal monthly income? / basic salary,numeric,0.756,top quarter,512,35,0.068359375,0.029811195760185493
+internet_media,fQ94_1,Which sources of information do you use to learn about news in your country and abroad? (1),factor,0.786,Russian print mass-media (online versions),212,21,0.09905660377358491,0.029811195760185493
+internet_media,kQ122_9,Which resources and sources of information about the coronavirus do you trust the most / don`t follow the information on the topic of coronavirus,factor,0.03,don`t follow the information on the topic of coronavirus,488,22,0.045081967213114756,0.029811195760185493
+job_characteristics,fQ66_1,Is it a full- or part-time job?,factor,1,Irregular job,360,29,0.08055555555555556,0.029811195760185493
+job_characteristics,jQ37_corrected_coded,"Industry of employer, 2020",factor,0.788,advertising and media communications,48,7,0.14583333333333334,0.029811195760185493
+job_characteristics,iQ33_corrected_coded,"Industry of employer, 2019",factor,0.602,information technologies,107,11,0.102803738317757,0.029811195760185493
+leisure_culture,kQ31_12,What have you had to do over the past year / take online courses,factor,1,"take online courses (Coursera, Stepic, ""Open Education"", etc.)",397,37,0.09319899244332494,0.029811195760185493
+leisure_culture,kQ31_18,What have you had to do over the past year / engage with a psychologist,factor,1,to engage with a psychologist / psychotherapist,234,25,0.10683760683760683,0.029811195760185493
+leisure_culture,kQ31_7,"What have you had to do over the past year / go to museums, on excursions",factor,1,"go to museums, on excursions",812,57,0.07019704433497537,0.029811195760185493
+life_satisfaction,w9.jQ21,Are you happy or not?,factor,0.002,rather yes,1333,49,0.03675918979744936,0.029811195760185493
+locality_assessment,w9.jQ60,"Assess the following opportunities in the locality where you currently live? / Opportunities for starting your own business, entrepreneurial activity",factor,0.004,4,678,31,0.045722713864306784,0.029811195760185493
+locality_assessment,jQ54,How satisfied with the state of affairs in the locality in which you currently live? / Culture,factor,0.002,completely satisfied,808,42,0.05198019801980198,0.029811195760185493
+migration_intentions,jQ89,"Ready to move somewhere for the sake of a more interesting or profitable job, success in career or any other sphere of life? Where would you rather move?",factor,1,to another country,871,64,0.07347876004592423,0.029811195760185493
+migration_intentions,kQ129,"Willingness to move for the sake of a more interesting / profitable job, success in career or any other sphere of life",factor,0.968,to another country,486,38,0.07818930041152264,0.029811195760185493
+migration_intentions,iQ72,"Are you ready to move somewhere for the sake of an more interesting / profitable job, success in career or any other sphere of life? If so, where would you rather move?",factor,0.922,to another country,894,61,0.06823266219239374,0.029811195760185493
+moves,kQ101,Has your place of residence changed compared to August – October 2020?,factor,0.206,"yes, the country, region or locality of residence has changed",399,20,0.05012531328320802,0.029811195760185493
+occupation,isco1_wave10,"Occupation, ISCO-08 major group, 2021",factor,0.962,2,723,51,0.07053941908713693,0.029811195760185493
+occupation,iQ28_59,"Your profession and position at work / 660.Assistant of director or head (of the department, for example)",factor,0.906,"660.Assistant of director or head (of the department, for example)",37,6,0.16216216216216217,0.029811195760185493
+occupation,hQ38_39,Your profession and position at work / 490.Programmer,factor,0.822,490.Programmer,44,9,0.20454545454545456,0.029811195760185493
+olympiads,cQ101_3,What from mentioned happened with you for past 2 years? / sent my works to contests,factor,0.752,"sent my works to the contest (artistic, scientific, etc..).",534,35,0.06554307116104868,0.029811195760185493
+olympiads,aQ12_1,q12_1Participation in sch. olympiads in last 3 years,factor,0.002,Yes,1440,57,0.03958333333333333,0.029811195760185493
+opportunity_to_learn,ST62Q01,Familiarity with Math Concepts - Exponential Function,factor,0.002,"Know it well,  understand the concept",33,3,0.09090909090909091,0.029811195760185493
+opportunity_to_learn,ST62Q04,Overclaiming - Proper Number,factor,0.002,Never heard of it,288,15,0.052083333333333336,0.029811195760185493
+parental_education,father_edu,"Dads higher education based on NP, PISA, TIMSS (in that order)",factor,0.952,Have higher education,954,52,0.05450733752620545,0.029811195760185493
+parental_education,fQ83,Grandfather (paternal line),factor,0.01,Got higher edication,617,34,0.055105348460291734,0.029811195760185493
+parental_education,kQ139,What kind of education does your father have (birth one or not)?,factor,0.008,"scientific degree (candidate of sciences, Doctor of Sciences) or two higher educations",56,4,0.07142857142857142,0.029811195760185493
+parental_involvement,BSBG11A,GEN\HOW OFTEN\HOME\PARENTS ASK LEARNING,factor,0.446,ONCE OR TWICE A MONTH,255,11,0.043137254901960784,0.029811195760185493
+parental_involvement,aS11_1,s11_1Maths homework control,factor,0.018,Never,299,18,0.06020066889632107,0.029811195760185493
+parental_involvement,cQ104_4,What from mentioned do you regularly do with your parents?/discuss my school life,factor,0.004,"discuss my school (vocational school, college) life",2059,54,0.026226323457989316,0.029811195760185493
+parental_occupation,managerial_professional_father_pisa,Father in a managerial or professional occupation (PISA 2012),numeric,0.166,1,626,38,0.06070287539936102,0.029811195760185493
+parental_occupation,aS4_a,s4_a Mother's main job,factor,0.008,Never had a paid job,52,3,0.057692307692307696,0.029811195760185493
+peers_climate,BSBG13C,GEN\HOW OFTEN\SPREADING LIES ABOUT ME,factor,0.96,A FEW TIMES A YEAR,1014,51,0.05029585798816568,0.029811195760185493
+peers_climate,cQ95_3,Where did you aquaint with your closest friends?/ In the yard / we are neighbours,factor,0.128,In the yard / we are neighbours,1119,17,0.01519213583556747,0.029811195760185493
+peers_climate,BSBG12C,GEN\AGREE\BELONG AT SCHOOL,factor,0.092,DISAGREE A LITTLE,186,11,0.05913978494623656,0.029811195760185493
+personality,GQ83,"I consider myself a sympathetic person, heartfelt.",factor,0.704,2.,112,10,0.08928571428571429,0.029811195760185493
+personality,GQ78,"I consider myself a critical person, inclined to argue.",factor,0.052,6.,414,23,0.05555555555555555,0.029811195760185493
+personality,GQ85,"I consider myself a calm, emotionally stable person.",factor,0.022,3.,403,22,0.05459057071960298,0.029811195760185493
+region_origin,TypeOfCity,Type of city,factor,0.016,Saint-Petersburg,78,8,0.10256410256410256,0.029811195760185493
+residence,metro_wave10,"Lives in Moscow / St Petersburg / elsewhere, 2021",factor,0.998,St Petersburg,173,17,0.09826589595375723,0.029811195760185493
+residence,metro_jQ48,Where do you live now? Region (Moscow / St Petersburg / other),factor,0.792,St Petersburg,163,19,0.1165644171779141,0.029811195760185493
+residence,metro_fQ71_coded,Region of residency (coded) (Moscow / St Petersburg / other),factor,0.656,St Petersburg,148,18,0.12162162162162163,0.029811195760185493
+school_characteristics,SC34Q15,School Leadership - Goal-oriented curriculum,factor,0.76,More than once a week,178,15,0.08426966292134831,0.029811195760185493
+school_characteristics,SC33Q05A,Responsibility - Budget formulation - Principals,factor,0.27,Tick,1001,45,0.04495504495504495,0.029811195760185493
+school_characteristics,bQ7,Q7Is your school the closest to your place of residence?,factor,0.104,"No, my school is not the closest",792,48,0.06060606060606061,0.029811195760185493
+school_grades,bQ8_5,Q_8_5What is your final mark for 10th grade? / In biology,factor,0.034,5,636,41,0.06446540880503145,0.029811195760185493
+school_grades,aQ11_8,q11_8 biology grade,factor,0.018,5,560,28,0.05,0.029811195760185493
+school_grades,cQ9,algebra final grade,factor,0.012,4,911,45,0.04939626783754116,0.029811195760185493
+self_concept,aQ28_15,q28_15I am persistent in work,factor,0.694,2 Disagree,175,12,0.06857142857142857,0.029811195760185493
+self_concept,ST42Q05,Math Anxiety - Get Very Nervous,factor,0.16,Strongly disagree,259,18,0.0694980694980695,0.029811195760185493
+self_concept,ST42Q01,Math Anxiety - Worry That It Will Be Difficult,factor,0.092,Strongly disagree,137,11,0.08029197080291971,0.029811195760185493
+self_education,Corrected_jQ18_7,"Activities you were engaged in for last 6 months / listen to, watch webinars, online lectures, master classes related to my work",factor,0.512,"listen to, watch webinars, online lectures, master classes related to my work",1027,60,0.05842259006815969,0.029811195760185493
+self_education,jQ18_2,Activities you were engaged in for last 6 months/ read non-fiction,factor,0.222,read non-fiction,953,56,0.05876180482686254,0.029811195760185493
+self_education,jQ18_10,Activities you were engaged in for last 6 months / listen to podcasts,factor,0.036,listen to podcasts,616,44,0.07142857142857142,0.029811195760185493
+social_ties,GQ74_coded,"Former classmates in the 11th grade, now communicate in social networks at least 1-2 times a week?",factor,0.03,"names, surnames are named",1025,54,0.05268292682926829,0.029811195760185493
+state_exams,bQ27,Q27What was your mark for Final State Assessment after 9th grade? / In literature,factor,0.004,4,94,4,0.0425531914893617,0.029811195760185493
+state_exams,eQ7_num,Mathematics (mark),numeric,0.004,top quarter,412,34,0.0825242718446602,0.029811195760185493
+state_exams,eQ8_num,Russian (mark),numeric,0.004,top quarter,441,39,0.08843537414965986,0.029811195760185493
+study_performance,eQ53,what marks did you get for exams in 2014-2015 study year?,factor,0.514,I've just entered and haven't studied yet,54,5,0.09259259259259259,0.029811195760185493
+study_performance,eQ55_num,Second subject: mark for the last session,factor,0.01,5,691,38,0.05499276410998553,0.029811195760185493
+subjective_status,jQ88,How would you describe the financial situation of your family?,factor,0.206,"no financial difficulties, could buy an apartment, house",146,10,0.0684931506849315,0.029811195760185493
+subjective_status,kQ130,Assessment of the social situation: which of the ten stages are you personally on today?,factor,0.07,6,478,25,0.05230125523012552,0.029811195760185493
+teacher_characteristics,PROPMA5A,Proportion of math teachers with ISCED 5A (math major),factor,0.822,0.75,50,3,0.06,0.029811195760185493
+teacher_characteristics,TCFOCST,Teacher focus,factor,0.358,-1.2609,84,4,0.047619047619047616,0.029811195760185493
+teacher_characteristics,ST84Q03,Vignette Classroom Management - Students Frequently Interrupt/Teacher Arrives La,factor,0.248,Strongly disagree,794,41,0.05163727959697733,0.029811195760185493
+test_scores,pvmean_MACQ,Mean of the five plausible values: MACQ,numeric,1,top quarter,695,51,0.07338129496402877,0.029811195760185493
+test_scores,pvmean_SCIE,Mean of the five plausible values: SCIE,numeric,0.998,top quarter,697,51,0.07317073170731707,0.029811195760185493
+test_scores,pvmean_MAPI,Mean of the five plausible values: MAPI,numeric,0.89,top quarter,695,51,0.07338129496402877,0.029811195760185493
+time_use,fQ85,"Doing homework, reading compulsory literature",factor,0.988,26-30 hours,51,8,0.1568627450980392,0.029811195760185493
+time_use,GQ91,Hobbies (including attending courses related to creative development).,factor,0.55,21 -25 hours,72,7,0.09722222222222222,0.029811195760185493
+time_use,cQ102_2,"Do you take notes to organize your time in computer, notebook, mobile phone? In what way?",factor,0.096,I use reminders or special applications in the phone or a tablet,603,35,0.05804311774461028,0.029811195760185493
+track_programme,cQ3,Specialization of your class,factor,0.198,"Information and technological (mathematics, computer science)",120,12,0.1,0.029811195760185493
+track_programme,eQ5,How many grades did you finish?,factor,0.104,11 grades,1718,80,0.046565774155995346,0.029811195760185493
+track_programme,bQ17_8,Q17_8Do you take advanced classes in other subject?,factor,0.006,Other,678,37,0.05457227138643068,0.029811195760185493
+tutoring,bQ32_8,Q32_8Do you have lessons with a tutor? / In other subject,factor,0.72,Other,449,33,0.07349665924276169,0.029811195760185493
+tutoring,bQ32_9,"Q32_9Do you have lessons with a tutor? / No, I don't",factor,0.006,Do not study with a tutor,1336,22,0.016467065868263474,0.029811195760185493

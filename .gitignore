@@ -1,0 +1,58 @@
+# No respondent-level file may be committed. Everything in data/ and
+# data_cleaned/ is ignored except the files named below.
+
+# ---- raw data: only the three public sources ----
+data/*
+!data/README.md
+!data/Chisl_polvozr_01-01-2022_VPN-2020.xlsx
+!data/df_summary_outrush.csv
+!data/interfax_top100_2020.csv
+
+# ---- files written between steps: only those without respondents' answers ----
+data_cleaned/*
+!data_cleaned/README.md
+!data_cleaned/variable_classification.csv
+!data_cleaned/variable_classification_overrides.csv
+!data_cleaned/variable_groups_joined.csv
+!data_cleaned/ml_curation_ledger.csv
+!data_cleaned/university_names_recoded_hashed.csv
+!data_cleaned/university_matching_lookup_hashed.csv
+!data_cleaned/isco_codes_wave10_hashed.csv
+!data_cleaned/isco_codes_wave11_hashed.csv
+!data_cleaned/isco_codes_wave12_hashed.csv
+
+# ---- results that hold one row per respondent or typed answers ----
+results/ml_oof_predictions.rds
+results/location_unresolved.csv
+results/variable_groups_review.txt
+results/ml_checkpoints/
+results/ml_smoke/
+results/ml_run.pid
+results/ml_console.log
+results/ml_progress.log
+
+# ---- survey data formats, wherever they are ----
+*.sav
+*.dta
+*.zsav
+*.por
+
+# ---- figures copied into paper/ that the manuscript does not show ----
+paper/figures/composition_sheet1.jpg
+paper/figures/composition_sheet2.jpg
+paper/figures/panel_attrition.jpg
+
+# ---- render and system files ----
+/.quarto/
+paper/.quarto/
+paper/*.typ
+!paper/paper-layout.typ
+paper/*.docx
+**/*.quarto_ipynb
+__pycache__/
+.env
+.DS_Store
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user

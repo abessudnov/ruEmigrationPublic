@@ -1,0 +1,5 @@
+model,n_unweighted,emigrants_unweighted,n_weighted,emigrants_weighted,n_predictors,n_zones,n_half_zones,design_df
+a_priori,3019,90,3012,83,9,63,126,63
+bic_reduced,3019,90,3012,83,4,63,126,63
+a_priori_missind,3019,90,3012,83,16,63,126,63
+a_priori_complete,2192,72,2188,68,9,63,126,63

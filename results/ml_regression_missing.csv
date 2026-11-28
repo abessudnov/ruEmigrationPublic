@@ -1,0 +1,10 @@
+term,label,n_missing,share_missing,n_missing_weighted_sample,share_missing_weighted_sample
+bench_male,Male,0,0,0,0
+bench_maths,"TIMSS mathematics score, 2011 (SD)",0,0,0,0
+bench_moscow_spb,"Lives in Moscow or St Petersburg, 2021",63,0.020867837032129844,62,0.020584329349269587
+bench_prof_isco2,"Professional occupation, 2021",155,0.05134150380920835,152,0.05046480743691899
+bench_degree,"University degree, 2021",81,0.026830076184166943,80,0.02656042496679947
+bench_move_abroad,"Ready to move abroad, 2021",568,0.1881417687976151,567,0.18824701195219123
+bench_english,"Advanced or fluent English, 2018",213,0.07055316329910566,213,0.07071713147410359
+bench_married,"Married, 2021",132,0.04372308711493872,129,0.04282868525896414
+bench_children,"Has children, 2021",92,0.030473666777078502,90,0.029880478087649404

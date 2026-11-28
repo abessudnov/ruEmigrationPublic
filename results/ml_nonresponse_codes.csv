@@ -1,0 +1,662 @@
+column,n_set_missing,labels,step
+GQ12_coded_other,2823,no answer,1b: label of non-response
+GQ35_coded_other,2790,no answer,1b: label of non-response
+ST07Q03,2789,n/a,1b: label of non-response
+EC01Q01,2789,n/a,1b: label of non-response
+EC02Q01,2789,n/a,1b: label of non-response
+EC03Q01,2789,n/a,1b: label of non-response
+EC03Q02,2789,n/a,1b: label of non-response
+EC03Q03,2789,n/a,1b: label of non-response
+EC03Q04,2789,n/a,1b: label of non-response
+EC03Q05,2789,n/a,1b: label of non-response
+EC03Q06,2789,n/a,1b: label of non-response
+EC03Q07,2789,n/a,1b: label of non-response
+EC03Q08,2789,n/a,1b: label of non-response
+EC03Q09,2789,n/a,1b: label of non-response
+EC03Q10,2789,n/a,1b: label of non-response
+EC04Q01A,2789,n/a,1b: label of non-response
+EC04Q01B,2789,n/a,1b: label of non-response
+EC04Q01C,2789,n/a,1b: label of non-response
+EC04Q02A,2789,n/a,1b: label of non-response
+EC04Q02B,2789,n/a,1b: label of non-response
+EC04Q02C,2789,n/a,1b: label of non-response
+EC04Q03A,2789,n/a,1b: label of non-response
+EC04Q03B,2789,n/a,1b: label of non-response
+EC04Q03C,2789,n/a,1b: label of non-response
+EC04Q04A,2789,n/a,1b: label of non-response
+EC04Q04B,2789,n/a,1b: label of non-response
+EC04Q04C,2789,n/a,1b: label of non-response
+EC04Q05A,2789,n/a,1b: label of non-response
+EC04Q05B,2789,n/a,1b: label of non-response
+EC04Q05C,2789,n/a,1b: label of non-response
+EC04Q06A,2789,n/a,1b: label of non-response
+EC04Q06B,2789,n/a,1b: label of non-response
+EC04Q06C,2789,n/a,1b: label of non-response
+EC05Q01,2789,n/a,1b: label of non-response
+EC06Q01,2789,n/a,1b: label of non-response
+EC07Q01,2789,n/a,1b: label of non-response
+EC07Q02,2789,n/a,1b: label of non-response
+EC07Q03,2789,n/a,1b: label of non-response
+EC07Q04,2789,n/a,1b: label of non-response
+EC07Q05,2789,n/a,1b: label of non-response
+EC08Q01,2789,n/a,1b: label of non-response
+EC08Q02,2789,n/a,1b: label of non-response
+EC08Q03,2789,n/a,1b: label of non-response
+EC08Q04,2789,n/a,1b: label of non-response
+EC09Q03,2789,n/a,1b: label of non-response
+EC10Q01,2789,n/a,1b: label of non-response
+EC11Q02,2789,n/a,1b: label of non-response
+EC11Q03,2789,n/a,1b: label of non-response
+EC12Q01,2789,n/a,1b: label of non-response
+ST22Q01,2789,n/a,1b: label of non-response
+ST23Q01,2789,n/a,1b: label of non-response
+ST23Q02,2789,n/a,1b: label of non-response
+ST23Q03,2789,n/a,1b: label of non-response
+ST23Q04,2789,n/a,1b: label of non-response
+ST23Q05,2789,n/a,1b: label of non-response
+ST23Q06,2789,n/a,1b: label of non-response
+ST23Q07,2789,n/a,1b: label of non-response
+ST23Q08,2789,n/a,1b: label of non-response
+ST24Q01,2789,n/a,1b: label of non-response
+ST24Q02,2789,n/a,1b: label of non-response
+ST24Q03,2789,n/a,1b: label of non-response
+CULTDIST,2789,missing,1b: label of non-response
+HERITCUL,2789,missing,1b: label of non-response
+HOSTCUL,2789,missing,1b: label of non-response
+INFOCAR,2789,missing,1b: label of non-response
+INFOJOB1,2789,missing,1b: label of non-response
+INFOJOB2,2789,missing,1b: label of non-response
+LANGCOMM,2789,miss,1b: label of non-response
+LANGRPPD,2789,miss,1b: label of non-response
+SC16Q11,2789,n/a,1b: label of non-response
+ST21Q01,2709,invalid; miss; n/a,1b: label of non-response
+ASSESS,2625,invalid; n/a,1b: label of non-response
+PM803Q01R,2147,invalid; missing; n/a,1b: label of non-response
+PM464Q01R,2060,invalid; missing; n/a,1b: label of non-response
+PM034Q01R,2021,invalid; missing; n/a,1b: label of non-response
+ANCMATWKETH,1886,missing,1b: label of non-response
+ANCSUBNORM,1884,missing,1b: label of non-response
+ANCINSTMOT,1883,missing,1b: label of non-response
+ANCINTMAT,1883,missing,1b: label of non-response
+ST57Q02,1131,invalid; miss; n/a,1b: label of non-response
+ST57Q04,1068,invalid; miss; n/a,1b: label of non-response
+ST57Q03,1060,invalid; miss; n/a,1b: label of non-response
+ST57Q06,1023,invalid; miss; n/a,1b: label of non-response
+ST57Q05,1019,invalid; miss; n/a,1b: label of non-response
+ST57Q01,1016,invalid; miss; n/a,1b: label of non-response
+ANCSTUDREL,992,missing,1b: label of non-response
+SC10Q42,991,invalid; miss,1b: label of non-response
+ANCBELONG,990,missing,1b: label of non-response
+SC10Q52,989,invalid; miss,1b: label of non-response
+ANCATTLNACT,988,missing,1b: label of non-response
+ANCATSCHL,987,missing,1b: label of non-response
+ANCSCMAT,987,missing,1b: label of non-response
+ST48Q05,986,invalid; miss; n/a,1b: label of non-response
+ST55Q04,986,invalid; miss; n/a,1b: label of non-response
+ANCMTSUP,985,missing,1b: label of non-response
+ANCCOGACT,984,missing,1b: label of non-response
+ANCCLSMAN,983,missing,1b: label of non-response
+ST55Q03,981,invalid; miss; n/a,1b: label of non-response
+ST82Q02,978,invalid; miss; n/a,1b: label of non-response
+ST48Q04,977,invalid; miss; n/a,1b: label of non-response
+ST80Q09,977,invalid; miss; n/a,1b: label of non-response
+ST48Q01,976,invalid; miss; n/a,1b: label of non-response
+ST62Q11,976,invalid; miss; n/a,1b: label of non-response
+ST87Q05,975,invalid; miss; n/a,1b: label of non-response
+ST55Q01,974,invalid; miss; n/a,1b: label of non-response
+ST79Q04,974,invalid; miss; n/a,1b: label of non-response
+ST87Q03,974,invalid; miss; n/a,1b: label of non-response
+ST62Q10,971,invalid; miss; n/a,1b: label of non-response
+ST87Q06,971,invalid; miss; n/a,1b: label of non-response
+ST91Q04,971,invalid; miss; n/a,1b: label of non-response
+ST48Q02,970,invalid; miss; n/a,1b: label of non-response
+ST53Q03,970,invalid; miss; n/a,1b: label of non-response
+ST82Q03,970,invalid; miss; n/a,1b: label of non-response
+ST84Q01,969,invalid; miss; n/a,1b: label of non-response
+ST87Q04,969,invalid; miss; n/a,1b: label of non-response
+ST87Q09,969,invalid; miss; n/a,1b: label of non-response
+ST48Q03,968,invalid; miss; n/a,1b: label of non-response
+ST62Q01,968,invalid; miss; n/a,1b: label of non-response
+ST62Q04,968,invalid; miss; n/a,1b: label of non-response
+ST87Q02,968,invalid; miss; n/a,1b: label of non-response
+ST42Q07,967,invalid; miss; n/a,1b: label of non-response
+ST53Q04,967,invalid; miss; n/a,1b: label of non-response
+ST62Q08,967,invalid; miss; n/a,1b: label of non-response
+ST79Q05,967,invalid; miss; n/a,1b: label of non-response
+ST87Q08,967,invalid; miss; n/a,1b: label of non-response
+ST82Q01,966,invalid; miss; n/a,1b: label of non-response
+ST87Q01,966,invalid; miss; n/a,1b: label of non-response
+ST87Q07,966,invalid; miss; n/a,1b: label of non-response
+ST42Q03,965,invalid; miss; n/a,1b: label of non-response
+ST42Q08,965,invalid; miss; n/a,1b: label of non-response
+ST42Q09,965,invalid; miss; n/a,1b: label of non-response
+ST62Q03,965,invalid; miss; n/a,1b: label of non-response
+ST62Q13,965,invalid; miss; n/a,1b: label of non-response
+ST91Q03,965,invalid; miss; n/a,1b: label of non-response
+ST62Q07,964,invalid; miss; n/a,1b: label of non-response
+ST79Q06,964,invalid; miss; n/a,1b: label of non-response
+ST79Q11,964,invalid; miss; n/a,1b: label of non-response
+ST79Q12,964,invalid; miss; n/a,1b: label of non-response
+ST86Q05,964,invalid; miss; n/a,1b: label of non-response
+ST91Q02,964,invalid; miss; n/a,1b: label of non-response
+ST62Q15,963,invalid; miss; n/a,1b: label of non-response
+ST79Q08,963,invalid; miss; n/a,1b: label of non-response
+ST80Q07,963,invalid; miss; n/a,1b: label of non-response
+ST80Q08,963,invalid; miss; n/a,1b: label of non-response
+ST86Q03,963,invalid; miss; n/a,1b: label of non-response
+ST91Q06,963,invalid; miss; n/a,1b: label of non-response
+OUTHOURS,963,missing,1b: label of non-response
+ST42Q05,962,invalid; miss; n/a,1b: label of non-response
+ST79Q10,962,invalid; miss; n/a,1b: label of non-response
+ST80Q06,962,invalid; miss; n/a,1b: label of non-response
+ST80Q10,962,invalid; miss; n/a,1b: label of non-response
+ST84Q03,962,invalid; miss; n/a,1b: label of non-response
+ST79Q07,961,invalid; miss; n/a,1b: label of non-response
+ST80Q05,961,invalid; miss; n/a,1b: label of non-response
+ST91Q05,961,invalid; miss; n/a,1b: label of non-response
+ST53Q02,960,invalid; miss; n/a,1b: label of non-response
+ST62Q06,960,invalid; miss; n/a,1b: label of non-response
+ST86Q04,960,invalid; miss; n/a,1b: label of non-response
+ST42Q06,959,invalid; miss; n/a,1b: label of non-response
+ST42Q10,959,invalid; miss; n/a,1b: label of non-response
+ST55Q02,959,invalid; miss; n/a,1b: label of non-response
+ST61Q04,959,invalid; miss; n/a,1b: label of non-response
+ST61Q06,959,invalid; miss; n/a,1b: label of non-response
+ST61Q07,959,invalid; miss; n/a,1b: label of non-response
+ST79Q03,959,invalid; miss; n/a,1b: label of non-response
+ST84Q02,959,invalid; miss; n/a,1b: label of non-response
+ST42Q02,958,invalid; miss; n/a,1b: label of non-response
+ST42Q04,958,invalid; miss; n/a,1b: label of non-response
+ST53Q01,958,invalid; miss; n/a,1b: label of non-response
+ST61Q08,958,invalid; miss; n/a,1b: label of non-response
+ST77Q05,958,invalid; miss; n/a,1b: label of non-response
+ST77Q06,958,invalid; miss; n/a,1b: label of non-response
+ST79Q02,958,invalid; miss; n/a,1b: label of non-response
+ST80Q11,958,invalid; miss; n/a,1b: label of non-response
+ST86Q02,958,invalid; miss; n/a,1b: label of non-response
+ST88Q02,958,invalid; miss; n/a,1b: label of non-response
+ST88Q03,958,invalid; miss; n/a,1b: label of non-response
+ST89Q05,958,invalid; miss; n/a,1b: label of non-response
+ST91Q01,958,miss; n/a,1b: label of non-response
+ST62Q02,957,invalid; miss; n/a,1b: label of non-response
+ST62Q09,957,invalid; miss; n/a,1b: label of non-response
+ST79Q17,957,invalid; miss; n/a,1b: label of non-response
+ST85Q04,957,invalid; miss; n/a,1b: label of non-response
+ST89Q03,957,invalid; miss; n/a,1b: label of non-response
+ST42Q01,956,invalid; miss; n/a,1b: label of non-response
+ST62Q12,956,invalid; miss; n/a,1b: label of non-response
+ST62Q16,956,invalid; miss; n/a,1b: label of non-response
+ST75Q02,956,invalid; miss; n/a,1b: label of non-response
+ST77Q02,956,invalid; miss; n/a,1b: label of non-response
+ST77Q04,956,invalid; miss; n/a,1b: label of non-response
+ST79Q15,956,invalid; miss; n/a,1b: label of non-response
+ST80Q04,956,invalid; miss; n/a,1b: label of non-response
+ST88Q01,956,invalid; miss; n/a,1b: label of non-response
+ST88Q04,956,invalid; miss; n/a,1b: label of non-response
+ST62Q17,955,invalid; miss; n/a,1b: label of non-response
+ST77Q01,955,invalid; miss; n/a,1b: label of non-response
+ST86Q01,955,miss; n/a,1b: label of non-response
+ST89Q02,955,invalid; miss; n/a,1b: label of non-response
+ST89Q04,955,invalid; miss; n/a,1b: label of non-response
+STUDREL,955,missing,1b: label of non-response
+ST74Q02,954,invalid; miss; n/a,1b: label of non-response
+ST79Q01,954,invalid; miss; n/a,1b: label of non-response
+ST83Q01,954,invalid; miss; n/a,1b: label of non-response
+ST85Q01,954,invalid; miss; n/a,1b: label of non-response
+ST85Q02,954,invalid; miss; n/a,1b: label of non-response
+ST85Q03,954,invalid; miss; n/a,1b: label of non-response
+ATTLNACT,954,missing,1b: label of non-response
+BELONG,954,missing,1b: label of non-response
+TCHBEHSO,954,missing,1b: label of non-response
+ST61Q05,953,invalid; miss; n/a,1b: label of non-response
+ST62Q19,953,invalid; miss; n/a,1b: label of non-response
+ST75Q01,953,invalid; miss; n/a,1b: label of non-response
+ST76Q02,953,invalid; miss; n/a,1b: label of non-response
+ST81Q02,953,invalid; miss; n/a,1b: label of non-response
+ST83Q02,953,invalid; miss; n/a,1b: label of non-response
+FAMCONC,953,missing,1b: label of non-response
+TCHBEHFA,953,missing,1b: label of non-response
+ST61Q02,952,invalid; miss; n/a,1b: label of non-response
+ST61Q03,952,invalid; miss; n/a,1b: label of non-response
+ST61Q09,952,invalid; miss; n/a,1b: label of non-response
+ST81Q01,952,invalid; miss; n/a,1b: label of non-response
+ST81Q03,952,invalid; miss; n/a,1b: label of non-response
+ST81Q04,952,invalid; miss; n/a,1b: label of non-response
+ST83Q03,952,miss; n/a,1b: label of non-response
+ST83Q04,952,invalid; miss; n/a,1b: label of non-response
+ATSCHL,952,missing,1b: label of non-response
+ST93Q04,951,invalid; miss; n/a,1b: label of non-response
+COGACT,951,missing,1b: label of non-response
+EXPUREM,951,missing,1b: label of non-response
+MTSUP,951,missing,1b: label of non-response
+ST73Q01,950,invalid; miss; n/a,1b: label of non-response
+ST73Q02,950,invalid; miss; n/a,1b: label of non-response
+ST74Q01,950,invalid; miss; n/a,1b: label of non-response
+ST80Q01,950,invalid; miss; n/a,1b: label of non-response
+ST81Q05,950,invalid; miss; n/a,1b: label of non-response
+ANXMAT,950,missing,1b: label of non-response
+CLSMAN,950,missing,1b: label of non-response
+TCHBEHTD,950,missing,1b: label of non-response
+ST76Q01,949,invalid; miss; n/a,1b: label of non-response
+EXAPPLM,949,missing,1b: label of non-response
+SCMAT,949,missing,1b: label of non-response
+ST61Q01,948,invalid; miss; n/a,1b: label of non-response
+TEACHSUP,948,missing,1b: label of non-response
+MATINTFC,947,missing,1b: label of non-response
+ST71Q01,946,invalid; miss; n/a,1b: label of non-response
+DISCLIMA,945,missing,1b: label of non-response
+FAMCON,944,missing,1b: label of non-response
+ST93Q06,940,invalid; miss; n/a,1b: label of non-response
+ST18Q01,938,invalid; miss; n/a,1b: label of non-response
+ST96Q05,938,invalid; miss; n/a,1b: label of non-response
+ST43Q04,937,invalid; miss; n/a,1b: label of non-response
+ST96Q01,937,invalid; miss; n/a,1b: label of non-response
+ST72Q01,936,miss; n/a,1b: label of non-response
+ST96Q03,936,invalid; miss; n/a,1b: label of non-response
+ST101Q03,936,invalid; miss; n/a,1b: label of non-response
+ST35Q06,935,invalid; miss; n/a,1b: label of non-response
+ST44Q04,935,invalid; miss; n/a,1b: label of non-response
+ST69Q01,935,n/a,1b: label of non-response
+ST69Q02,935,n/a,1b: label of non-response
+ST69Q03,935,n/a,1b: label of non-response
+ST70Q01,935,n/a,1b: label of non-response
+ST70Q02,935,n/a,1b: label of non-response
+ST70Q03,935,n/a,1b: label of non-response
+ST104Q04,935,invalid; miss; n/a,1b: label of non-response
+LMINS,935,n/a,1b: label of non-response
+MMINS,935,n/a,1b: label of non-response
+SMINS,935,n/a,1b: label of non-response
+ST18Q04,934,invalid; miss; n/a,1b: label of non-response
+ST44Q08,934,invalid; miss; n/a,1b: label of non-response
+ST46Q07,934,invalid; miss; n/a,1b: label of non-response
+ST94Q09,934,invalid; miss; n/a,1b: label of non-response
+ST96Q02,934,invalid; miss; n/a,1b: label of non-response
+ST104Q06,934,invalid; miss; n/a,1b: label of non-response
+ST44Q07,933,invalid; miss; n/a,1b: label of non-response
+ST46Q03,933,invalid; miss; n/a,1b: label of non-response
+ST104Q01,933,invalid; miss; n/a,1b: label of non-response
+ST29Q04,932,invalid; miss; n/a,1b: label of non-response
+ST44Q03,932,invalid; miss; n/a,1b: label of non-response
+ST104Q05,932,invalid; miss; n/a,1b: label of non-response
+ST44Q05,931,invalid; miss; n/a,1b: label of non-response
+ST49Q03,931,invalid; miss; n/a,1b: label of non-response
+ST49Q04,931,invalid; miss; n/a,1b: label of non-response
+ST101Q02,931,invalid; miss; n/a,1b: label of non-response
+ST46Q08,930,invalid; miss; n/a,1b: label of non-response
+ST93Q03,930,invalid; miss; n/a,1b: label of non-response
+ST101Q01,930,invalid; miss; n/a,1b: label of non-response
+ST29Q03,929,invalid; miss; n/a,1b: label of non-response
+ST37Q05,929,invalid; miss; n/a,1b: label of non-response
+ST44Q01,929,invalid; miss; n/a,1b: label of non-response
+ST46Q04,929,invalid; miss; n/a,1b: label of non-response
+ST46Q05,929,invalid; miss; n/a,1b: label of non-response
+ST46Q06,929,invalid; miss; n/a,1b: label of non-response
+ST93Q07,929,invalid; miss; n/a,1b: label of non-response
+ST101Q05,929,invalid; miss; n/a,1b: label of non-response
+ST43Q02,928,invalid; miss; n/a,1b: label of non-response
+ST49Q02,928,invalid; miss; n/a,1b: label of non-response
+ST49Q05,928,invalid; miss; n/a,1b: label of non-response
+ST49Q09,928,invalid; miss; n/a,1b: label of non-response
+ST94Q10,928,invalid; miss; n/a,1b: label of non-response
+ST29Q02,927,invalid; miss; n/a,1b: label of non-response
+ST35Q03,927,invalid; miss; n/a,1b: label of non-response
+ST35Q04,927,invalid; miss; n/a,1b: label of non-response
+ST37Q03,927,invalid; miss; n/a,1b: label of non-response
+ST37Q06,927,invalid; miss; n/a,1b: label of non-response
+ST43Q03,927,invalid; miss; n/a,1b: label of non-response
+ST43Q06,927,invalid; miss; n/a,1b: label of non-response
+ST49Q01,927,invalid; miss; n/a,1b: label of non-response
+ST49Q07,927,invalid; miss; n/a,1b: label of non-response
+ST37Q04,926,invalid; miss; n/a,1b: label of non-response
+ST37Q07,926,invalid; miss; n/a,1b: label of non-response
+ST43Q05,926,invalid; miss; n/a,1b: label of non-response
+ST46Q02,926,invalid; miss; n/a,1b: label of non-response
+ST49Q06,926,invalid; miss; n/a,1b: label of non-response
+ST93Q01,926,invalid; miss; n/a,1b: label of non-response
+ST46Q09,925,invalid; miss; n/a,1b: label of non-response
+ST94Q06,925,invalid; miss; n/a,1b: label of non-response
+ST29Q01,924,invalid; miss; n/a,1b: label of non-response
+ST35Q05,924,invalid; miss; n/a,1b: label of non-response
+ST37Q01,924,invalid; miss; n/a,1b: label of non-response
+ST37Q02,924,invalid; miss; n/a,1b: label of non-response
+ST46Q01,924,invalid; miss; n/a,1b: label of non-response
+PERSEV,924,missing,1b: label of non-response
+ST29Q06,923,invalid; miss; n/a,1b: label of non-response
+ST37Q08,923,invalid; miss; n/a,1b: label of non-response
+FAILMAT,923,missing,1b: label of non-response
+MATWKETH,923,missing,1b: label of non-response
+ST29Q05,922,invalid; miss; n/a,1b: label of non-response
+ST35Q01,922,invalid; miss; n/a,1b: label of non-response
+ST35Q02,921,invalid; miss; n/a,1b: label of non-response
+ST94Q05,921,invalid; miss; n/a,1b: label of non-response
+ST94Q14,921,invalid; miss; n/a,1b: label of non-response
+ST29Q07,920,invalid; miss; n/a,1b: label of non-response
+ST29Q08,920,invalid; miss; n/a,1b: label of non-response
+ST43Q01,920,invalid; miss; n/a,1b: label of non-response
+MATBEH,919,missing,1b: label of non-response
+OPENPS,919,missing,1b: label of non-response
+SUBNORM,919,missing,1b: label of non-response
+MATHEFF,918,missing,1b: label of non-response
+INSTMOT,917,missing,1b: label of non-response
+INTMAT,917,missing,1b: label of non-response
+SC10Q22,905,invalid; miss,1b: label of non-response
+SC10Q62,888,invalid; miss,1b: label of non-response
+SC10Q12,853,invalid; miss,1b: label of non-response
+ST11Q06,823,invalid; miss; n/a,1b: label of non-response
+timss_f_edu,791,dont know or omitted or invalid,1b: label of non-response
+SC09Q22,741,invalid; miss,1b: label of non-response
+SC09Q32,739,invalid; miss,1b: label of non-response
+ST18Q02,733,invalid; miss; n/a,1b: label of non-response
+ST14Q04,702,invalid; miss; n/a,1b: label of non-response
+ST14Q01,688,invalid; miss; n/a,1b: label of non-response
+ST11Q05,670,invalid; miss; n/a,1b: label of non-response
+ST18Q03,654,invalid; miss; n/a,1b: label of non-response
+SC44Q06,621,miss,1b: label of non-response
+ST11Q04,596,invalid; miss; n/a,1b: label of non-response
+ST11Q03,558,invalid; miss; n/a,1b: label of non-response
+SC10Q51,550,invalid; miss,1b: label of non-response
+BFMJ2,546,invalid; miss; n/a,1b: label of non-response
+SC09Q12,518,invalid; miss,1b: label of non-response
+SC32Q08,456,invalid; miss,1b: label of non-response
+ST14Q03,449,invalid; miss; n/a,1b: label of non-response
+ST14Q02,407,invalid; miss; n/a,1b: label of non-response
+NP_f_edu1,407,dont know or omitted or invalid,1b: label of non-response
+timss_m_edu,377,dont know or omitted or invalid,1b: label of non-response
+SC02Q04,347,invalid; miss,1b: label of non-response
+ST19Q01,340,invalid; miss; n/a,1b: label of non-response
+PROPCERT,333,invalid; miss,1b: label of non-response
+BMMJ1,327,invalid; miss; n/a,1b: label of non-response
+ST17Q01,326,invalid; miss; n/a,1b: label of non-response
+SC51Q02,307,invalid; miss,1b: label of non-response
+pisa_stu.fisced,280,missing,1b: label of non-response
+w10.fisced,274,missing,1b: label of non-response
+FAMSTRUC,252,missing,1b: label of non-response
+SC10Q41,248,invalid; miss,1b: label of non-response
+ST11Q02,232,invalid; miss; n/a,1b: label of non-response
+STRATIO,224,miss,1b: label of non-response
+PROPMA5A,223,invalid; miss,1b: label of non-response
+SC09Q21,218,invalid; miss,1b: label of non-response
+PROPMATH,211,invalid; miss,1b: label of non-response
+SMRATIO,210,invalid; miss,1b: label of non-response
+father_edu,210,dont know or omitted or invalid,1b: label of non-response
+NP_m_edu1,205,dont know or omitted or invalid,1b: label of non-response
+SC46Q07,178,miss,1b: label of non-response
+PROPQUAL,173,invalid; miss,1b: label of non-response
+SC51Q01,172,invalid; miss,1b: label of non-response
+SC02Q03,163,invalid; miss,1b: label of non-response
+SC46Q08,161,miss,1b: label of non-response
+SC52Q02,161,miss,1b: label of non-response
+fQ5_coded,158,no answer,1b: label of non-response
+fQ4_coded,155,no valid answer,1b: label of non-response
+SC02Q02,150,invalid; miss,1b: label of non-response
+SC22Q07,136,invalid; miss,1b: label of non-response
+SC46Q02,126,invalid; miss,1b: label of non-response
+ST20Q03,123,invalid; missing; n/a,1b: label of non-response
+SC09Q11,119,invalid; miss,1b: label of non-response
+SC46Q03,117,invalid; miss,1b: label of non-response
+SC46Q05,117,miss,1b: label of non-response
+SC07Q01,114,miss,1b: label of non-response
+SC07Q02,114,miss,1b: label of non-response
+SCHSIZE,114,miss,1b: label of non-response
+SC10Q11,112,invalid; miss,1b: label of non-response
+SC16Q07,110,miss,1b: label of non-response
+SC35Q02,110,invalid; miss,1b: label of non-response
+SC16Q08,108,miss,1b: label of non-response
+ST26Q13,104,invalid; miss; n/a,1b: label of non-response
+SC46Q04,99,miss,1b: label of non-response
+SC46Q09,99,miss,1b: label of non-response
+SC15Q02,98,miss,1b: label of non-response
+SC47Q01,97,invalid; miss,1b: label of non-response
+SC14Q04,96,miss,1b: label of non-response
+SC16Q09,94,miss,1b: label of non-response
+SC46Q01,94,invalid; miss,1b: label of non-response
+SC16Q02,92,miss,1b: label of non-response
+SC14Q03,90,invalid; miss,1b: label of non-response
+RATCOMP,90,miss,1b: label of non-response
+IC01Q06,89,invalid; miss; n/a,1b: label of non-response
+SC10Q21,89,invalid; miss,1b: label of non-response
+SC22Q08,88,miss,1b: label of non-response
+SC46Q06,87,miss,1b: label of non-response
+ST13Q01,85,invalid; miss; n/a,1b: label of non-response
+SC16Q05,85,miss,1b: label of non-response
+SC21Q05,85,missing,1b: label of non-response
+MATHEXC,85,miss,1b: label of non-response
+SC25Q11,84,invalid; miss,1b: label of non-response
+SC35Q01,80,invalid; miss,1b: label of non-response
+IC08Q03,79,invalid; miss; n/a,1b: label of non-response
+IC01Q03,77,invalid; miss; n/a,1b: label of non-response
+ST26Q16,76,invalid; miss; n/a,1b: label of non-response
+IC01Q02,76,invalid; miss; n/a,1b: label of non-response
+IC01Q11,76,invalid; miss; n/a,1b: label of non-response
+IC01Q05,75,invalid; miss; n/a,1b: label of non-response
+SC14Q11,75,miss,1b: label of non-response
+SC14Q12,75,miss,1b: label of non-response
+bsbg06b,75,omitted or invalid,1b: label of non-response
+ST26Q09,74,invalid; miss; n/a,1b: label of non-response
+ST15Q01,73,invalid; miss; n/a,1b: label of non-response
+IC02Q03,73,invalid; miss; n/a,1b: label of non-response
+SC23Q01,73,miss,1b: label of non-response
+IC08Q04,72,invalid; miss; n/a,1b: label of non-response
+ST26Q17,71,invalid; miss; n/a,1b: label of non-response
+IC08Q05,71,invalid; miss; n/a,1b: label of non-response
+IC10Q03,71,invalid; miss; n/a,1b: label of non-response
+SC14Q01,71,miss,1b: label of non-response
+SC14Q06,71,miss,1b: label of non-response
+SC14Q10,71,miss,1b: label of non-response
+SC16Q03,71,miss,1b: label of non-response
+SC14Q09,70,miss,1b: label of non-response
+SC25Q12,70,invalid; miss,1b: label of non-response
+IC10Q06,69,invalid; miss; n/a,1b: label of non-response
+IC10Q07,69,invalid; miss; n/a,1b: label of non-response
+IC02Q02,68,invalid; miss; n/a,1b: label of non-response
+IC10Q04,68,invalid; miss; n/a,1b: label of non-response
+SC11Q02,68,miss,1b: label of non-response
+SC11Q03,68,miss,1b: label of non-response
+COMPWEB,68,invalid; miss,1b: label of non-response
+IC10Q08,67,invalid; miss; n/a,1b: label of non-response
+IC08Q01,66,invalid; miss; n/a,1b: label of non-response
+IC10Q02,66,invalid; miss; n/a,1b: label of non-response
+IC11Q01,66,invalid; miss; n/a,1b: label of non-response
+SC52Q01,66,miss,1b: label of non-response
+IC01Q07,65,invalid; miss; n/a,1b: label of non-response
+IC02Q07,65,invalid; miss; n/a,1b: label of non-response
+IC10Q01,65,invalid; miss; n/a,1b: label of non-response
+IC22Q06,65,invalid; miss; n/a,1b: label of non-response
+SC11Q01,65,miss,1b: label of non-response
+IC11Q03,64,invalid; miss; n/a,1b: label of non-response
+IC11Q04,64,invalid; miss; n/a,1b: label of non-response
+SC14Q13,64,miss,1b: label of non-response
+fQ79_coded,64,no valid answer,1b: label of non-response
+IC08Q08,63,invalid; miss; n/a,1b: label of non-response
+IC11Q05,63,invalid; miss; n/a,1b: label of non-response
+SC45Q01,63,invalid; miss,1b: label of non-response
+fQ24_coded,63,no valid answer,1b: label of non-response
+IC08Q02,62,invalid; miss; n/a,1b: label of non-response
+IC10Q05,62,invalid; miss; n/a,1b: label of non-response
+IC10Q09,62,invalid; miss; n/a,1b: label of non-response
+fQ25_coded,62,no answer,1b: label of non-response
+IC01Q01,61,invalid; miss; n/a,1b: label of non-response
+IC08Q07,61,invalid; miss; n/a,1b: label of non-response
+IC09Q05,61,invalid; miss; n/a,1b: label of non-response
+IC11Q02,61,invalid; miss; n/a,1b: label of non-response
+IC11Q06,61,invalid; miss; n/a,1b: label of non-response
+SC13Q02,61,miss,1b: label of non-response
+ST26Q05,60,invalid; miss; n/a,1b: label of non-response
+ST26Q11,60,invalid; miss; n/a,1b: label of non-response
+SCMATBUI,60,miss,1b: label of non-response
+IC09Q04,59,invalid; miss; n/a,1b: label of non-response
+IC09Q06,59,invalid; miss; n/a,1b: label of non-response
+IC22Q08,59,invalid; miss; n/a,1b: label of non-response
+SC16Q01,59,miss,1b: label of non-response
+IC22Q04,58,invalid; miss; n/a,1b: label of non-response
+SC09Q31,58,invalid; miss,1b: label of non-response
+IC08Q06,57,invalid; miss; n/a,1b: label of non-response
+IC08Q09,57,invalid; miss; n/a,1b: label of non-response
+IC09Q07,57,invalid; miss; n/a,1b: label of non-response
+IC22Q02,57,invalid; miss; n/a,1b: label of non-response
+SC22Q10,57,miss,1b: label of non-response
+IC09Q03,56,invalid; miss; n/a,1b: label of non-response
+IC22Q01,56,invalid; miss; n/a,1b: label of non-response
+SC14Q02,56,miss,1b: label of non-response
+SC14Q05,56,miss,1b: label of non-response
+IC01Q08,55,invalid; miss; n/a,1b: label of non-response
+IC01Q09,55,invalid; miss; n/a,1b: label of non-response
+IC02Q05,55,invalid; miss; n/a,1b: label of non-response
+IC08Q11,55,invalid; miss; n/a,1b: label of non-response
+IC09Q02,55,invalid; miss; n/a,1b: label of non-response
+SC25Q08,55,miss,1b: label of non-response
+ST26Q08,54,invalid; miss; n/a,1b: label of non-response
+IC22Q07,54,invalid; miss; n/a,1b: label of non-response
+ST27Q04,52,invalid; miss; n/a,1b: label of non-response
+IC09Q01,52,invalid; miss; n/a,1b: label of non-response
+IC11Q07,52,invalid; miss; n/a,1b: label of non-response
+IMMIG,52,missing,1b: label of non-response
+USESCH,52,missing,1b: label of non-response
+SC13Q01,52,miss,1b: label of non-response
+SC22Q06,52,miss,1b: label of non-response
+ST11Q01,51,miss; n/a,1b: label of non-response
+ICTATTNEG,51,missing,1b: label of non-response
+ICTATTPOS,51,missing,1b: label of non-response
+SC14Q08,51,miss,1b: label of non-response
+IC02Q01,50,invalid; miss; n/a,1b: label of non-response
+USEMATH,50,missing,1b: label of non-response
+CREACTIV,50,miss,1b: label of non-response
+IC01Q04,49,invalid; miss; n/a,1b: label of non-response
+SC25Q09,49,miss,1b: label of non-response
+ST07Q02,48,invalid; miss; n/a,1b: label of non-response
+ST20Q02,48,invalid; missing; n/a,1b: label of non-response
+HOMSCH,48,missing,1b: label of non-response
+fQ30_coded,48,no valid response,1b: label of non-response
+SC10Q61,47,invalid; miss,1b: label of non-response
+SC25Q02,47,miss,1b: label of non-response
+SC25Q03,47,miss,1b: label of non-response
+SC25Q04,47,miss,1b: label of non-response
+IC01Q10,46,invalid; miss; n/a,1b: label of non-response
+fQ27_spo_coded,46,no valid response,1b: label of non-response
+ST26Q07,45,invalid; miss; n/a,1b: label of non-response
+SC13Q03,45,miss,1b: label of non-response
+fQ31_coded,45,no valid response,1b: label of non-response
+bsbg06a,45,omitted or invalid,1b: label of non-response
+ST26Q03,44,invalid; miss; n/a,1b: label of non-response
+SC02Q01,44,invalid,1b: label of non-response
+SC16Q04,44,miss,1b: label of non-response
+SC22Q14,44,miss,1b: label of non-response
+ST27Q03,43,invalid; miss; n/a,1b: label of non-response
+IC02Q04,42,invalid; miss; n/a,1b: label of non-response
+IC02Q06,42,invalid; miss; n/a,1b: label of non-response
+SC14Q07,41,miss,1b: label of non-response
+SC25Q01,41,miss,1b: label of non-response
+SC25Q05,41,miss,1b: label of non-response
+SC25Q10,41,miss,1b: label of non-response
+fQ33_coded,41,no valid response,1b: label of non-response
+TCSHORT,40,miss,1b: label of non-response
+fQ32_coded,40,no valid response,1b: label of non-response
+ST26Q02,39,invalid; miss; n/a,1b: label of non-response
+ST26Q12,39,invalid; miss; n/a,1b: label of non-response
+CULTPOS,39,missing,1b: label of non-response
+ENTUSE,39,missing,1b: label of non-response
+pisa_stu.misced,39,missing,1b: label of non-response
+SC22Q18,39,miss,1b: label of non-response
+fQ34_coded,39,no valid response,1b: label of non-response
+iQ63_numbers,39,not valid value / suspicious answer,2b: text-labelled code on a continuous item
+ST27Q05,38,invalid; miss; n/a,1b: label of non-response
+SC22Q09,38,miss,1b: label of non-response
+w10.misced,38,missing,1b: label of non-response
+ST26Q10,37,invalid; miss; n/a,1b: label of non-response
+IC04Q01,37,invalid; miss; n/a,1b: label of non-response
+SC34Q20,37,miss; n/a,1b: label of non-response
+ST26Q15,36,miss; n/a,1b: label of non-response
+ICTHOME,36,missing,1b: label of non-response
+SCMATEDU,36,miss,1b: label of non-response
+Vuz_code,36,academy of labour and social relations; academy of the investigative committee of russian federation; altai institute of financial management; altai state medical university; altai state pedagogical academy; altai state technical university; altai state university; amur state medical academy; amur state university; civil defence academy emercom; state fire academy of emercom of russia; the academy of law management of the federal penal service of russia,2b: text-labelled code on a continuous item
+SC15Q03,34,miss,1b: label of non-response
+SC22Q19,34,miss,1b: label of non-response
+SC39Q05,34,miss,1b: label of non-response
+ST25Q01,33,invalid; miss; n/a,1b: label of non-response
+mom_edu,32,dont know or omitted or invalid,1b: label of non-response
+ST26Q06,30,invalid; miss; n/a,1b: label of non-response
+SC29Q02,29,miss,1b: label of non-response
+ST26Q04,28,invalid; miss; n/a,1b: label of non-response
+ST27Q02,28,invalid; miss; n/a,1b: label of non-response
+SC15Q01,28,miss,1b: label of non-response
+ST06Q01,27,invalid; miss; n/a,1b: label of non-response
+ST27Q01,27,invalid; miss; n/a,1b: label of non-response
+ICTSCH,27,missing,1b: label of non-response
+SC22Q05,27,miss,1b: label of non-response
+IC03Q01,26,invalid; miss; n/a,1b: label of non-response
+ESCS,26,missing,1b: label of non-response
+hisced,26,missing,1b: label of non-response
+PARED,26,missing,1b: label of non-response
+SC22Q01,26,miss,1b: label of non-response
+kQ69,26,difficult to answer,2b: text-labelled code on a continuous item
+SC16Q06,25,miss,1b: label of non-response
+ST26Q01,24,invalid; miss; n/a,1b: label of non-response
+ST28Q01,24,invalid; miss; n/a,1b: label of non-response
+TIMEINT,24,invalid,1b: label of non-response
+ST26Q14,22,invalid; miss; n/a,1b: label of non-response
+SC15Q04,22,invalid; miss,1b: label of non-response
+SC19Q01,22,miss,1b: label of non-response
+SC22Q15,22,miss,1b: label of non-response
+SC22Q17,22,miss,1b: label of non-response
+SC25Q07,22,invalid; miss,1b: label of non-response
+ST20Q01,21,invalid; missing; n/a,1b: label of non-response
+SC19Q02,21,miss,1b: label of non-response
+SC34Q22,21,miss,1b: label of non-response
+SC34Q18,20,miss; n/a,1b: label of non-response
+SC34Q19,20,miss; n/a,1b: label of non-response
+fQ71_coded,20,no answer,1b: label of non-response
+SC22Q13,19,miss,1b: label of non-response
+SC24Q01,19,miss,1b: label of non-response
+eQ19_cur_r_coded,19,"no answer, invalid answer",1b: label of non-response
+SC34Q17,18,miss,1b: label of non-response
+SC18Q05,17,miss,1b: label of non-response
+SC22Q16,17,miss,1b: label of non-response
+ABGMATH,17,miss,1b: label of non-response
+ST09Q01,16,invalid; miss; n/a,1b: label of non-response
+HEDRES,16,missing,1b: label of non-response
+SC16Q10,16,miss,1b: label of non-response
+SC27Q02,16,miss,1b: label of non-response
+SC34Q01,16,miss,1b: label of non-response
+SC34Q05,16,miss,1b: label of non-response
+SC34Q06,16,miss,1b: label of non-response
+SC34Q07,16,miss,1b: label of non-response
+fQ27_vo_coded,16,no valid response,1b: label of non-response
+ICTRES,15,missing,1b: label of non-response
+SC34Q04,15,miss,1b: label of non-response
+ST05Q01,13,invalid; miss; n/a,1b: label of non-response
+ST07Q01,13,invalid; miss; n/a,1b: label of non-response
+SC40Q03,13,miss,1b: label of non-response
+SC31Q01,12,miss,1b: label of non-response
+WEALTH,11,missing,1b: label of non-response
+SC39Q06,11,miss,1b: label of non-response
+SC22Q11,10,miss,1b: label of non-response
+SC22Q12,10,miss,1b: label of non-response
+TEACCLIM,10,miss,1b: label of non-response
+ST115Q01,9,invalid; miss; n/a,1b: label of non-response
+SC27Q01,9,miss,1b: label of non-response
+SC30Q04,9,miss,1b: label of non-response
+SC31Q07,9,miss,1b: label of non-response
+SC20Q01,8,miss,1b: label of non-response
+HOMEPOS,7,missing,1b: label of non-response
+SC25Q06,7,miss,1b: label of non-response
+SC34Q09,7,miss,1b: label of non-response
+SC34Q16,7,miss,1b: label of non-response
+SC39Q07,7,miss,1b: label of non-response
+SC44Q03,7,miss,1b: label of non-response
+eQ12_1,6,no answer,1b: label of non-response
+ST08Q01,5,invalid; miss; n/a,1b: label of non-response
+SC26Q04,5,miss,1b: label of non-response
+SC31Q05,5,miss,1b: label of non-response
+SC32Q07,5,miss,1b: label of non-response
+SC40Q01,5,miss,1b: label of non-response
+REPEAT,3,missing,1b: label of non-response
+fQ8_spo_coded,3,no valid answer,1b: label of non-response
+fQ12_coded_place1,3,no valid answer,1b: label of non-response
+vuz_spec,2,no answer,1b: label of non-response
+eQ85_2_coded,2,"no answer, invalid answer",1b: label of non-response
+fQ8_vo_coded,2,no valid response,1b: label of non-response
+SC18Q02,1,miss,1b: label of non-response
+SC18Q03,1,miss,1b: label of non-response
+eQ2_2_coded,1,no answer,1b: label of non-response
+SPO_fgos,1,нет ответа,1b: label of non-response
+SPO_code,1,no answer,1b: label of non-response

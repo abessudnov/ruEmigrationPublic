@@ -1,0 +1,27 @@
+classification,group,n,n_emigrants,emigration_rate
+isco_group_wave10,ISCO 24: business/admin prof.,138,13.0,0.09420289855072464
+isco_group_wave10,"ISCO 21,25: science/engineering prof., ICT professionals",295,23.0,0.07796610169491526
+isco_group_wave10,"ISCO 22,23,26: teaching professionals, legal/social/cultural prof.",288,13.0,0.04513888888888889
+isco_group_wave10,ISCO 1: managers,139,4.0,0.02877697841726619
+isco_group_wave10,No ISCO data,520,13.0,0.025
+isco_group_wave10,ISCO 3: technicians/associates,539,11.0,0.02040816326530612
+isco_group_wave10,ISCO 5: service/sales workers,370,4.0,0.010810810810810811
+isco_group_wave10,ISCO 8: plant/machine operators,131,1.0,0.007633587786259542
+isco_group_wave10,ISCO 4: clerks,252,1.0,0.003968253968253968
+isco_group_wave10,ISCO 0: armed forces,60,0.0,0.0
+isco_group_wave10,ISCO 6: agriculture/forestry,9,0.0,0.0
+isco_group_wave10,ISCO 7: craft/trade workers,219,0.0,0.0
+isco_group_wave10,ISCO 9: elementary occupations,52,0.0,0.0
+industry_group_wave10,Media/marketing/PR,46,6.0,0.13043478260869565
+industry_group_wave10,IT,149,13.0,0.087248322147651
+industry_group_wave10,Education,149,9.0,0.06040268456375839
+industry_group_wave10,Other,1167,33.0,0.028277634961439587
+industry_group_wave10,No industry data,781,16.0,0.020486555697823303
+industry_group_wave10,Healthcare,171,3.0,0.017543859649122806
+industry_group_wave10,Construction,151,2.0,0.013245033112582781
+industry_group_wave10,Trade/retail,251,1.0,0.00398406374501992
+industry_group_wave10,Military/security,147,0.0,0.0
+sector_wave10,Private sector,1045,45.0,0.0430622009569378
+sector_wave10,Self-employed/freelance,232,9.0,0.03879310344827586
+sector_wave10,No sector data,1007,18.0,0.01787487586891758
+sector_wave10,State sector,728,11.0,0.01510989010989011

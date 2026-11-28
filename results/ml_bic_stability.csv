@@ -1,0 +1,8 @@
+term,n_kept,share_kept
+bench_english,500,1
+bench_move_abroad,500,1
+bench_prof_isco2,499,0.998
+bench_moscow_spb,457,0.914
+bench_maths,131,0.262
+bench_children,31,0.062
+bench_degree,1,0.002

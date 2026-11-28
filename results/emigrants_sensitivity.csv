@@ -1,0 +1,16 @@
+check,specification,shift,window,total,diff_from_main,pct_diff_from_main
+Main estimate,"OutRush counts with the team's weights, ages on 1 January 2022, 5-year moving average",0,5,830852.285388115,0,0
+Population,Crimea and Sevastopol included,0,5,844883.6209933434,14031.335605228436,1.6887882301092727
+OutRush weighting,Unweighted OutRush counts,0,5,733166.5844313469,-97685.70095676812,-11.757288590851777
+OutRush weighting,"Unweighted counts, reweighted by sex to match TrEC emigrants at ages 26-28",0,5,737293.7967275616,-93558.48866055335,-11.26054417926401
+OutRush ages,OutRush respondents 1 year older,1,5,952493.3600607372,121641.07467262226,14.640517551901567
+OutRush ages,OutRush respondents 2 years older,2,5,1128348.920180286,297496.63479217107,35.80620045513889
+OutRush ages,OutRush respondents 3 years older,3,5,1401279.256576879,570426.971188764,68.655642070275
+Share of emigrants aged 25-29,A fifth larger than among OutRush respondents,0,5,708122.1576383751,-122730.12774973991,-14.771594170004498
+Share of emigrants aged 25-29,A fifth smaller than among OutRush respondents,0,5,1005642.575849215,174790.29046110006,21.037468817871808
+Alignment of ages,"Ages as recorded, cohort at age 27 (the former calculation)",0,5,852833.7476106252,21981.46222251025,2.645652254809905
+Alignment of ages,"Ages as recorded, cohort at age 26",0,5,885276.4359876935,54424.15059957851,6.550400300596815
+Alignment of ages,"Ages as recorded, cohort at age 28",0,5,819270.6988805551,-11581.58650755987,-1.3939405007654004
+Alignment of ages,"Ages as recorded, cohort at its ages in mid-2023",0,5,874897.9989131808,44045.7135250658,5.301268865679387
+Smoothing window,3-year moving average,0,3,795882.9600934129,-34969.32529470208,-4.208849865336395
+Smoothing window,7-year moving average,0,7,867185.038532336,36332.75314422103,4.372949774971002

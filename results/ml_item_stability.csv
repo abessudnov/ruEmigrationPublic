@@ -1,0 +1,352 @@
+variable,n_selected,selection_freq,block,subgroup,type,label,source_file,late_collected
+fQ66_1,500,1,B4,job_characteristics,factor,Is it a full- or part-time job?,w5,FALSE
+hQ16,500,1,B4,education_status,factor,English proficiency level,w7,FALSE
+jQ89,500,1,B4,migration_intentions,factor,"Ready to move somewhere for the sake of a more interesting or profitable job, success in career or any other sphere of life? Where would you rather move?",w9,FALSE
+kQ31_12,500,1,B4,leisure_culture,factor,What have you had to do over the past year / take online courses,w10,FALSE
+kQ31_18,500,1,B4,leisure_culture,factor,What have you had to do over the past year / engage with a psychologist,w10,FALSE
+kQ31_7,500,1,B4,leisure_culture,factor,"What have you had to do over the past year / go to museums, on excursions",w10,FALSE
+pvmean_MACQ,500,1,B2,test_scores,numeric,Mean of the five plausible values: MACQ,NA,FALSE
+metro_wave10,499,0.998,B4,residence,factor,"Lives in Moscow / St Petersburg / elsewhere, 2021",NA,FALSE
+pvmean_SCIE,499,0.998,B2,test_scores,numeric,Mean of the five plausible values: SCIE,NA,FALSE
+Corrected_jQ31_3,498,0.996,B4,employment,factor,Has COVID affected your main job? / I started working remotely,w9,FALSE
+iQ68_6,498,0.996,B4,income_adult,factor,What financial services do you use now? / Credit card opened by you (possible to take a loan with it),w8,FALSE
+fQ85,494,0.988,B4,time_use,factor,"Doing homework, reading compulsory literature",w5,FALSE
+fQ38,493,0.986,B4,education_experience,factor,Are you allowed to use notebook during lessons in your educational institution?,w5,FALSE
+fQ62,492,0.984,B4,employment,factor,How many jobs did you have (including current job)?,w5,FALSE
+aS9_5,487,0.974,B1,home_possessions,factor,s9_5Number of bathrooms,w1,FALSE
+kQ129,484,0.968,B4,migration_intentions,factor,"Willingness to move for the sake of a more interesting / profitable job, success in career or any other sphere of life",w10,FALSE
+cQ76_1_49,482,0.964,B3,higher_education,factor,Option 2.Educational institution/Other universities of St. Petersburg,w3,FALSE
+isco1_wave10,481,0.962,B4,occupation,factor,"Occupation, ISCO-08 major group, 2021",NA,FALSE
+BSBG13C,480,0.96,B3,peers_climate,factor,GEN\HOW OFTEN\SPREADING LIES ABOUT ME,timss_student,FALSE
+cQ86,477,0.954,B3,aspirations_expectations,factor,Maximum level of educations that you parents want you to get,w3,FALSE
+father_edu,476,0.952,B1,parental_education,factor,"Dads higher education based on NP, PISA, TIMSS (in that order)",w10,TRUE
+jQ83,475,0.95,B4,income_adult,numeric,Personal monthly income? / basic salary,w9,FALSE
+bQ64_3,472,0.944,B3,aspirations_expectations,factor,"Q64_1Whom are you going to be (work)?/ 30.Waiter, barman",w2,FALSE
+iQ72,461,0.922,B4,migration_intentions,factor,"Are you ready to move somewhere for the sake of an more interesting / profitable job, success in career or any other sphere of life? If so, where would you rather move?",w8,FALSE
+bQ81,456,0.912,B1,family_relations,factor,Q81How often do you argue with (step)mother?,w2,FALSE
+iQ28_59,453,0.906,B4,occupation,factor,"Your profession and position at work / 660.Assistant of director or head (of the department, for example)",w8,FALSE
+bQ49_27,449,0.898,B3,aspirations_expectations,factor,Q49_27 I'm planning to enter/ 340.Other higher education institutions of Saint-Petersburg,w2,FALSE
+pvmean_MAPI,445,0.89,B2,test_scores,numeric,Mean of the five plausible values: MAPI,NA,FALSE
+kQ31_9,435,0.87,B4,leisure_culture,factor,"What have you had to do over the past year / listen, watch educational programs",w10,FALSE
+aS10,431,0.862,B1,home_possessions,factor,s10Number of books at home,w1,FALSE
+ST27Q05,415,0.83,B1,home_possessions,factor,How many - rooms bath or shower,pisa_stu,FALSE
+PROPMA5A,411,0.822,B3,teacher_characteristics,factor,Proportion of math teachers with ISCED 5A (math major),pisa_scq,FALSE
+bQ54_11_1,411,0.822,B3,aspirations_expectations,factor,"Q54_11_1.Field of future major/ 10.Computer technology, programming",w2,FALSE
+hQ38_39,411,0.822,B4,occupation,factor,Your profession and position at work / 490.Programmer,w7,FALSE
+hQ15_5,405,0.81,B4,adult_training,factor,Have you studied at any courses in the last year? / private tutoring,w7,FALSE
+pvmean_MACU,402,0.804,B2,test_scores,numeric,Mean of the five plausible values: MACU,NA,FALSE
+Corrected_iQ1,401,0.802,B4,higher_education,factor,"Do you study anywhere now? If study, then in what type of educational institution?",w8,FALSE
+GQ8_5,397,0.794,B4,higher_education,factor,"Specialty (training direction / profession) / 50. Information technology specialist, IT technologies",w6,FALSE
+metro_jQ48,396,0.792,B4,residence,factor,Where do you live now? Region (Moscow / St Petersburg / other),w9,FALSE
+jQ37_corrected_coded,394,0.788,B4,job_characteristics,factor,"Industry of employer, 2020",w9,FALSE
+fQ94_1,393,0.786,B4,internet_media,factor,Which sources of information do you use to learn about news in your country and abroad? (1),w5,FALSE
+GQ103_10,391,0.782,B4,migration_intentions,factor,What are you striving for in life? / move to another city / to another country,w6,FALSE
+SC34Q15,380,0.76,B3,school_characteristics,factor,School Leadership - Goal-oriented curriculum,pisa_scq,FALSE
+jQ83_numbers,378,0.756,B4,income_adult,numeric,Personal monthly income? / basic salary,w9,FALSE
+cQ101_3,376,0.752,B3,olympiads,factor,What from mentioned happened with you for past 2 years? / sent my works to contests,w3,FALSE
+bQ32_8,360,0.72,B3,tutoring,factor,Q32_8Do you have lessons with a tutor? / In other subject,w2,FALSE
+iQ20,360,0.72,B4,employment,factor,Do you work now (including paid part-time work)?,w8,FALSE
+GQ83,352,0.704,B4,personality,factor,"I consider myself a sympathetic person, heartfelt.",w6,FALSE
+aQ28_15,347,0.694,B3,self_concept,factor,q28_15I am persistent in work,w1,FALSE
+cQ52_5,334,0.668,B3,migration_intentions,factor,Where did you get information on foreign educational institutions?  Friends did not study in foreign universities,w3,FALSE
+iQ58_open,331,0.662,B4,income_adult,numeric,Your / joint with a partner approximate expenses in rubles per month for leisure,w8,FALSE
+aS7,328,0.656,B1,family_income_living,factor,s7 Appx. level of the monthly family income,w1,FALSE
+metro_fQ71_coded,328,0.656,B4,residence,factor,Region of residency (coded) (Moscow / St Petersburg / other),w5,FALSE
+GQ26_2,326,0.652,B4,higher_education,factor,"What of the following did you do in the last academic year (2016/2017)? / started (a) open online course, but did not complete it (a)",w6,FALSE
+eQ61,318,0.636,B4,employment,factor,Do you work now? Is it a full- or part-time job?,w4,FALSE
+hQ69,317,0.634,B4,migration_intentions,factor,Are you ready to move somewhere for the sake of an interesting / more profitable job ? Where?,w7,FALSE
+pvmean_READ,315,0.63,B2,test_scores,numeric,Mean of the five plausible values: READ,NA,FALSE
+ST27Q02,312,0.624,B1,home_possessions,factor,How many - televisions,pisa_stu,FALSE
+GQ51_16,303,0.606,B4,attitudes_values,factor,What is most important for you when choosing a job?/ proximity to power,w6,FALSE
+iQ33_corrected_coded,301,0.602,B4,job_characteristics,factor,"Industry of employer, 2019",w8,FALSE
+eQ_as_vo_2,296,0.592,B4,higher_education,factor,Academic status (higher education: intra- or extramurral),w4,FALSE
+kQ106_12_open_other,293,0.586,B4,housing,factor,Whom do you live with / someone else,w10,FALSE
+GQ12_coded,288,0.576,B4,higher_education,factor,"Do you study anywhere else besides the main place of study? If so, on what program do you study?",w6,FALSE
+GQ91,275,0.55,B4,time_use,factor,Hobbies (including attending courses related to creative development).,w6,FALSE
+Corrected_kQ60_merged,272,0.544,B4,job_characteristics,factor,"Industry of employer, 2021",w10,FALSE
+eQ53,257,0.514,B4,study_performance,factor,what marks did you get for exams in 2014-2015 study year?,w4,FALSE
+Corrected_jQ18_7,256,0.512,B4,self_education,factor,"Activities you were engaged in for last 6 months / listen to, watch webinars, online lectures, master classes related to my work",w9,FALSE
+iQ31,247,0.494,B4,occupation,factor,What is your position at this job?,w8,FALSE
+cQ76_1_50,229,0.458,B3,higher_education,factor,Option 2.Educational institution/Other universities of Moscow,w3,FALSE
+cQ14,226,0.452,B3,academic_behaviour,factor,Do you copy answers from books with solved test or the Internet?,w3,FALSE
+fQ12,225,0.45,B4,education_reflection,factor,"If you could choose again, would it be different institution or specialty?",w5,FALSE
+BSBG11A,223,0.446,B1,parental_involvement,factor,GEN\HOW OFTEN\HOME\PARENTS ASK LEARNING,timss_student,FALSE
+kQ35_11,222,0.444,B4,leisure_culture,factor,"Favorite genres of literature / biographies, autobiographies, memoirs",w10,FALSE
+pvmean_MATH,222,0.444,B2,test_scores,numeric,Mean of the five plausible values: MATH,NA,FALSE
+GQ7_34,207,0.414,B4,higher_education,factor,Faculty / 380. Business,w6,FALSE
+fQ14,207,0.414,B4,higher_education,factor,Do you study anywhere besides your main educational institution? What educational level is that?,w5,FALSE
+cQ52_4,200,0.4,B3,migration_intentions,factor,Where did you get information on foreign educational institutions? Friends studying in foreign universities,w3,FALSE
+kQ113,196,0.392,B4,attitudes_values,factor,"The time for trying new things, experimenting,  learning about yourself and the world?",w10,FALSE
+IC10Q09,187,0.374,B3,activities,factor,At School - Group work,pisa_stu,FALSE
+hQ9_5,185,0.37,B4,higher_education,factor,"Specialty / 50.Information technology technician, IT-technologies",w7,FALSE
+TCFOCST,179,0.358,B3,teacher_characteristics,factor,Teacher focus,pisa_scq,FALSE
+iQ79,177,0.354,B4,attitudes_values,factor,Important to live in secure and safe surroundings,w8,FALSE
+eQ_as_cur_main,176,0.352,B4,education_status,factor,Current academic status,w4,FALSE
+bQ87,165,0.33,B3,activities,factor,"Q87Do you attend music school regularly, for how long?",w2,FALSE
+Academicstatus,161,0.322,B3,education_status,factor,Academic status: where the student is studying now?,w2,FALSE
+BSBE22A,161,0.322,B3,attitudes_learning,factor,EAR\AGREE\ENJOY LEARNING EARTH SCIENCE,timss_student,FALSE
+cQ58,161,0.322,B3,aspirations_expectations,factor,I'm applying to the university because I want to live a better life in the future.,w3,FALSE
+eQ_as_vo,155,0.31,B4,higher_education,factor,Academic status (higher education),w4,FALSE
+iQ56_open,151,0.302,B4,income_adult,numeric,"Your / joint with a partner approximate expenses in rubles per month for housing, utility bills",w8,FALSE
+kQ31_14,150,0.3,B4,leisure_culture,factor,What have you had to do over the past year / take online courses for professional growth,w10,FALSE
+iQ88,145,0.29,B4,attitudes_values,factor,Important that government is strong and ensures safety,w8,FALSE
+Corrected_jQ81_2,144,0.288,B4,income_adult,factor,How COVID affected family’s (or personal) income? / used savings,w9,FALSE
+bQ63_3,143,0.286,B3,aspirations_expectations,factor,Q63_3What field are you going to work in?/ 30.Service,w2,FALSE
+cQ65,142,0.284,B3,aspirations_expectations,factor,Have you chosen a future major?,w3,FALSE
+cQ76_2_8,140,0.28,B3,higher_education,factor,"Option 2.Specialty/Computer Programmer, IT specialist",w3,FALSE
+eQ25_cur_s,140,0.28,B4,education_status,factor,Start of education (year),w4,FALSE
+fQ41,140,0.28,B4,education_experience,factor,How many subjects included using the internet for educational purposes?,w5,FALSE
+cQ13,136,0.272,B3,academic_behaviour,factor,Do you cheat during examinations?,w3,FALSE
+SC33Q05A,135,0.27,B3,school_characteristics,factor,Responsibility - Budget formulation - Principals,pisa_scq,FALSE
+iQ50,131,0.262,B4,future_expectations,factor,When would you like to have your first child?,w8,FALSE
+bQ88,128,0.256,B3,activities,factor,"Q88Do you attend sports group regularly, for how long?",w2,FALSE
+GQ39_6,126,0.252,B4,higher_education,factor,What happened during the last academic year?/ changed specialty (direction of training / faculty) in the same institution,w6,FALSE
+bQ79,126,0.252,B1,family_relations,factor,Q79How well do you get along with your (step)mother?,w2,FALSE
+ST84Q03,124,0.248,B3,teacher_characteristics,factor,Vignette Classroom Management - Students Frequently Interrupt/Teacher Arrives La,pisa_stu,FALSE
+bQ49_1,122,0.244,B3,aspirations_expectations,factor,Q49_1 I'm planning to enter/ 10.NRU 'Higher school of economics' (HSE),w2,FALSE
+kQ117_1,121,0.242,B4,health,factor,What happened and what have you been doing during the pandemic / had a coronavirus at home,w10,FALSE
+fQ36_1,117,0.234,B4,education_experience,factor,Did you use these devices during lessons (not only for educational purposes)? For what? (1),w5,FALSE
+kQ108,116,0.232,B4,family_formation,factor,Are you currently in a long-term partnership or a civil marriage?,w10,FALSE
+jQ18_2,111,0.222,B4,self_education,factor,Activities you were engaged in for last 6 months/ read non-fiction,w9,FALSE
+jQ88,103,0.206,B4,subjective_status,factor,How would you describe the financial situation of your family?,w9,FALSE
+kQ101,103,0.206,B4,moves,factor,Has your place of residence changed compared to August – October 2020?,w10,FALSE
+GQ34_coded,102,0.204,B4,future_expectations,factor,"After graduation, are you planning to work in specialty you study?",w6,FALSE
+cQ3,99,0.198,B3,track_programme,factor,Specialization of your class,w3,FALSE
+managerial_professional_father_pisa,83,0.166,B1,parental_occupation,numeric,Father in a managerial or professional occupation (PISA 2012),NA,FALSE
+aS9_4,82,0.164,B1,home_possessions,factor,s9_4Number of cars,w1,FALSE
+GQ104_10,80,0.16,B4,migration_intentions,factor,And what do you consider unacceptable for yourself in life? / live in the same city where I live now,w6,FALSE
+ST42Q05,80,0.16,B3,self_concept,factor,Math Anxiety - Get Very Nervous,pisa_stu,FALSE
+cQ64,79,0.158,B3,aspirations_expectations,factor,"I'm applying to the university because of enjoyment wich I will get, studying new quiestions",w3,FALSE
+jQ90,78,0.156,B4,health,factor,How often concerned about following issues in the last two weeks? / Wanted to do nothing,w9,FALSE
+GQ33,77,0.154,B4,higher_education,factor,How many classes did you attend in the last academic year (2016/2017)?,w6,FALSE
+cQ68_6,76,0.152,B3,aspirations_expectations,factor,"Field of future major/History, sociology",w3,FALSE
+GQ8_3,73,0.146,B4,higher_education,factor,Specialty (training direction / profession) / 30. Management,w6,FALSE
+SC10Q22,69,0.138,B3,teacher_characteristics,factor,No. of math teachers - <ISCED5A> Qual Math Major Part Time,pisa_scq,FALSE
+GQ7_5,66,0.132,B4,higher_education,factor,"Faculty / 50. Information technologies, IT-technologies",w6,FALSE
+ST79Q17,65,0.13,B3,teacher_characteristics,factor,Formative Assessment - Tells How to Get Better,pisa_stu,FALSE
+cQ95_3,64,0.128,B3,peers_climate,factor,Where did you aquaint with your closest friends?/ In the yard / we are neighbours,w3,FALSE
+aS18,62,0.124,B3,aspirations_expectations,factor,"s18What is real level of education, in your opinion?",w1,FALSE
+aQ24_10,61,0.122,B3,aspirations_expectations,factor,q24_10I prefer to follow parents' advice on the choice of education or work,w1,FALSE
+eQ98,59,0.118,B4,migration_intentions,factor,Are you ready to change your place of living for success in life?,w4,FALSE
+metro_eQ19_cur_r_coded,59,0.118,B4,education_status,factor,Region of educational institution (coded) (Moscow / St Petersburg / other),w4,FALSE
+hQ15_8,58,0.116,B4,adult_training,factor,Have you studied at any courses in the last year? / difficult to answer,w7,FALSE
+bQ89,54,0.108,B3,activities,factor,"Q89Do you attend prof. courses regularly, for how long? (design, IT, accounting)",w2,FALSE
+Corrected_jQ99_2,52,0.104,B4,future_expectations,factor,What might prevent you from achieving a prosperous life in the future? / political or legal situation in the country,w9,FALSE
+bQ7,52,0.104,B3,school_characteristics,factor,Q7Is your school the closest to your place of residence?,w2,FALSE
+eQ5,52,0.104,B3,track_programme,factor,How many grades did you finish?,w4,TRUE
+iQ52,52,0.104,B4,future_expectations,factor,How many children are you planning to have given your real life conditions?,w8,FALSE
+isco2_wave10,50,0.1,B4,occupation,factor,"Occupation, ISCO-08 two-digit group, 2021",NA,FALSE
+cQ102_2,48,0.096,B3,time_use,factor,"Do you take notes to organize your time in computer, notebook, mobile phone? In what way?",w3,FALSE
+iQ64_8,47,0.094,B4,attitudes_values,factor,How would you manage the money (3 months income) received in addition to your current income? Invest in my own business,w8,FALSE
+BSBG12C,46,0.092,B3,peers_climate,factor,GEN\AGREE\BELONG AT SCHOOL,timss_student,FALSE
+SC33Q04A,46,0.092,B3,school_characteristics,factor,Responsibility - Salary increase - Principals,pisa_scq,FALSE
+ST42Q01,46,0.092,B3,self_concept,factor,Math Anxiety - Worry That It Will Be Difficult,pisa_stu,FALSE
+SC10Q12,45,0.09,B3,teacher_characteristics,factor,No. of math teachers - Total Part time,pisa_scq,FALSE
+SC30Q02,44,0.088,B3,teacher_characteristics,factor,Teacher Monitoring - Teacher peer review,pisa_scq,FALSE
+ST49Q09,44,0.088,B3,activities,factor,Math Behaviour - Participate in Math Club,pisa_stu,FALSE
+iQ47,41,0.082,B4,family_formation,factor,Are you in a long-term partnership (more than six months) or a civil marriage?,w8,FALSE
+IC09Q07,38,0.076,B3,activities,factor,Out-of-school 9 - Share school material,pisa_stu,FALSE
+eQ84_1,37,0.074,B3,activities,factor,Did you participate in any career guidance events outside your school? (1),w4,TRUE
+iQ94,36,0.072,B4,attitudes_values,factor,Important to follow traditions and customs,w8,FALSE
+kQ130,35,0.07,B4,subjective_status,factor,Assessment of the social situation: which of the ten stages are you personally on today?,w10,FALSE
+SC34Q18,33,0.066,B3,school_characteristics,factor,School Leadership - Sharing ideas or information,pisa_scq,FALSE
+cQ59,32,0.064,B3,aspirations_expectations,factor,I'm applying to the university to I want t o know less.,w3,FALSE
+BSBB19B,31,0.062,B3,attitudes_learning,factor,BIO\AGREE\THINGS NOT RELATED TO LESSON,timss_student,FALSE
+BSBGSCP,29,0.058,B3,self_concept,numeric,*STUDENT CONFIDENCE WITH PHYSICS/SCL*,timss_student,FALSE
+aQ24_15,28,0.056,B3,aspirations_expectations,factor,q24_15I am calm about the choice of the lifecourse,w1,FALSE
+kQ135,27,0.054,B4,attitudes_values,factor,"In order to succeed in life, how important it is to work hard?",w10,FALSE
+kQ31_13,27,0.054,B4,leisure_culture,factor,What have you had to do over the past year / take full-time educational courses for yourself,w10,FALSE
+GQ78,26,0.052,B4,personality,factor,"I consider myself a critical person, inclined to argue.",w6,FALSE
+BCBG17D,25,0.05,B3,school_characteristics,factor,GEN\TIME SPENT\MONITOR STUDENTS,timss_school,FALSE
+bQ92,23,0.046,B3,activities,factor,"Q92Do you do social activities regularly, for how long?",w2,FALSE
+SC44Q01,22,0.044,B3,school_characteristics,factor,Student Transfer  -  Low achievement,pisa_scq,FALSE
+iQ49,21,0.042,B4,future_expectations,factor,Would you like to have children in the future or not?,w8,FALSE
+fQ18,20,0.04,B4,higher_education,factor,What level of education (with already received diploma) do you have now?,w5,FALSE
+GQ7_59,19,0.038,B4,higher_education,factor,"Faculty / 720. aerospace, aviation equipment",w6,FALSE
+GQ8_7,19,0.038,B4,higher_education,factor,Specialty (training direction / profession) / 70. Mathematician,w6,FALSE
+aS9_2,19,0.038,B1,home_possessions,factor,s9_2Number of TV sets,w1,FALSE
+GQ104_7,18,0.036,B4,future_expectations,factor,And what do you consider unacceptable for yourself in life? / do not travel,w6,FALSE
+ST101Q01,18,0.036,B3,self_concept,factor,Problem Route Selection - Read brochure,pisa_stu,FALSE
+iQ56_numbers,18,0.036,B4,income_adult,numeric,"Your / joint with a partner approximate expenses in rubles per month for housing, utility bills. Cleaned numbers (see ReadMe file for details of cleaning)",w8,FALSE
+jQ18_10,18,0.036,B4,self_education,factor,Activities you were engaged in for last 6 months / listen to podcasts,w9,FALSE
+IC09Q01,17,0.034,B3,activities,factor,Out-of-school 9 - Internet for school,pisa_stu,FALSE
+TCHPARTI,17,0.034,B3,teacher_characteristics,factor,Teacher participation/autonomy,pisa_scq,FALSE
+bQ45,17,0.034,B3,aspirations_expectations,factor,Q45WHat is the max level of education you’re planning to get?,w2,FALSE
+bQ8_5,17,0.034,B3,school_grades,factor,Q_8_5What is your final mark for 10th grade? / In biology,w2,FALSE
+iQ28_44,17,0.034,B4,occupation,factor,Your profession and position at work / 490.Programmer,w8,FALSE
+BSBC28C,16,0.032,B3,self_concept,factor,CHE\AGREE\CHE NOT ONE OF MY STRENGTHS,timss_student,FALSE
+GQ100_14,16,0.032,B4,civic_participation,factor,"In the past year, have you been involved in social, volunteer activities? / did not engage in social volunteering",w6,FALSE
+GQ100_9,16,0.032,B4,civic_participation,factor,"In the past year, have you been involved in social, volunteer activities? / participation in mass actions, demonstrations, strikes,",w6,FALSE
+SC33Q07A,16,0.032,B3,school_characteristics,factor,Responsibility - Disciplinary policies - Principals,pisa_scq,FALSE
+kQ31_10,16,0.032,B4,leisure_culture,factor,What have you had to do over the past year / participate in professional events,w10,FALSE
+kQ35_16,16,0.032,B4,leisure_culture,factor,Favorite genres of literature / esoteric literature,w10,FALSE
+BSBE23C,15,0.03,B3,attitudes_learning,factor,EAR\AGREE\TEACHER EASY TO UNDERSTAND,timss_student,FALSE
+GQ74_coded,15,0.03,B4,social_ties,factor,"Former classmates in the 11th grade, now communicate in social networks at least 1-2 times a week?",w6,FALSE
+ST27Q03,15,0.03,B1,home_possessions,factor,How many - computers,pisa_stu,FALSE
+iQ68_8,15,0.03,B4,income_adult,factor,"What financial services do you use now? / Current account, demand deposit",w8,FALSE
+kQ122_9,15,0.03,B4,internet_media,factor,Which resources and sources of information about the coronavirus do you trust the most / don`t follow the information on the topic of coronavirus,w10,FALSE
+cQ43_2,14,0.028,B3,aspirations_expectations,factor,Whose opinion largely influenced the choice of your educational institution? / brother or sister,w3,FALSE
+BCBGEAS,13,0.026,B3,school_characteristics,factor,*SCHOOL EMPHASIS ON ACADEMIC SUCCESS - PRINCIPAL REPORTS/SCL*,timss_school,FALSE
+ST93Q03,13,0.026,B3,self_concept,factor,Perseverance - Put off difficult problems,pisa_stu,FALSE
+hQ37_1,13,0.026,B4,employment,factor,Did your family help you in your job search? How? / contacts,w7,FALSE
+BSDGHER,12,0.024,B1,home_possessions,factor,*HOME EDUCATIONAL RESOURCES/IDX*,timss_student,FALSE
+IC22Q07,12,0.024,B3,attitudes_learning,factor,Attitudes - Not suitable for schoolwork,pisa_stu,FALSE
+SC22Q01,12,0.024,B3,school_characteristics,factor,Learning Hindrance - Student truancy,pisa_scq,FALSE
+iQ15,12,0.024,B4,future_expectations,factor,What is the maximum level of education you plan to get?,w8,FALSE
+pvmean_BSMDAT,12,0.024,B2,test_scores,numeric,Mean of the five plausible values: BSMDAT,NA,FALSE
+GQ85,11,0.022,B4,personality,factor,"I consider myself a calm, emotionally stable person.",w6,FALSE
+ST96Q03,11,0.022,B3,self_concept,factor,Problem Text Message - Manual,pisa_stu,FALSE
+cQ75_2_8,11,0.022,B3,higher_education,factor,"Option 1.Specialty/Computer Programmer, IT specialist",w3,FALSE
+eQ69,11,0.022,B3,activities,factor,Were your studies free or not? Was payment significant for your family?,w4,TRUE
+IC01Q02,10,0.02,B1,home_possessions,factor,At Home - Portable laptop,pisa_stu,FALSE
+bQ54_5,10,0.02,B3,aspirations_expectations,factor,Q54_5Field of future major/Art,w2,FALSE
+fQ10,10,0.02,B4,education_reflection,factor,Did you plan to study in this educational institution while studying at school?,w5,FALSE
+hQ71,10,0.02,B4,health,factor,How often in the last two weeks did you have a bad mood / feel a sense of hopelessness?,w7,FALSE
+iQ34,10,0.02,B4,income_adult,numeric,Your average monthly salary after deducting all taxes,w8,FALSE
+aQ11_8,9,0.018,B3,school_grades,factor,q11_8 biology grade,w1,FALSE
+aS11_1,9,0.018,B1,parental_involvement,factor,s11_1Maths homework control,w1,FALSE
+kQ128,9,0.018,B4,income_adult,factor,How would you describe your financial situation of your family?,w10,FALSE
+kQ42,9,0.018,B4,leisure_culture,factor,"Among those with whom I regularly communicate, there are many people who read",w10,FALSE
+metro_iQ39,9,0.018,B4,residence,factor,Where do you live now? Region (Area or Republic) (Moscow / St Petersburg / other),w8,FALSE
+BSBC27C,8,0.016,B3,attitudes_learning,factor,CHE\AGREE\TEACHER EASY TO UNDERSTAND,timss_student,FALSE
+SC10Q62,8,0.016,B3,teacher_characteristics,factor,No. of math teachers - <ISCED5A> Qual Part Time,pisa_scq,FALSE
+TypeOfCity,8,0.016,B1,region_origin,factor,Type of city,w10,TRUE
+hQ43,8,0.016,B4,job_characteristics,factor,"Industry of employer, 2018",w7,FALSE
+iQ30,8,0.016,B4,job_characteristics,factor,Is this job connected to your specialty?,w8,FALSE
+BSBG12A,7,0.014,B3,peers_climate,factor,GEN\AGREE\BEING IN SCHOOL,timss_student,FALSE
+BSBGHER,7,0.014,B1,home_possessions,numeric,*HOME EDUCATIONAL RESOURCES /SCL*,timss_student,FALSE
+BSBP32F,7,0.014,B3,self_concept,factor,PHY\AGREE\GOOD AT WORKING OUT PROBLEMS,timss_student,FALSE
+GQ90,7,0.014,B4,time_use,factor,Sports or hobbies that involve physical activity.,w6,FALSE
+SC10Q21,7,0.014,B3,teacher_characteristics,factor,No. of math teachers - <ISCED5A> Qual Math Major Full Time,pisa_scq,FALSE
+SC10Q41,7,0.014,B3,teacher_characteristics,factor,No. of math teachers - <ISCED5A> Qual Pedagogy Full Time,pisa_scq,FALSE
+SC10Q61,7,0.014,B3,teacher_characteristics,factor,No. of math teachers - <ISCED5A> Qual Full Time,pisa_scq,FALSE
+ST42Q02,7,0.014,B3,self_concept,factor,Math Self-Concept - Not Good at Maths,pisa_stu,FALSE
+cQ94_4,7,0.014,B3,employment,factor,Do you need to work to…/get experience for future work in specialty?,w3,FALSE
+jQ29,7,0.014,B4,occupation,factor,Your position at current job,w9,FALSE
+BSBGSCM,6,0.012,B3,self_concept,numeric,*STUDENT CONFIDENCE WITH MATHEMATICS/SCL*,timss_student,FALSE
+SCMAT,6,0.012,B3,self_concept,numeric,Mathematics Self-Concept,pisa_stu,FALSE
+aQ28_8,6,0.012,B3,self_concept,factor,q28_8My interests change from year to year,w1,FALSE
+bQ16_8,6,0.012,B3,school_characteristics,factor,Q16_8Extra-curric possibilities provided/Decorative & applied arts study groups,w2,FALSE
+cQ9,6,0.012,B3,school_grades,factor,algebra final grade,w3,FALSE
+hQ74,6,0.012,B4,health,factor,How often in the last two weeks did you have a bad appetite or overeat?,w7,FALSE
+BCBG17G,5,0.01,B3,school_characteristics,factor,GEN\TIME SPENT\ADDRESSING BEHAVIOR,timss_school,FALSE
+SC31Q05,5,0.01,B3,teacher_characteristics,factor,Teacher Appraisal - Public recognition,pisa_scq,FALSE
+cQ39_3,5,0.01,B3,aspirations_expectations,factor,"For what subjects, except Russian language and mathematics, you are going to take the exam? / literature",w3,FALSE
+cQ5,5,0.01,B3,attitudes_learning,factor,Is algebra easy for you to study?,w3,FALSE
+eQ55_num,5,0.01,B4,study_performance,factor,Second subject: mark for the last session,w4,FALSE
+fQ83,5,0.01,B1,parental_education,factor,Grandfather (paternal line),w5,TRUE
+iQ64_1,5,0.01,B4,attitudes_values,factor,How would you manage the money (3 months income) received in addition to your current income? I will buy goods for myself / for home,w8,FALSE
+metro_fQ5_coded,5,0.01,B4,higher_education,factor,Region of educational institution (coded) (Moscow / St Petersburg / other),w5,FALSE
+pvmean_MAPF,5,0.01,B2,test_scores,numeric,Mean of the five plausible values: MAPF,NA,FALSE
+ANXMAT,4,0.008,B3,self_concept,numeric,Mathematics Anxiety,pisa_stu,FALSE
+BCBG12AE,4,0.008,B3,school_characteristics,factor,GEN\DEGREE PROBS\PROFANITY,timss_school,FALSE
+GQ56,4,0.008,B4,attitudes_values,factor,The opportunity to be a respected person.,w6,FALSE
+GQ86,4,0.008,B4,personality,factor,"I consider myself an ordinary person, not creative.",w6,FALSE
+IC09Q04,4,0.008,B3,activities,factor,Out-of-school 9 - Download from School,pisa_stu,FALSE
+aS4_a,4,0.008,B1,parental_occupation,factor,s4_a Mother's main job,w1,FALSE
+bQ55_8,4,0.008,B3,aspirations_expectations,factor,Q55_8Important in future profession/Responsibility and self-control,w2,FALSE
+cQ103_3,4,0.008,B3,activities,factor,Have you ever read books or watch films about aim setting or achieving success,w3,FALSE
+eQ90,4,0.008,B4,income_adult,factor,What is financial position of your family?,w4,FALSE
+jQ18_6,4,0.008,B4,self_education,factor,"Activities you were engaged in for last 6 months / go to museums, on excursions to historical, natural and industrial sites",w9,FALSE
+kQ139,4,0.008,B1,parental_education,factor,What kind of education does your father have (birth one or not)?,w10,TRUE
+BCBG12AH,3,0.006,B3,school_characteristics,factor,GEN\DEGREE PROBS\INTIMIDATION AMONG STUD,timss_school,FALSE
+BSBC26F,3,0.006,B3,attitudes_learning,factor,CHE\AGREE\LIKE CHEMISTRY,timss_student,FALSE
+Corrected_iQ32,3,0.006,B4,job_characteristics,factor,"What is the type of the organization you work in? (corrected: recoded answers from the ""other"" suitable for existing codes, answer 'entrepreneur' and related were deleted)",w8,FALSE
+Corrected_jQ13,3,0.006,B4,higher_education,factor,What is your completed level of education?,w9,FALSE
+DISCLIMA,3,0.006,B3,peers_climate,numeric,Disciplinary Climate,pisa_stu,FALSE
+GQ24,3,0.006,B4,attitudes_values,factor,"If you had a choice, what format of training in your place of study would you prefer: classroom training with a teacher or training via the Internet (with lectures, seminars, online control)?",w6,FALSE
+GQ46,3,0.006,B4,employment,factor,Do you work now?,w6,FALSE
+SC02Q04,3,0.006,B3,school_characteristics,factor,Funding - Other,pisa_scq,FALSE
+SC28Q01,3,0.006,B3,teacher_characteristics,factor,Teacher intentions - Maximise achievement,pisa_scq,FALSE
+aQ24_16,3,0.006,B3,aspirations_expectations,factor,q24_16I've already planned my education (work),w1,FALSE
+aS9_3,3,0.006,B1,home_possessions,factor,s9_3Number of computers,w1,FALSE
+bQ17_8,3,0.006,B3,track_programme,factor,Q17_8Do you take advanced classes in other subject?,w2,FALSE
+bQ32_9,3,0.006,B3,tutoring,factor,"Q32_9Do you have lessons with a tutor? / No, I don't",w2,FALSE
+eQ4,3,0.006,B3,track_programme,factor,What year did you finish school?,w4,TRUE
+eQ81,3,0.006,B3,self_concept,factor,It's hard for me to accomplish tasks which require skills and knowledge in math,w4,TRUE
+hQ9_11,3,0.006,B4,higher_education,factor,Specialty / 120.Teacher,w7,FALSE
+jQ18_11,3,0.006,B4,self_education,factor,"Activities you were engaged in for last 6 months / take online courses (Coursera, Stepic, Open Education, etc.)",w9,FALSE
+jQ18_16,3,0.006,B4,self_education,factor,Activities you were engaged in for last 6 months / work with a psychologist or psychotherapist,w9,FALSE
+jQ92,3,0.006,B4,health,factor,How often concerned about following issues in the last two weeks? / Had sleep disturbances,w9,FALSE
+BSBG09A,2,0.004,B1,demographics,factor,GEN\BORN IN <COUNTRY>,timss_student,FALSE
+BSDCWKHW,2,0.004,B3,time_use,factor,*WEEKLY TIME SPENT ON CHEMISTRY HOMEWORK*,timss_student,FALSE
+GQ51_7,2,0.004,B4,attitudes_values,factor,What is most important for you when choosing a job?/ involvement in the development of company policy and its implementation,w6,FALSE
+HOMEPOS,2,0.004,B1,home_possessions,numeric,Home Possessions,pisa_stu,FALSE
+SC03Q01,2,0.004,B3,school_characteristics,factor,School Location,pisa_scq,FALSE
+SC46Q03,2,0.004,B3,school_characteristics,factor,Teaching FE - Part of <business or economics> course,pisa_scq,FALSE
+aQ11_2,2,0.004,B3,school_grades,factor,q11_2 geometry grade,w1,FALSE
+aQ11_3,2,0.004,B3,school_grades,factor,q11_3 russian grade,w1,FALSE
+bQ27,2,0.004,B3,state_exams,factor,Q27What was your mark for Final State Assessment after 9th grade? / In literature,w2,FALSE
+cQ104_4,2,0.004,B1,parental_involvement,factor,What from mentioned do you regularly do with your parents?/discuss my school life,w3,FALSE
+cQ12_3,2,0.004,B3,school_characteristics,factor,Types of written works / essay,w3,FALSE
+cQ17_1,2,0.004,B3,peers_climate,factor,Describe the relationship between teachers and students in your school? / good relationship,w3,FALSE
+eQ3,2,0.004,B3,school_characteristics,factor,Type of the school you finished or which was the last one you studied in,w4,TRUE
+eQ7_num,2,0.004,B3,state_exams,numeric,Mathematics (mark),w4,TRUE
+eQ8_num,2,0.004,B3,state_exams,numeric,Russian (mark),w4,TRUE
+eQ93_1,2,0.004,B4,personality,factor,"Do you take notes on computer, notebook, mobile phone to organize your time? (1)",w4,FALSE
+eQ97,2,0.004,B4,future_expectations,factor,What is the highest educational level you plan to get?,w4,FALSE
+fQ20_1,2,0.004,B4,higher_education,factor,Which of the listed below happened to you last academic year? (1),w5,FALSE
+fQ74_1,2,0.004,B4,housing,factor,Who do you live with? (1),w5,FALSE
+fQ92,2,0.004,B4,time_use,factor,Entertainment related to the internet and computer games,w5,FALSE
+hQ30,2,0.004,B4,attitudes_values,factor,"When you entered the university, was it expected or not for your friends / family?",w7,FALSE
+hQ37_5,2,0.004,B4,employment,factor,Did your family help you in your job search? How? / helped by advice,w7,FALSE
+iQ26_open,2,0.004,B4,job_characteristics,numeric,Your avarage working hours per day?,w8,FALSE
+iQ86,2,0.004,B4,attitudes_values,factor,Important to help people and care for others well-being,w8,FALSE
+jQ80_9,2,0.004,B4,health,factor,"What happened during COVID? / tried to maintain a physical distance with other people in shops, pharmacies, on the street",w9,FALSE
+kQ38_3,2,0.004,B4,leisure_culture,factor,"In what form do you usually read books / in electronic form on a phone, tablet or computer",w10,FALSE
+kQ50,2,0.004,B4,employment,factor,What is your position at this job?,w10,FALSE
+metro_GQ61_coded,2,0.004,B4,residence,factor,Region (Area or Republic) (Coded) (Moscow / St Petersburg / other),w6,FALSE
+w9.jQ60,2,0.004,B4,locality_assessment,factor,"Assess the following opportunities in the locality where you currently live? / Opportunities for starting your own business, entrepreneurial activity",w9,FALSE
+BCBG10AD,1,0.002,B3,school_characteristics,factor,GEN\INDIVIDUAL STUDENTS\SUPPORT PARENTS,timss_school,FALSE
+BSBB18E,1,0.002,B3,attitudes_learning,factor,BIO\AGREE\LEARN INTERESTING THINGS,timss_student,FALSE
+BSBB20F,1,0.002,B3,self_concept,factor,BIO\AGREE\GOOD AT WORKING OUT PROBLEMS,timss_student,FALSE
+BSBB20M,1,0.002,B3,attitudes_learning,factor,BIO\AGREE\NEED BIO TO GET THE JOB I WANT,timss_student,FALSE
+BSDGSLM,1,0.002,B3,attitudes_learning,factor,*STUDENTS LIKE LEARNING MATHEMATICS/IDX*,timss_student,FALSE
+Corrected_iQ13,1,0.002,B4,higher_education,factor,"What is your completed level of education? (Corrected: recoded answers from the ""other"", suitable for existing codes)",w8,FALSE
+Corrected_jQ98,1,0.002,B4,attitudes_values,factor,Have you experienced any failures in your life? For what reasons did this happen most often?,w9,FALSE
+GQ11,1,0.002,B4,higher_education,factor,Current grade (year of education),w6,FALSE
+GQ87,1,0.002,B4,time_use,factor,"Attending lectures, seminars and workshops.",w6,FALSE
+GQ88,1,0.002,B4,time_use,factor,"Homework, reading compulsory literature, etc.",w6,FALSE
+GQ89,1,0.002,B4,time_use,factor,"Classes with a tutor, additional courses on a paid or free basis.",w6,FALSE
+SC10Q51,1,0.002,B3,teacher_characteristics,factor,No. of math teachers - <ISCED5B> Qual Full Time,pisa_scq,FALSE
+SC22Q14,1,0.002,B3,school_characteristics,factor,Learning Hindrance - Student needs not met,pisa_scq,FALSE
+SC31Q03,1,0.002,B3,teacher_characteristics,factor,Teacher Appraisal - Professional development,pisa_scq,FALSE
+SC34Q08,1,0.002,B3,school_characteristics,factor,School Leadership - Importance of social capacities,pisa_scq,FALSE
+ST06Q01,1,0.002,B3,track_programme,factor,Age at <ISCED 1>,pisa_stu,FALSE
+ST29Q05,1,0.002,B3,attitudes_learning,factor,Instrumental Motivation - Worthwhile for Career Chances,pisa_stu,FALSE
+ST62Q01,1,0.002,B3,opportunity_to_learn,factor,Familiarity with Math Concepts - Exponential Function,pisa_stu,FALSE
+ST62Q04,1,0.002,B3,opportunity_to_learn,factor,Overclaiming - Proper Number,pisa_stu,FALSE
+ST83Q04,1,0.002,B3,teacher_characteristics,factor,Teacher Support - Gives Opportunity to Express Opinions,pisa_stu,FALSE
+ST87Q05,1,0.002,B3,peers_climate,factor,Sense of Belonging - Liked by Other Students,pisa_stu,FALSE
+aQ12_1,1,0.002,B3,olympiads,factor,q12_1Participation in sch. olympiads in last 3 years,w1,FALSE
+aQ24_3,1,0.002,B3,aspirations_expectations,factor,q24_3Speaking about life plans bore me,w1,FALSE
+aQ24_4,1,0.002,B3,aspirations_expectations,factor,q24_4I rely on close people in choosing future study or work,w1,FALSE
+aQ2mec,1,0.002,B1,demographics,factor,q2mecWhen were you born?Month,w1,FALSE
+aS11_4,1,0.002,B1,parental_involvement,factor,s11_4Russian homework control,w1,FALSE
+cQ68_8,1,0.002,B3,aspirations_expectations,factor,Field of future major/Economics,w3,FALSE
+cQ68_9,1,0.002,B3,aspirations_expectations,factor,Field of future major/Jurisprudence,w3,FALSE
+cQ75_1_75,1,0.002,B3,higher_education,factor,Option 1.Educational institution/Other universities of St. Petersburg,w3,FALSE
+eQ15,1,0.002,B4,education_status,factor,Do you study anywhere now? Where?,w4,FALSE
+eQ24_cur,1,0.002,B4,education_status,factor,Education,w4,FALSE
+eQ89_1,1,0.002,B4,housing,factor,Who do you live with? (1),w4,FALSE
+fQ19,1,0.002,B4,future_expectations,factor,What is the highest educational level you plan to get?,w5,FALSE
+fQ87,1,0.002,B4,time_use,factor,Creative activity related courses,w5,FALSE
+hQ31_11,1,0.002,B4,employment,factor,What have you been doing in the last year? / Had an internship organized by the educational institution,w7,FALSE
+hQ38_1,1,0.002,B4,occupation,factor,"Your profession and position at work / 10.Seller, seller-cashier",w7,FALSE
+hQ39_39,1,0.002,B4,occupation,factor,Your main tasks and responsibilities at work / 490. Programming,w7,FALSE
+iQ28_32,1,0.002,B4,occupation,factor,Your profession and position at work / 360.Engineer,w8,FALSE
+iQ64_9,1,0.002,B4,attitudes_values,factor,How would you manage the money (3 months income) received in addition to your current income? Spend on education,w8,FALSE
+jQ26_numbers,1,0.002,B4,job_characteristics,numeric,Your average working hours per day,w9,FALSE
+jQ28,1,0.002,B4,job_characteristics,factor,What is your current work schedule?,w9,FALSE
+jQ38,1,0.002,B4,job_characteristics,factor,"How many people work in your organization, including you?",w9,FALSE
+jQ54,1,0.002,B4,locality_assessment,factor,How satisfied with the state of affairs in the locality in which you currently live? / Culture,w9,FALSE
+jQ77,1,0.002,B4,attitudes_values,factor,At what age is it too late for a woman (for females) or man (for males) to carry on living with her or his parents?,w9,FALSE
+jQ82_3,1,0.002,B4,income_adult,factor,Ever provided financial aid during COVID? / lent money to friends and acquaintances,w9,FALSE
+kQ105,1,0.002,B4,housing,factor,In what kind of accommodation do you currently live in?,w10,FALSE
+kQ109_2,1,0.002,B4,family_formation,factor,What is your spouse/partner currently doing / studying at an educational institution,w10,FALSE
+kQ115,1,0.002,B4,attitudes_values,factor,The time to find yourself and what you want in life?,w10,FALSE
+kQ117_9,1,0.002,B4,health,factor,What happened and what have you been doing during the pandemic / used public transport less often,w10,FALSE
+kQ123_numbers,1,0.002,B4,income_adult,numeric,Basic salary,w10,FALSE
+kQ30,1,0.002,B4,future_expectations,factor,What is the maximum level of education you are planning to attain?,w10,FALSE
+kQ31_11,1,0.002,B4,leisure_culture,factor,What have you had to do over the past year / listen to podcasts,w10,FALSE
+w9.jQ21,1,0.002,B4,life_satisfaction,factor,Are you happy or not?,w9,FALSE

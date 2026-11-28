@@ -1,0 +1,8 @@
+group,n
+In Russia at baseline,3773
+Outcome known,3019
+Outcome known: emigrant,90
+Outcome known: emigrant without a wave-12 weight,7
+Outcome unknown,754
+"Outcome unknown: in Russia in 2022, not interviewed in 2023",265
+Outcome unknown: interviewed in neither year,489

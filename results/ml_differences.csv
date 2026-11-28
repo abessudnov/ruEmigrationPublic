@@ -1,0 +1,433 @@
+design,contrast,label,weighting,measure,estimate,ci_lower,ci_upper
+main,M2 - M1,"Test scores, given family background",unweighted,pr_auc,0.029355566338373607,0.007981642089750534,0.05902317176402439
+main,M2 - M1,"Test scores, given family background",unweighted,lift,0.9847161641727773,0.2779322695840512,1.9343419284784962
+main,M2 - M1,"Test scores, given family background",unweighted,roc_auc,0.050669701452903615,0.018240196875737275,0.08421715100808799
+main,M2 - M1,"Test scores, given family background",unweighted,recall_top10,0.11864444444444455,0.052101332877648586,0.19214547050561775
+main,M2 - M1,"Test scores, given family background",unweighted,precision_top10,0.03536932759191798,0.015210268177069594,0.05785602300924871
+main,M2 - M1,"Test scores, given family background",unweighted,f1_top10,0.054493493238070775,0.02331174821905114,0.08792679333047988
+main,M2 - M1,"Test scores, given family background",unweighted,accuracy_top10,0.0070738655183842925,0.0030420536354135246,0.01157120460184994
+main,M2 - M1,"Test scores, given family background",unweighted,tjur_r2,0.014714770680492508,0.007218375426283322,0.02257479245410527
+main,M2 - M1,"Test scores, given family background",weighted,pr_auc,0.015920117825552645,7.13189297719439e-5,0.041743561437651316
+main,M2 - M1,"Test scores, given family background",weighted,lift,0.6917054919227024,0.0033332858860831488,1.9240246817873712
+main,M2 - M1,"Test scores, given family background",weighted,roc_auc,0.03364856350996959,-0.005369736278569048,0.07485696450545104
+main,M2 - M1,"Test scores, given family background",weighted,recall_top10,0.10871774082587038,0.04827198375048899,0.17713925049087248
+main,M2 - M1,"Test scores, given family background",weighted,precision_top10,0.025022198954423883,0.01082484381988697,0.03842050290546236
+main,M2 - M1,"Test scores, given family background",weighted,f1_top10,0.04068129453758364,0.017729146726548406,0.06255145444183655
+main,M2 - M1,"Test scores, given family background",weighted,accuracy_top10,0.005004439790885162,0.0021649687639773486,0.007684100581092298
+main,M2 - M1,"Test scores, given family background",weighted,tjur_r2,0.010920029652681448,0.0038085964604016955,0.01861180913778155
+main,M3 - M2,"School years, given the above",unweighted,pr_auc,0.00840550960208783,-0.023654930560417804,0.04797381623257958
+main,M3 - M2,"School years, given the above",unweighted,lift,0.28195814987447987,-0.7955049274874205,1.6716017978598212
+main,M3 - M2,"School years, given the above",unweighted,roc_auc,-0.006825803269981945,-0.03195073610027234,0.01902683589442713
+main,M3 - M2,"School years, given the above",unweighted,recall_top10,-0.005311111111111211,-0.06349622239442068,0.052672460106382976
+main,M3 - M2,"School years, given the above",unweighted,precision_top10,-0.0015833057303743236,-0.018605729769267967,0.015261268379139086
+main,M3 - M2,"School years, given the above",unweighted,f1_top10,-0.002439397805562654,-0.028284882589619125,0.02337090505043775
+main,M3 - M2,"School years, given the above",unweighted,accuracy_top10,-3.1666114607475926e-4,-0.0037211459538539823,0.0030522536758281803
+main,M3 - M2,"School years, given the above",unweighted,tjur_r2,-4.4933138139211654e-4,-0.009667008200276174,0.010254998403009719
+main,M3 - M2,"School years, given the above",weighted,pr_auc,0.02011802700430823,-0.009605184563314271,0.05089153964362747
+main,M3 - M2,"School years, given the above",weighted,lift,0.8740984154774116,-0.44050471649814155,2.308011393441359
+main,M3 - M2,"School years, given the above",weighted,roc_auc,-0.0069150993030944186,-0.04179179018851796,0.024381262303157892
+main,M3 - M2,"School years, given the above",weighted,recall_top10,0.011879653383714495,-0.05176547102797821,0.06987339610092339
+main,M3 - M2,"School years, given the above",weighted,precision_top10,0.002734190834162098,-0.01166671035321228,0.01625880375175996
+main,M3 - M2,"School years, given the above",weighted,f1_top10,0.004445269692288256,-0.01901834250392028,0.02636768330921968
+main,M3 - M2,"School years, given the above",weighted,accuracy_top10,5.468381668324307e-4,-0.002333342070642805,0.003251760750352022
+main,M3 - M2,"School years, given the above",weighted,tjur_r2,0.0023084733502319113,-0.00706455173685161,0.01139634375529134
+main,M4 - M3,"Adult life, given the above",unweighted,pr_auc,0.045264130478693446,0.004676237301530346,0.08701086927109945
+main,M4 - M3,"Adult life, given the above",unweighted,lift,1.5183601101686177,0.16849037288896074,3.220382613141361
+main,M4 - M3,"Adult life, given the above",unweighted,roc_auc,0.06731679374834032,0.03054084750127191,0.10303661323016844
+main,M4 - M3,"Adult life, given the above",unweighted,recall_top10,0.09491111111111122,0.009443971631205665,0.1772935341704902
+main,M4 - M3,"Adult life, given the above",unweighted,precision_top10,0.028294137131500335,0.0027247224534937896,0.05173780090232062
+main,M4 - M3,"Adult life, given the above",unweighted,f1_top10,0.04359275325338091,0.004258284233538404,0.0796957156343831
+main,M4 - M3,"Adult life, given the above",unweighted,accuracy_top10,0.005658827426299751,5.449444906989177e-4,0.010347560180464673
+main,M4 - M3,"Adult life, given the above",unweighted,tjur_r2,0.024326015344636284,0.013378153466012583,0.03495804112026941
+main,M4 - M3,"Adult life, given the above",weighted,pr_auc,0.029224099348052354,-0.005832198297091891,0.06519339725509901
+main,M4 - M3,"Adult life, given the above",weighted,lift,1.269743744176135,-0.2403973737809244,3.1842723838806486
+main,M4 - M3,"Adult life, given the above",weighted,roc_auc,0.05897105927452018,0.02635380994155673,0.0921878418171338
+main,M4 - M3,"Adult life, given the above",weighted,recall_top10,0.08876924837042,0.012873928723151446,0.18119470079947453
+main,M4 - M3,"Adult life, given the above",weighted,precision_top10,0.020430904624084673,0.0028716985678892393,0.04085459866235127
+main,M4 - M3,"Adult life, given the above",weighted,f1_top10,0.033216730879470496,0.004757260040430485,0.06606625413905823
+main,M4 - M3,"Adult life, given the above",weighted,accuracy_top10,0.004086180924816718,5.74339713577568e-4,0.00817091973247026
+main,M4 - M3,"Adult life, given the above",weighted,tjur_r2,0.019392113374714984,0.009854673797666651,0.02887879678307477
+main,M2_alt - M1,"Test scores and state examinations, given family background",unweighted,pr_auc,0.029227280259804367,0.009035543786094094,0.057080688973450346
+main,M2_alt - M1,"Test scores and state examinations, given family background",unweighted,lift,0.9804128789372175,0.30594899050063534,1.8891649738627285
+main,M2_alt - M1,"Test scores and state examinations, given family background",unweighted,roc_auc,0.05153886423125065,0.019862128474814247,0.08319957027200797
+main,M2_alt - M1,"Test scores and state examinations, given family background",unweighted,recall_top10,0.1287111111111111,0.06356519586741298,0.19970698529411762
+main,M2_alt - M1,"Test scores and state examinations, given family background",unweighted,precision_top10,0.03837032129844331,0.01847145298563939,0.0600531879459402
+main,M2_alt - M1,"Test scores and state examinations, given family background",unweighted,f1_top10,0.059117121714722956,0.029000173277031218,0.09133099381191084
+main,M2_alt - M1,"Test scores and state examinations, given family background",unweighted,accuracy_top10,0.007674064259689084,0.003694290597128058,0.012010637589187953
+main,M2_alt - M1,"Test scores and state examinations, given family background",unweighted,tjur_r2,0.01586451259890845,0.008518426692363851,0.023464755923990215
+main,M2_alt - M1,"Test scores and state examinations, given family background",weighted,pr_auc,0.016392888696469328,0.002004425920080747,0.039350250500947405
+main,M2_alt - M1,"Test scores and state examinations, given family background",weighted,lift,0.7122466846084281,0.08675330409135948,1.8409922251814983
+main,M2_alt - M1,"Test scores and state examinations, given family background",weighted,roc_auc,0.035350912803858714,4.806353199910158e-4,0.0710857393449902
+main,M2_alt - M1,"Test scores and state examinations, given family background",weighted,recall_top10,0.11328433426531709,0.054543506226570344,0.17898078446010493
+main,M2_alt - M1,"Test scores and state examinations, given family background",weighted,precision_top10,0.026073234495797237,0.0122320276091501,0.03920665269440963
+main,M2_alt - M1,"Test scores and state examinations, given family background",weighted,f1_top10,0.042390076667641705,0.019933716015102337,0.06335750591984592
+main,M2_alt - M1,"Test scores and state examinations, given family background",weighted,accuracy_top10,0.005214646899159847,0.002446405521829925,0.007841330538882002
+main,M2_alt - M1,"Test scores and state examinations, given family background",weighted,tjur_r2,0.01201720898275746,0.005288217363388445,0.019152871019441926
+main,M3 - M2_alt,"Rest of the school years, given the above",unweighted,pr_auc,0.00853379568065707,-0.023016072064162858,0.04799967235655414
+main,M3 - M2_alt,"Rest of the school years, given the above",unweighted,lift,0.28626143511003965,-0.7772155934266483,1.7178959891253494
+main,M3 - M2_alt,"Rest of the school years, given the above",unweighted,roc_auc,-0.007694966048328977,-0.031472037608216485,0.01834293507380364
+main,M3 - M2_alt,"Rest of the school years, given the above",unweighted,recall_top10,-0.015377777777777768,-0.07362272727272708,0.04528850697499071
+main,M3 - M2_alt,"Rest of the school years, given the above",unweighted,precision_top10,-0.004584299436899655,-0.021547895470627857,0.01311581086573636
+main,M3 - M2_alt,"Rest of the school years, given the above",unweighted,f1_top10,-0.007063026282214835,-0.033051671364587525,0.01994190066810564
+main,M3 - M2_alt,"Rest of the school years, given the above",unweighted,accuracy_top10,-9.168598873795508e-4,-0.004309579094126062,0.002623162173147366
+main,M3 - M2_alt,"Rest of the school years, given the above",unweighted,tjur_r2,-0.0015990732998080598,-0.010654990786842358,0.00908678274790912
+main,M3 - M2_alt,"Rest of the school years, given the above",weighted,pr_auc,0.019645256133391548,-0.009797260907754133,0.051890147327099644
+main,M3 - M2_alt,"Rest of the school years, given the above",weighted,lift,0.8535572227916859,-0.44539147211564856,2.3359183287303327
+main,M3 - M2_alt,"Rest of the school years, given the above",weighted,roc_auc,-0.008617448596983546,-0.041397953766942816,0.020524503084208934
+main,M3 - M2_alt,"Rest of the school years, given the above",weighted,recall_top10,0.007313059944267786,-0.05583256231504793,0.06494135984230685
+main,M3 - M2_alt,"Rest of the school years, given the above",weighted,precision_top10,0.0016831552927887433,-0.012759095325743621,0.014920746085169119
+main,M3 - M2_alt,"Rest of the school years, given the above",weighted,f1_top10,0.0027364875622301887,-0.020681276155505912,0.023959209922905986
+main,M3 - M2_alt,"Rest of the school years, given the above",weighted,accuracy_top10,3.366310585577459e-4,-0.0025518190651484278,0.0029841492170337653
+main,M3 - M2_alt,"Rest of the school years, given the above",weighted,tjur_r2,0.0012112940201558994,-0.008292126468741504,0.010351501848512286
+main,M4 - forest,Elastic net against random forest,unweighted,pr_auc,0.041060797279094424,-0.006982207969182597,0.08830021393778391
+main,M4 - forest,Elastic net against random forest,unweighted,lift,1.3773616331731793,-0.2223076089404552,3.3468272405033366
+main,M4 - forest,Elastic net against random forest,unweighted,roc_auc,0.027419293653503152,-0.004432584805728884,0.057536296640395265
+main,M4 - forest,Elastic net against random forest,unweighted,recall_top10,0.07166666666666671,-0.02116985294117663,0.15533231465136796
+main,M4 - forest,Elastic net against random forest,unweighted,precision_top10,0.0213646902947994,-0.005598921453595592,0.04794024287245562
+main,M4 - forest,Elastic net against random forest,unweighted,f1_top10,0.032916560347027196,-0.008895749799518765,0.07294674533972229
+main,M4 - forest,Elastic net against random forest,unweighted,accuracy_top10,0.004272938058959896,-0.0011197842907189558,0.009588048574491151
+main,M4 - forest,Elastic net against random forest,unweighted,tjur_r2,-0.013430799144974907,-0.028980438438163496,0.0015624587402969137
+main,M4 - forest,Elastic net against random forest,weighted,pr_auc,0.03646981478063813,-0.006919326558743434,0.07362658536396312
+main,M4 - forest,Elastic net against random forest,weighted,lift,1.5845593261050754,-0.2977865197352874,3.5329694787502564
+main,M4 - forest,Elastic net against random forest,weighted,roc_auc,0.025133320914750623,-0.01600474087597461,0.06209260450795551
+main,M4 - forest,Elastic net against random forest,weighted,recall_top10,0.041404922058902005,-0.043924558117700255,0.12453960084985852
+main,M4 - forest,Elastic net against random forest,weighted,precision_top10,0.009529651642685003,-0.009621361594741454,0.029035363107108376
+main,M4 - forest,Elastic net against random forest,weighted,f1_top10,0.015493385134646348,-0.01572417211636002,0.04705873662637281
+main,M4 - forest,Elastic net against random forest,weighted,accuracy_top10,0.00190593032853692,-0.0019242723189485556,0.0058070726214216484
+main,M4 - forest,Elastic net against random forest,weighted,tjur_r2,-0.016574143822709615,-0.027821217948219092,-0.005759240555281707
+main,M4 - bench_full,Full elastic net against benchmark regression,unweighted,pr_auc,0.028180487828398437,-0.012075971782782531,0.06993387045544784
+main,M4 - bench_full,Full elastic net against benchmark regression,unweighted,lift,0.9452988083770562,-0.4082200919080564,2.61204272570774
+main,M4 - bench_full,Full elastic net against benchmark regression,unweighted,roc_auc,0.02421516634422083,-0.010366035487713107,0.06037623765414565
+main,M4 - bench_full,Full elastic net against benchmark regression,unweighted,recall_top10,0.029911111111111,-0.06847580466148717,0.1195884121892544
+main,M4 - bench_full,Full elastic net against benchmark regression,unweighted,precision_top10,0.008916859887379835,-0.019380873493415756,0.037151790306501474
+main,M4 - bench_full,Full elastic net against benchmark regression,unweighted,f1_top10,0.013738198520030581,-0.029598630533010713,0.05624138875475412
+main,M4 - bench_full,Full elastic net against benchmark regression,unweighted,accuracy_top10,0.0017833719774765777,-0.0038761746986833794,0.007430358061300314
+main,M4 - bench_full,Full elastic net against benchmark regression,unweighted,tjur_r2,-0.010531858598333645,-0.028409418334187905,0.006813099521435135
+main,M4 - bench_full,Full elastic net against benchmark regression,weighted,pr_auc,0.013384634931162612,-0.01932929804287005,0.04530825065185889
+main,M4 - bench_full,Full elastic net against benchmark regression,weighted,lift,0.5815425231593245,-0.9109165715961542,2.0762961015350414
+main,M4 - bench_full,Full elastic net against benchmark regression,weighted,roc_auc,0.009181831887858372,-0.021359414567302677,0.04092685186955798
+main,M4 - bench_full,Full elastic net against benchmark regression,weighted,recall_top10,0.011805881775935223,-0.08736083249679584,0.10805394243188884
+main,M4 - bench_full,Full elastic net against benchmark regression,weighted,precision_top10,0.0027172117483843516,-0.019766471062475276,0.02424562637632646
+main,M4 - bench_full,Full elastic net against benchmark regression,weighted,f1_top10,0.004417664956558903,-0.03202365113295768,0.03928509145261198
+main,M4 - bench_full,Full elastic net against benchmark regression,weighted,accuracy_top10,5.434423496767371e-4,-0.003953294212494904,0.00484912527526489
+main,M4 - bench_full,Full elastic net against benchmark regression,weighted,tjur_r2,-0.016286725768410774,-0.0325528918241712,-8.29736588508317e-4
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,unweighted,pr_auc,0.0342320826237352,-0.004837456942971569,0.07909527456717222
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,unweighted,lift,1.148296193789518,-0.17280699183054082,2.939064261676462
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,unweighted,roc_auc,0.060348393460035954,0.023696692243300618,0.09828857882478682
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,unweighted,recall_top10,0.02189326499118166,-0.07557188844683221,0.11261935041526508
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,unweighted,precision_top10,0.0065266440848172624,-0.021813672563053426,0.03468320811308278
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,unweighted,f1_top10,0.0100555950457073,-0.03382022646185294,0.0521912355513456
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,unweighted,accuracy_top10,0.00130532881696388,-0.004362734512610081,0.00693664162261621
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,unweighted,tjur_r2,-0.007418152817508468,-0.025948408615101965,0.011342275644400011
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,weighted,pr_auc,0.015557041368354882,-0.016124176467490745,0.04915092395979345
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,weighted,lift,0.6759303587117858,-0.7347686384728551,2.223176016911327
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,weighted,roc_auc,0.048213591639335474,0.01523344157936546,0.08087587010848125
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,weighted,recall_top10,0.00807658842715886,-0.08563758722147168,0.10205769763639436
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,weighted,precision_top10,0.0018588870681285896,-0.019728961709997685,0.022803683406988556
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,weighted,f1_top10,0.003022193711607113,-0.03173886499175502,0.03727230497396106
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,weighted,accuracy_top10,3.717774136255958e-4,-0.003945792341999596,0.00456073668139767
+main,M4 - bench_reduced,Full elastic net against BIC-reduced benchmark,weighted,tjur_r2,-0.015255501608118817,-0.03256084213692873,0.0017439739135922516
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,unweighted,pr_auc,0.006051594795336762,-0.0035215429680054235,0.018361199894455088
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,unweighted,lift,0.20299738541246182,-0.1247203796121356,0.6401394571160148
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,unweighted,roc_auc,0.036133227115815125,0.017885785486072243,0.05544969929950485
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,unweighted,recall_top10,-0.00801784611992934,-0.042270311822472616,0.027716930948038343
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,unweighted,precision_top10,-0.002390215802562573,-0.012430768864889898,0.0081423859672921
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,unweighted,f1_top10,-0.0036826034743232816,-0.019275176383688582,0.012569709918798848
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,unweighted,accuracy_top10,-4.780431605126978e-4,-0.0024861537729777227,0.001628477193458388
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,unweighted,tjur_r2,0.0031137057808251767,-0.001567651379746943,0.007364242696573167
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,weighted,pr_auc,0.0021724064371922702,-0.0078003744757853405,0.014936035250497142
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,weighted,lift,0.09438783555246122,-0.36998371308404876,0.706438096175364
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,weighted,roc_auc,0.0390317597514771,0.022100022332359616,0.05541601457696012
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,weighted,recall_top10,-0.0037292933487763635,-0.043198447657110776,0.04373581847334925
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,weighted,precision_top10,-8.58324680255762e-4,-0.009918580155880189,0.009627310304163278
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,weighted,f1_top10,-0.0013954712449517903,-0.015816714238779957,0.015620450999594885
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,weighted,accuracy_top10,-1.716649360511413e-4,-0.0019837160311764386,0.0019254620608327706
+main,bench_full - bench_reduced,Benchmark against its BIC-reduced version,weighted,tjur_r2,0.0010312241602919575,-0.004064728627870416,0.00614251366113017
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,unweighted,pr_auc,0.004197559379244015,-0.012619037950178281,0.02142071333547075
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,unweighted,lift,0.14080479739930762,-0.4403475104154646,0.74252989967182
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,unweighted,roc_auc,-0.005205720572056927,-0.03404906426786918,0.02015777548631809
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,unweighted,recall_top10,0.011422222222222,-0.03707812500000004,0.05922784090909108
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,unweighted,precision_top10,0.003405101026830032,-0.01082299553999957,0.016903167721466772
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,unweighted,f1_top10,0.005246236284766503,-0.01668389686056964,0.02628328640461275
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,unweighted,accuracy_top10,6.810202053662007e-4,-0.0021645991080000426,0.0033806335442936727
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,unweighted,tjur_r2,0.006072423549688441,-0.001264033515695627,0.012656097098947161
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,weighted,pr_auc,0.004983247653853842,-0.011646911391216411,0.025917776758917887
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,weighted,lift,0.2165147147497306,-0.5375067650866211,1.1817660751723007
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,weighted,roc_auc,4.4458658842982945e-4,-0.017610619328447607,0.018606591951331165
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,weighted,recall_top10,0.011910202513226886,-0.04804362184615268,0.0625344490191001
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,weighted,precision_top10,0.0027412219441790703,-0.010330248344930563,0.013493096955030853
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,weighted,f1_top10,0.00445670092812997,-0.016933801387174045,0.022063843469046385
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,weighted,accuracy_top10,5.48244388836161e-4,-0.0020660496689859976,0.002698619391005899
+main,bench_missind - bench_full,Missing-value indicators added to the benchmark,weighted,tjur_r2,0.005989762752486694,-0.0019164498820891003,0.013566912059378081
+main,M4 - participation,Full elastic net against participation only,unweighted,pr_auc,0.12949189151151327,0.08795901962008498,0.18582986854936875
+main,M4 - participation,Full elastic net against participation only,unweighted,lift,4.343733560813986,3.0183671837371073,6.690204969766334
+main,M4 - participation,Full elastic net against participation only,unweighted,roc_auc,0.31057547134023755,0.2610205731578595,0.36155912347233965
+main,M4 - participation,Full elastic net against participation only,unweighted,recall_top10,0.3990817186885103,0.302567468267375,0.4908992058353374
+main,M4 - participation,Full elastic net against participation only,unweighted,precision_top10,0.11897103240134445,0.0816499674685346,0.1550580280385661
+main,M4 - participation,Full elastic net against participation only,unweighted,f1_top10,0.18329856944100997,0.13065536241971024,0.2331603535206429
+main,M4 - participation,Full elastic net against participation only,unweighted,accuracy_top10,0.023794206480268754,0.016329993493706868,0.03101160560771301
+main,M4 - participation,Full elastic net against participation only,unweighted,tjur_r2,0.05870535327031407,0.04349220956407404,0.07425298360570963
+main,M4 - participation,Full elastic net against participation only,weighted,pr_auc,0.10090067078202149,0.06591993572158251,0.1524681216063064
+main,M4 - participation,Full elastic net against participation only,weighted,lift,4.383984395303056,2.8641362747877825,7.1601658160356845
+main,M4 - participation,Full elastic net against participation only,weighted,roc_auc,0.27560635621668694,0.20393736477817287,0.35072043388921875
+main,M4 - participation,Full elastic net against participation only,weighted,recall_top10,0.37124444218973524,0.261014443010388,0.491719654072571
+main,M4 - participation,Full elastic net against participation only,weighted,precision_top10,0.08544467740618457,0.05678835947402418,0.11165709763976443
+main,M4 - participation,Full elastic net against participation only,weighted,f1_top10,0.1389166513527083,0.09419139095234184,0.17884392789885925
+main,M4 - participation,Full elastic net against participation only,weighted,accuracy_top10,0.01708893548123669,0.011357671894805086,0.022331419527953197
+main,M4 - participation,Full elastic net against participation only,weighted,tjur_r2,0.051556322958868715,0.034901328465938915,0.06813548483093715
+main,M4 - availability,Full elastic net against item availability only,unweighted,pr_auc,0.11573565141067076,0.07671712421630583,0.17029851937249688
+main,M4 - availability,Full elastic net against item availability only,unweighted,lift,3.8822881289868354,2.59849692681385,6.1539190102166526
+main,M4 - availability,Full elastic net against item availability only,unweighted,roc_auc,0.1793467622624333,0.13650485748292598,0.22385797683286507
+main,M4 - availability,Full elastic net against item availability only,unweighted,recall_top10,0.32687166078777197,0.23558344478074603,0.41461253169708534
+main,M4 - availability,Full elastic net against item availability only,unweighted,precision_top10,0.09744435068201207,0.06476844139622472,0.12902745817308742
+main,M4 - availability,Full elastic net against item availability only,unweighted,f1_top10,0.1501324290426101,0.10303073241331334,0.19385045339047938
+main,M4 - availability,Full elastic net against item availability only,unweighted,accuracy_top10,0.01948887013640277,0.012953688279244932,0.025805491634617112
+main,M4 - availability,Full elastic net against item availability only,unweighted,tjur_r2,0.05222832942463901,0.03733752173495387,0.06746630839646925
+main,M4 - availability,Full elastic net against item availability only,weighted,pr_auc,0.08970165800969268,0.05674601381182679,0.14023306625592233
+main,M4 - availability,Full elastic net against item availability only,weighted,lift,3.897403911187611,2.4726715415923213,6.534101142207218
+main,M4 - availability,Full elastic net against item availability only,weighted,roc_auc,0.15456294775261326,0.10450943411620664,0.20721104907433538
+main,M4 - availability,Full elastic net against item availability only,weighted,recall_top10,0.2988604056378586,0.1948671284510445,0.41110848946995804
+main,M4 - availability,Full elastic net against item availability only,weighted,precision_top10,0.06878495149607486,0.042124929398847086,0.09478419958966972
+main,M4 - availability,Full elastic net against item availability only,weighted,f1_top10,0.1118311334931853,0.06927515402649957,0.15182797414233162
+main,M4 - availability,Full elastic net against item availability only,weighted,accuracy_top10,0.013756990299215177,0.0084249858797691,0.01895683991793384
+main,M4 - availability,Full elastic net against item availability only,weighted,tjur_r2,0.045011275991625195,0.029186652829208386,0.06054121723363355
+main,availability - participation,Item availability against participation in waves,unweighted,pr_auc,0.013756240100842518,0.006496761364103734,0.022191320812931674
+main,availability - participation,Item availability against participation in waves,unweighted,lift,0.4614454318271497,0.23558779298884447,0.7329707827348445
+main,availability - participation,Item availability against participation in waves,unweighted,roc_auc,0.13122870907780426,0.08276493228971474,0.1792122002343566
+main,availability - participation,Item availability against participation in waves,unweighted,recall_top10,0.07221005790073828,0.024048962031849273,0.11963580265625891
+main,availability - participation,Item availability against participation in waves,unweighted,precision_top10,0.02152668171933238,0.006706922389279617,0.03662855977523804
+main,availability - participation,Item availability against participation in waves,unweighted,f1_top10,0.03316614039839985,0.010645603305249808,0.05533876661352037
+main,availability - participation,Item availability against participation in waves,unweighted,accuracy_top10,0.004305336343865984,0.0013413844778559503,0.00732571195504747
+main,availability - participation,Item availability against participation in waves,unweighted,tjur_r2,0.006477023845675059,0.004583922093631621,0.008263459050873286
+main,availability - participation,Item availability against participation in waves,weighted,pr_auc,0.011199012772328806,0.002315864693239627,0.01999874692624218
+main,availability - participation,Item availability against participation in waves,weighted,lift,0.48658048411544463,0.09893105578581268,0.8932294940054195
+main,availability - participation,Item availability against participation in waves,weighted,roc_auc,0.12104340846407369,0.05065279488836805,0.19057054528537704
+main,availability - participation,Item availability against participation in waves,weighted,recall_top10,0.07238403655187663,0.009941950368634411,0.13200817505883644
+main,availability - participation,Item availability against participation in waves,weighted,precision_top10,0.01665972591010971,0.0024356765550658326,0.029461550102579694
+main,availability - participation,Item availability against participation in waves,weighted,f1_top10,0.027085517859523005,0.003933891783482826,0.04772584422557124
+main,availability - participation,Item availability against participation in waves,weighted,accuracy_top10,0.003331945182021512,4.87135311012446e-4,0.005892310020515728
+main,availability - participation,Item availability against participation in waves,weighted,tjur_r2,0.006545046967243524,0.003917853243519866,0.009111456634513538
+main,M1 - M1_early,M1: items collected in 2015-21,unweighted,pr_auc,-9.489223961547527e-4,-0.009465224925375378,0.005321966061162662
+main,M1 - M1_early,M1: items collected in 2015-21,unweighted,lift,-0.03183107459990264,-0.32896659078430907,0.18672972325366963
+main,M1 - M1_early,M1: items collected in 2015-21,unweighted,roc_auc,0.015256856720154865,-0.004710233395852634,0.035282425182170805
+main,M1 - M1_early,M1: items collected in 2015-21,unweighted,recall_top10,-0.011777777777777831,-0.044741023792357684,0.017747539556962053
+main,M1 - M1_early,M1: items collected in 2015-21,unweighted,precision_top10,-0.0035110963895329805,-0.013306428259295719,0.005091965471907487
+main,M1 - M1_early,M1: items collected in 2015-21,unweighted,f1_top10,-0.005409543250829249,-0.02030211533176745,0.007679786557007886
+main,M1 - M1_early,M1: items collected in 2015-21,unweighted,accuracy_top10,-7.022192779064795e-4,-0.0026612856518591107,0.001018393094381534
+main,M1 - M1_early,M1: items collected in 2015-21,unweighted,tjur_r2,4.19560253006053e-4,-0.001801196363877141,0.0024503698407487263
+main,M1 - M1_early,M1: items collected in 2015-21,weighted,pr_auc,0.00202046284259344,-0.004069406268904619,0.007358416804468406
+main,M1 - M1_early,M1: items collected in 2015-21,weighted,lift,0.08778611187188856,-0.17588450850750265,0.3339607068983783
+main,M1 - M1_early,M1: items collected in 2015-21,weighted,roc_auc,0.021891416674958197,-0.005804931712117969,0.04754627635954285
+main,M1 - M1_early,M1: items collected in 2015-21,weighted,recall_top10,-0.0035433516800429943,-0.042154756739392514,0.03692115354230344
+main,M1 - M1_early,M1: items collected in 2015-21,weighted,precision_top10,-8.155288182959269e-4,-0.009393680132815217,0.008175401144953244
+main,M1 - M1_early,M1: items collected in 2015-21,weighted,f1_top10,-0.0013258933845668175,-0.015267585084763575,0.013443314952095147
+main,M1 - M1_early,M1: items collected in 2015-21,weighted,accuracy_top10,-1.631057636594102e-4,-0.0018787360265627496,0.001635080228990559
+main,M1 - M1_early,M1: items collected in 2015-21,weighted,tjur_r2,0.001449832573066634,-4.2262146146835466e-4,0.003620950264435531
+main,M2 - M2_early,M2: items collected in 2015-21,unweighted,pr_auc,0.0021215701489243344,-0.0063060260586885915,0.008579465105445038
+main,M2 - M2_early,M2: items collected in 2015-21,unweighted,lift,0.0711668919955839,-0.21282683156376708,0.31077703656507677
+main,M2 - M2_early,M2: items collected in 2015-21,unweighted,roc_auc,0.008572398619172139,-0.0031970671516204697,0.020013279341421008
+main,M2 - M2_early,M2: items collected in 2015-21,unweighted,recall_top10,0.019311111111111112,-0.005716841415465225,0.043400922330097076
+main,M2 - M2_early,M2: items collected in 2015-21,unweighted,precision_top10,0.005756873136800289,-0.0016705441323447206,0.012595766079807775
+main,M2 - M2_early,M2: items collected in 2015-21,unweighted,f1_top10,0.008869609594284206,-0.002605970671368918,0.01922253189129226
+main,M2 - M2_early,M2: items collected in 2015-21,unweighted,accuracy_top10,0.0011513746273598136,-3.3410882646890406e-4,0.002519153215961302
+main,M2 - M2_early,M2: items collected in 2015-21,unweighted,tjur_r2,0.0013695720446396664,-6.919496894157882e-4,0.0034094905536317293
+main,M2 - M2_early,M2: items collected in 2015-21,weighted,pr_auc,0.002939252700260825,-0.0015421466247773324,0.00850422864736387
+main,M2 - M2_early,M2: items collected in 2015-21,weighted,lift,0.1277061675797273,-0.06740637456700337,0.3970141561660995
+main,M2 - M2_early,M2: items collected in 2015-21,weighted,roc_auc,0.014604059786497592,-0.004562304731186564,0.03179657168145489
+main,M2 - M2_early,M2: items collected in 2015-21,weighted,recall_top10,0.01847814938572695,-0.013140152436546653,0.044241469903018776
+main,M2 - M2_early,M2: items collected in 2015-21,weighted,precision_top10,0.004252883905854668,-0.002760571405419079,0.010259552085272905
+main,M2 - M2_early,M2: items collected in 2015-21,weighted,f1_top10,0.006914373238073701,-0.004574729678898071,0.01651067434594303
+main,M2 - M2_early,M2: items collected in 2015-21,weighted,accuracy_top10,8.50576781170953e-4,-5.521142810835155e-4,0.0020519104170542393
+main,M2 - M2_early,M2: items collected in 2015-21,weighted,tjur_r2,0.0020184388967085243,4.918344379773738e-4,0.0037312342141553136
+main,M3 - M3_early,M3: items collected in 2015-21,unweighted,pr_auc,0.0025919637933717182,-0.0037649030123840512,0.00833802803603036
+main,M3 - M3_early,M3: items collected in 2015-21,unweighted,lift,0.08694598546877064,-0.13067875440031043,0.2863537101537106
+main,M3 - M3_early,M3: items collected in 2015-21,unweighted,roc_auc,0.0075358673798415765,-0.0012230766465706727,0.015655873266075235
+main,M3 - M3_early,M3: items collected in 2015-21,unweighted,recall_top10,0.006066666666666609,-0.007558809523809504,0.024785129646985253
+main,M3 - M3_early,M3: items collected in 2015-21,unweighted,precision_top10,0.001808545876117923,-0.0020906040859975184,0.007543114818786089
+main,M3 - M3_early,M3: items collected in 2015-21,unweighted,f1_top10,0.002786425108446011,-0.0032220559974742114,0.01149667420993463
+main,M3 - M3_early,M3: items collected in 2015-21,unweighted,accuracy_top10,3.617091752238233e-4,-4.1812081719932445e-4,0.0015086229637574103
+main,M3 - M3_early,M3: items collected in 2015-21,unweighted,tjur_r2,6.049836981962542e-4,-0.001004413374320582,0.0021167215700993464
+main,M3 - M3_early,M3: items collected in 2015-21,weighted,pr_auc,0.004250986752302191,-0.001806073772750797,0.009575133102535747
+main,M3 - M3_early,M3: items collected in 2015-21,weighted,lift,0.18469906535104563,-0.0812573151540197,0.4304514607996586
+main,M3 - M3_early,M3: items collected in 2015-21,weighted,roc_auc,0.012549201148949862,-0.0011801975387165041,0.02665509244883024
+main,M3 - M3_early,M3: items collected in 2015-21,weighted,recall_top10,0.008822218858434483,-0.006977781645586648,0.02130187731766805
+main,M3 - M3_early,M3: items collected in 2015-21,weighted,precision_top10,0.0020304994733912757,-0.001587079026674047,0.004778334367223619
+main,M3 - M3_early,M3: items collected in 2015-21,weighted,f1_top10,0.0033012025556145297,-0.0025557303494766763,0.0077822719523697815
+main,M3 - M3_early,M3: items collected in 2015-21,weighted,accuracy_top10,4.060998946783245e-4,-3.1741580533485304e-4,9.556668734445937e-4
+main,M3 - M3_early,M3: items collected in 2015-21,weighted,tjur_r2,0.0011831675999992436,-3.8754819738846347e-4,0.002766960193655403
+main,M2_early - M1_early,"Test scores, given family background (early items only)",unweighted,pr_auc,0.02628507379329452,0.0042720321260718815,0.05641450999223412
+main,M2_early - M1_early,"Test scores, given family background (early items only)",unweighted,lift,0.8817181975772908,0.147039723307216,1.859017013212702
+main,M2_early - M1_early,"Test scores, given family background (early items only)",unweighted,roc_auc,0.05735415955388634,0.021260929213675023,0.0953471647288866
+main,M2_early - M1_early,"Test scores, given family background (early items only)",unweighted,recall_top10,0.08755555555555561,0.01903465320910966,0.15953600283486905
+main,M2_early - M1_early,"Test scores, given family background (early items only)",unweighted,precision_top10,0.02610135806558471,0.005210975620448834,0.047657844429332755
+main,M2_early - M1_early,"Test scores, given family background (early items only)",unweighted,f1_top10,0.04021434039295732,0.008295460454681427,0.07227669583182063
+main,M2_early - M1_early,"Test scores, given family background (early items only)",unweighted,accuracy_top10,0.005220271613117999,0.0010421951240895595,0.009531568885866318
+main,M2_early - M1_early,"Test scores, given family background (early items only)",unweighted,tjur_r2,0.013764758888858895,0.006053643834460931,0.02164515364732778
+main,M2_early - M1_early,"Test scores, given family background (early items only)",weighted,pr_auc,0.01500132796788526,-8.661628364075922e-5,0.03911557921757359
+main,M2_early - M1_early,"Test scores, given family background (early items only)",weighted,lift,0.6517854362148636,-0.0035354468158123155,1.8345896161916673
+main,M2_early - M1_early,"Test scores, given family background (early items only)",weighted,roc_auc,0.04093592039843019,-0.006664722576416626,0.09021826581783449
+main,M2_early - M1_early,"Test scores, given family background (early items only)",weighted,recall_top10,0.08669623976010044,0.02151824521313438,0.16954020780880796
+main,M2_early - M1_early,"Test scores, given family background (early items only)",weighted,precision_top10,0.019953786230273288,0.00489146026066072,0.03637903874310398
+main,M2_early - M1_early,"Test scores, given family background (early items only)",weighted,f1_top10,0.03244102791494312,0.008098904763716054,0.05954049321238108
+main,M2_early - M1_early,"Test scores, given family background (early items only)",weighted,accuracy_top10,0.003990757246054799,9.782920521321375e-4,0.007275807748621195
+main,M2_early - M1_early,"Test scores, given family background (early items only)",weighted,tjur_r2,0.010351423329039558,0.0032385003947830488,0.018006680208865384
+main,M3_early - M2_early,"School years, given the above (early items only)",unweighted,pr_auc,0.007935115957640446,-0.02526481375842766,0.04725846883883871
+main,M3_early - M2_early,"School years, given the above (early items only)",unweighted,lift,0.26617905640129313,-0.8203346367290397,1.6841951596127733
+main,M3_early - M2_early,"School years, given the above (early items only)",unweighted,roc_auc,-0.005789272030651382,-0.03264433233815543,0.0217696149864214
+main,M3_early - M2_early,"School years, given the above (early items only)",unweighted,recall_top10,0.007933333333333292,-0.05602818223443252,0.06938335941575395
+main,M3_early - M2_early,"School years, given the above (early items only)",unweighted,precision_top10,0.0023650215303080424,-0.016301435746631503,0.019512403183736118
+main,M3_early - M2_early,"School years, given the above (early items only)",unweighted,f1_top10,0.0036437866802755403,-0.025327890539638673,0.029991213798249348
+main,M3_early - M2_early,"School years, given the above (early items only)",unweighted,accuracy_top10,4.73004306061231e-4,-0.0032602871493262854,0.003902480636747082
+main,M3_early - M2_early,"School years, given the above (early items only)",unweighted,tjur_r2,3.152569650512957e-4,-0.009246137292233468,0.011754914776209631
+main,M3_early - M2_early,"School years, given the above (early items only)",weighted,pr_auc,0.018806292952266865,-0.009053253221830253,0.04929880442553636
+main,M3_early - M2_early,"School years, given the above (early items only)",weighted,lift,0.8171055177060933,-0.4029323079256757,2.27702495093803
+main,M3_early - M2_early,"School years, given the above (early items only)",weighted,roc_auc,-0.004860240665546689,-0.03912471769766972,0.02539685429559617
+main,M3_early - M2_early,"School years, given the above (early items only)",weighted,recall_top10,0.02153558391100696,-0.04786167100199395,0.08654790039512449
+main,M3_early - M2_early,"School years, given the above (early items only)",weighted,precision_top10,0.00495657526662549,-0.010658774751933974,0.019697636597985707
+main,M3_early - M2_early,"School years, given the above (early items only)",weighted,f1_top10,0.008058440374747428,-0.017415608834808964,0.03179871278106908
+main,M3_early - M2_early,"School years, given the above (early items only)",weighted,accuracy_top10,9.913150533250592e-4,-0.0021317549503868573,0.0039395273195968715
+main,M3_early - M2_early,"School years, given the above (early items only)",weighted,tjur_r2,0.003143744646941192,-0.006511769080758567,0.012810404132109246
+main_1se,M2 - M1,"Test scores, given family background",unweighted,pr_auc,0.03505066539484379,0.010334157270361648,0.06796201327077081
+main_1se,M2 - M1,"Test scores, given family background",unweighted,lift,1.1757550980781475,0.38510742389282765,2.303643576335441
+main_1se,M2 - M1,"Test scores, given family background",unweighted,roc_auc,0.04754922043928522,0.01012919182463656,0.08599135951149554
+main_1se,M2 - M1,"Test scores, given family background",unweighted,recall_top10,0.13928888888888882,0.0623161076604556,0.22615477850697285
+main_1se,M2 - M1,"Test scores, given family background",unweighted,precision_top10,0.04152368333885405,0.018848348746309616,0.06732048053493951
+main_1se,M2 - M1,"Test scores, given family background",unweighted,f1_top10,0.06397550395509063,0.028585882382671644,0.10229817991245518
+main_1se,M2 - M1,"Test scores, given family background",unweighted,accuracy_top10,0.008304736667770762,0.003769669749262056,0.01346409610698801
+main_1se,M2 - M1,"Test scores, given family background",unweighted,tjur_r2,0.011974409840165727,0.006511871679839228,0.01751985869481249
+main_1se,M2 - M1,"Test scores, given family background",weighted,pr_auc,0.01869518396668398,-8.723987244786143e-4,0.04973004428402531
+main_1se,M2 - M1,"Test scores, given family background",weighted,lift,0.8122779971832053,-0.04135724682466663,2.274176088809924
+main_1se,M2 - M1,"Test scores, given family background",weighted,roc_auc,0.022635989847316962,-0.024037236890266208,0.07183652321334943
+main_1se,M2 - M1,"Test scores, given family background",weighted,recall_top10,0.11928738810713413,0.04406745741312968,0.20406658183397566
+main_1se,M2 - M1,"Test scores, given family background",weighted,precision_top10,0.027454882113039793,0.010214766826389181,0.04477536129764985
+main_1se,M2 - M1,"Test scores, given family background",weighted,f1_top10,0.044636370599145284,0.01645811885969605,0.07271722262016624
+main_1se,M2 - M1,"Test scores, given family background",weighted,accuracy_top10,0.005490976422607763,0.0020429533652776585,0.00895507225952992
+main_1se,M2 - M1,"Test scores, given family background",weighted,tjur_r2,0.008746443223141892,0.0033107886736858097,0.014846341991333886
+main_1se,M3 - M2,"School years, given the above",unweighted,pr_auc,-0.008299128434952632,-0.03707831274711701,0.019832468675366022
+main_1se,M3 - M2,"School years, given the above",unweighted,lift,-0.27838965272357585,-1.2670808127323832,0.7116089434433037
+main_1se,M3 - M2,"School years, given the above",unweighted,roc_auc,-0.011744243389856246,-0.0300147703728425,0.007610632229267577
+main_1se,M3 - M2,"School years, given the above",unweighted,recall_top10,-0.020044444444444365,-0.07439956768038182,0.02804751575825006
+main_1se,M3 - M2,"School years, given the above",unweighted,precision_top10,-0.005975488572374982,-0.02177073352824049,0.008330732011335239
+main_1se,M3 - M2,"School years, given the above",unweighted,f1_top10,-0.009206430211788713,-0.03332518621096632,0.012692953150897022
+main_1se,M3 - M2,"School years, given the above",unweighted,accuracy_top10,-0.001195097714474791,-0.0043541467056478576,0.0016661464022668852
+main_1se,M3 - M2,"School years, given the above",unweighted,tjur_r2,-0.003721316851014154,-0.008760103442645524,0.0017953696425864853
+main_1se,M3 - M2,"School years, given the above",weighted,pr_auc,-0.0013084001752322327,-0.02721230076812367,0.019838055001022526
+main_1se,M3 - M2,"School years, given the above",weighted,lift,-0.0568480457718783,-1.1883735319321858,0.9042010178253077
+main_1se,M3 - M2,"School years, given the above",weighted,roc_auc,-0.01482916044914917,-0.03727570164198276,0.007438336737523261
+main_1se,M3 - M2,"School years, given the above",weighted,recall_top10,-0.02540590296376788,-0.07275389149725837,0.024711645871770684
+main_1se,M3 - M2,"School years, given the above",weighted,precision_top10,-0.005847358064535055,-0.017169364938080432,0.005508792484043848
+main_1se,M3 - M2,"School years, given the above",weighted,f1_top10,-0.009506682291326424,-0.027653752141024883,0.008961753571249335
+main_1se,M3 - M2,"School years, given the above",weighted,accuracy_top10,-0.001169471612906925,-0.003433872987616035,0.0011017584968085667
+main_1se,M3 - M2,"School years, given the above",weighted,tjur_r2,-0.002853288099451786,-0.007953252008096426,0.002167611336559977
+main_1se,M4 - M3,"Adult life, given the above",unweighted,pr_auc,0.038574379569075945,0.0030673976974698865,0.07708543931685212
+main_1se,M4 - M3,"Adult life, given the above",unweighted,lift,1.29395613243378,0.11586071209750155,2.791094350610422
+main_1se,M4 - M3,"Adult life, given the above",unweighted,roc_auc,0.07188395736125341,0.031401056464953885,0.11298846446758273
+main_1se,M4 - M3,"Adult life, given the above",unweighted,recall_top10,0.10802222222222224,0.013206310498883156,0.19282914681983737
+main_1se,M4 - M3,"Adult life, given the above",unweighted,precision_top10,0.032202716131169165,0.003866649537512868,0.05799699752538659
+main_1se,M4 - M3,"Adult life, given the above",unweighted,f1_top10,0.049614697626945564,0.005781810227032783,0.08880937706708104
+main_1se,M4 - M3,"Adult life, given the above",unweighted,accuracy_top10,0.006440543226233553,7.733299075021018e-4,0.01159939950507707
+main_1se,M4 - M3,"Adult life, given the above",unweighted,tjur_r2,0.017708384410906088,0.010580992956333237,0.025018929356258005
+main_1se,M4 - M3,"Adult life, given the above",weighted,pr_auc,0.028047785140345505,0.0016999915557142427,0.05671184932081411
+main_1se,M4 - M3,"Adult life, given the above",weighted,lift,1.2186346376598811,0.08058495411980346,2.6169638514253872
+main_1se,M4 - M3,"Adult life, given the above",weighted,roc_auc,0.07067526044888228,0.02973216147033871,0.11279404554435273
+main_1se,M4 - M3,"Adult life, given the above",weighted,recall_top10,0.11056673826310726,0.0318000432220559,0.18805644420515866
+main_1se,M4 - M3,"Adult life, given the above",weighted,precision_top10,0.025447759505896908,0.006350754637314606,0.04350678431001621
+main_1se,M4 - M3,"Adult life, given the above",weighted,f1_top10,0.041373174342775126,0.010580808506903286,0.07013204548013294
+main_1se,M4 - M3,"Adult life, given the above",weighted,accuracy_top10,0.005089551901179656,0.0012701509274628182,0.008701356862002973
+main_1se,M4 - M3,"Adult life, given the above",weighted,tjur_r2,0.015253380154518291,0.009521140501685274,0.021029840626986315
+ungrouped,M2 - M1,"Test scores, given family background",unweighted,pr_auc,0.029513049782032286,0.00726216436253557,0.05597128844524632
+ungrouped,M2 - M1,"Test scores, given family background",unweighted,lift,0.9899988587995048,0.23783707940170468,1.8602900475150697
+ungrouped,M2 - M1,"Test scores, given family background",unweighted,roc_auc,0.04936743674367439,0.017185948069702195,0.08360079841091564
+ungrouped,M2 - M1,"Test scores, given family background",unweighted,recall_top10,0.10233333333333328,0.042649382716049344,0.17778205128205124
+ungrouped,M2 - M1,"Test scores, given family background",unweighted,precision_top10,0.03050679032792318,0.012142093797921185,0.054901306074625095
+ungrouped,M2 - M1,"Test scores, given family background",unweighted,f1_top10,0.0470017861699413,0.018955931549755917,0.08256601705189051
+ungrouped,M2 - M1,"Test scores, given family background",unweighted,accuracy_top10,0.00610135806558465,0.002428418759584183,0.010980261214925213
+ungrouped,M2 - M1,"Test scores, given family background",unweighted,tjur_r2,0.014694610187304443,0.0069983894139482045,0.02325734151663315
+ungrouped,M2 - M1,"Test scores, given family background",weighted,pr_auc,0.017143609185801212,1.3555361349548177e-5,0.04080603356042633
+ungrouped,M2 - M1,"Test scores, given family background",weighted,lift,0.7448643756996534,6.275013959041759e-4,1.8749826680947517
+ungrouped,M2 - M1,"Test scores, given family background",weighted,roc_auc,0.03444696636585454,-0.00467044464976791,0.07532664215523147
+ungrouped,M2 - M1,"Test scores, given family background",weighted,recall_top10,0.10410329204949376,0.04055660737931201,0.17749535319794807
+ungrouped,M2 - M1,"Test scores, given family background",weighted,precision_top10,0.023960149150312984,0.009704618728720549,0.03771008245659862
+ungrouped,M2 - M1,"Test scores, given family background",weighted,f1_top10,0.03895460532960017,0.015793721402772343,0.061858184257874094
+ungrouped,M2 - M1,"Test scores, given family background",weighted,accuracy_top10,0.004792029830062772,0.001940923745744119,0.007542016491319755
+ungrouped,M2 - M1,"Test scores, given family background",weighted,tjur_r2,0.011248543573199942,0.0034368130513479206,0.019418790917372607
+ungrouped,M3 - M2,"School years, given the above",unweighted,pr_auc,0.0071673798497614155,-0.021181671405170445,0.04372675376664085
+ungrouped,M3 - M2,"School years, given the above",unweighted,lift,0.24042577518255248,-0.7354321593018476,1.5957893095472515
+ungrouped,M3 - M2,"School years, given the above",unweighted,roc_auc,-0.004358711733242204,-0.029368392093768198,0.020235398741177985
+ungrouped,M3 - M2,"School years, given the above",unweighted,recall_top10,0.007555555555555649,-0.06480483452303692,0.06857545271629775
+ungrouped,M3 - M2,"School years, given the above",unweighted,precision_top10,0.0022524014574362566,-0.019297196394528246,0.020512980771497113
+ungrouped,M3 - M2,"School years, given the above",unweighted,f1_top10,0.0034702730288339034,-0.029580819981584638,0.03138533674339294
+ungrouped,M3 - M2,"School years, given the above",unweighted,accuracy_top10,4.504802914871986e-4,-0.003859439278905574,0.004102596154299324
+ungrouped,M3 - M2,"School years, given the above",unweighted,tjur_r2,-2.675827274131043e-5,-0.009915487962451142,0.010050129712016
+ungrouped,M3 - M2,"School years, given the above",weighted,pr_auc,0.01611834089750508,-0.009837913831600395,0.047396934098990054
+ungrouped,M3 - M2,"School years, given the above",weighted,lift,0.7003179902093177,-0.4326040523439918,2.1893643693443043
+ungrouped,M3 - M2,"School years, given the above",weighted,roc_auc,-0.008175839993939782,-0.04143847946968704,0.022416941553274596
+ungrouped,M3 - M2,"School years, given the above",weighted,recall_top10,0.02013089827823278,-0.04232396301066652,0.08821694648296566
+ungrouped,M3 - M2,"School years, given the above",weighted,precision_top10,0.004633276390980226,-0.00906437065369979,0.020826747272959138
+ungrouped,M3 - M2,"School years, given the above",weighted,f1_top10,0.007532818433696187,-0.014882513513273816,0.03342056481647272
+ungrouped,M3 - M2,"School years, given the above",weighted,accuracy_top10,9.266552781959092e-4,-0.0018128741307399414,0.004165349454591949
+ungrouped,M3 - M2,"School years, given the above",weighted,tjur_r2,0.001606435733301291,-0.007542542204503955,0.010279137400580087
+ungrouped,M4 - M3,"Adult life, given the above",unweighted,pr_auc,0.03801019848964886,-0.004011661512724149,0.0828750463359442
+ungrouped,M4 - M3,"Adult life, given the above",unweighted,lift,1.2750309915583324,-0.1276433788793278,3.0597997477677272
+ungrouped,M4 - M3,"Adult life, given the above",unweighted,roc_auc,0.06189863813967611,0.023486955592644455,0.10090439428363712
+ungrouped,M4 - M3,"Adult life, given the above",unweighted,recall_top10,0.0778888888888889,-0.004546497080900781,0.16753246753246748
+ungrouped,M4 - M3,"Adult life, given the above",unweighted,precision_top10,0.0232196091421,-0.0013393846635025158,0.04883187305292702
+ungrouped,M4 - M3,"Adult life, given the above",unweighted,f1_top10,0.035774432253125765,-0.0020818425458432655,0.07450220588743751
+ungrouped,M4 - M3,"Adult life, given the above",unweighted,accuracy_top10,0.004643921828419995,-2.6787693270049204e-4,0.009766374610585422
+ungrouped,M4 - M3,"Adult life, given the above",unweighted,tjur_r2,0.023190136712739444,0.011540055339184294,0.034940315892887
+ungrouped,M4 - M3,"Adult life, given the above",weighted,pr_auc,0.02640117216011771,-0.007999674134181848,0.06249460947828645
+ungrouped,M4 - M3,"Adult life, given the above",weighted,lift,1.1470917474642643,-0.35407629391962,3.0068195866989997
+ungrouped,M4 - M3,"Adult life, given the above",weighted,roc_auc,0.059779073659043114,0.024520805201424106,0.09786930425834489
+ungrouped,M4 - M3,"Adult life, given the above",weighted,recall_top10,0.08026431038381554,0.002130609329638005,0.16927824811122416
+ungrouped,M4 - M3,"Adult life, given the above",weighted,precision_top10,0.018473429709878128,4.757245081945793e-4,0.037626094785493155
+ungrouped,M4 - M3,"Adult life, given the above",weighted,f1_top10,0.030034252246005394,7.777481224183171e-4,0.061234531576078506
+ungrouped,M4 - M3,"Adult life, given the above",weighted,accuracy_top10,0.0036946859419756395,9.514490163904383e-5,0.00752521895709858
+ungrouped,M4 - M3,"Adult life, given the above",weighted,tjur_r2,0.01920893513436292,0.010101926195083065,0.028419701268752987
+loeo,M2 - M1,"Test scores, given family background",unweighted,pr_auc,0.02750100177321578,0.0036801521525339207,0.05764937250234186
+loeo,M2 - M1,"Test scores, given family background",unweighted,lift,0.9225058261482046,0.14271801824021493,1.9378220096531633
+loeo,M2 - M1,"Test scores, given family background",unweighted,roc_auc,0.05459959789082358,0.019532952334200306,0.09145856033952843
+loeo,M2 - M1,"Test scores, given family background",unweighted,recall_top10,0.1111111111111111,0.02173328658251518,0.20225053504547888
+loeo,M2 - M1,"Test scores, given family background",unweighted,precision_top10,0.03312355084465053,0.00656151849012973,0.06042448348114219
+loeo,M2 - M1,"Test scores, given family background",unweighted,f1_top10,0.05103342689461593,0.010123635459319809,0.09183907986074917
+loeo,M2 - M1,"Test scores, given family background",unweighted,accuracy_top10,0.00662471016893007,0.0013123036980259796,0.012084896696228446
+loeo,M2 - M1,"Test scores, given family background",unweighted,tjur_r2,0.01481395190151212,0.0057935133744955675,0.023580367472343024
+loeo,M2 - M1,"Test scores, given family background",weighted,pr_auc,0.014750786622736906,-0.002792423414373657,0.039992288743323515
+loeo,M2 - M1,"Test scores, given family background",weighted,lift,0.640899786605245,-0.12387389722600634,1.7933502696265036
+loeo,M2 - M1,"Test scores, given family background",weighted,roc_auc,0.04320349804026313,0.004244478819830003,0.08375884643992375
+loeo,M2 - M1,"Test scores, given family background",weighted,recall_top10,0.09163386434584106,0.02565187297332533,0.18048452536331955
+loeo,M2 - M1,"Test scores, given family background",weighted,precision_top10,0.0210902173574114,0.005833418064720227,0.04021923790674446
+loeo,M2 - M1,"Test scores, given family background",weighted,f1_top10,0.03428864688276413,0.009521133019577029,0.06484452077067974
+loeo,M2 - M1,"Test scores, given family background",weighted,accuracy_top10,0.004218043471482358,0.0011666836129439807,0.008043847581348736
+loeo,M2 - M1,"Test scores, given family background",weighted,tjur_r2,0.011439160701452598,0.0032190791009495765,0.020150036554674268
+loeo,M3 - M2,"School years, given the above",unweighted,pr_auc,0.010187870677432001,-0.02152366400139309,0.05826375439050722
+loeo,M3 - M2,"School years, given the above",unweighted,lift,0.34174646194630265,-0.7075492107394321,2.1441136588331386
+loeo,M3 - M2,"School years, given the above",unweighted,roc_auc,-0.0015780888433670759,-0.027794078718216642,0.025660561717668937
+loeo,M3 - M2,"School years, given the above",unweighted,recall_top10,0.033333333333333326,-0.03450304259634889,0.12904174573055024
+loeo,M3 - M2,"School years, given the above",unweighted,precision_top10,0.009937065253395161,-0.010252592869474528,0.03676281958357439
+loeo,M3 - M2,"School years, given the above",unweighted,f1_top10,0.015310028068384801,-0.01581435878790783,0.05651528380914547
+loeo,M3 - M2,"School years, given the above",unweighted,accuracy_top10,0.0019874130506790655,-0.00205051857389491,0.0073525639167148545
+loeo,M3 - M2,"School years, given the above",unweighted,tjur_r2,0.0011231219165833903,-0.009108945276594163,0.01241200260306257
+loeo,M3 - M2,"School years, given the above",weighted,pr_auc,0.018063401560157732,-0.011641570042881643,0.06176591618202453
+loeo,M3 - M2,"School years, given the above",weighted,lift,0.7848279892697647,-0.5265328755284602,2.811315456020057
+loeo,M3 - M2,"School years, given the above",weighted,roc_auc,-0.0021718337979765856,-0.034627264356784926,0.028046431218623144
+loeo,M3 - M2,"School years, given the above",weighted,recall_top10,0.1033641767473682,-0.020633898461012056,0.16395373821910825
+loeo,M3 - M2,"School years, given the above",weighted,precision_top10,0.023790036250619234,-0.0044452092743722665,0.03780389568835432
+loeo,M3 - M2,"School years, given the above",weighted,f1_top10,0.0386780343939406,-0.007502796875527784,0.06168124629295036
+loeo,M3 - M2,"School years, given the above",weighted,accuracy_top10,0.004758007250123764,-8.890418548744533e-4,0.007560779137670793
+loeo,M3 - M2,"School years, given the above",weighted,tjur_r2,0.0029344830171612254,-0.007423883688308533,0.012639586790019258
+loeo,M4 - M3,"Adult life, given the above",unweighted,pr_auc,0.028690585182537462,-0.02460941850144403,0.07672237054306372
+loeo,M4 - M3,"Adult life, given the above",unweighted,lift,0.9624097407342287,-0.8835564707480298,2.8652453546800136
+loeo,M4 - M3,"Adult life, given the above",unweighted,roc_auc,0.05221349721179014,0.012583825944086224,0.09214852495026082
+loeo,M4 - M3,"Adult life, given the above",unweighted,recall_top10,0.0222222222222222,-0.07866559127822892,0.16832577836096851
+loeo,M4 - M3,"Adult life, given the above",unweighted,precision_top10,0.006624710168930126,-0.024121018472635217,0.04771008627463225
+loeo,M4 - M3,"Adult life, given the above",unweighted,f1_top10,0.01020668537892322,-0.03714128317550042,0.07314693311084654
+loeo,M4 - M3,"Adult life, given the above",unweighted,accuracy_top10,0.0013249420337859696,-0.004824203694527119,0.009542017254926436
+loeo,M4 - M3,"Adult life, given the above",unweighted,tjur_r2,0.01915392896416101,0.006115852161321354,0.031806364115215015
+loeo,M4 - M3,"Adult life, given the above",weighted,pr_auc,0.021236792578992705,-0.02741448622682269,0.06275239319713158
+loeo,M4 - M3,"Adult life, given the above",weighted,lift,0.9227071192987619,-1.2361472218227254,3.066020730219193
+loeo,M4 - M3,"Adult life, given the above",weighted,roc_auc,0.041006914111805015,0.004887064473877026,0.0749253456275376
+loeo,M4 - M3,"Adult life, given the above",weighted,recall_top10,0.07211190532850792,-0.047930577599420265,0.2031357643978506
+loeo,M4 - M3,"Adult life, given the above",weighted,precision_top10,0.016597092879280392,-0.010612461629790173,0.046346944776454145
+loeo,M4 - M3,"Adult life, given the above",weighted,f1_top10,0.026983688568676528,-0.01735195561963661,0.07500927720505009
+loeo,M4 - M3,"Adult life, given the above",weighted,accuracy_top10,0.003319418575856048,-0.002122492325958197,0.009269388955290859
+loeo,M4 - M3,"Adult life, given the above",weighted,tjur_r2,0.015237069494749428,0.004416885318218845,0.026541233822543357

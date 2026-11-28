@@ -1,0 +1,4 @@
+quantity,estimate,se,ci_lower,ci_upper,method
+cohort_rate,0.023015745879507492,0.002499678372049555,0.018515841023775754,0.028577420449801716,"design-based (linearisation); interval on the logit scale, t distribution with the design's degrees of freedom"
+total_emigrants,830852.285388115,91432.9466841667,654495.4327962936,1006731.9814896968,"percentile interval, 2000 replicates: rescaled bootstrap (TrEC) x multinomial resample of respondents, counted with the OutRush team's weights (OutRush)"
+total_emigrants_with_crimea,844883.6209933434,92977.3443187934,665545.6819296317,1023728.0742144369,"percentile interval, 2000 replicates: rescaled bootstrap (TrEC) x multinomial resample of respondents, counted with the OutRush team's weights (OutRush); population with Crimea and Sevastopol"

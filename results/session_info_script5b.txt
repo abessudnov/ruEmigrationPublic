@@ -1,0 +1,4 @@
+employment_grouping_5b.py
+Python 3.14.3
+pandas 3.1.1
+numpy 2.5.5

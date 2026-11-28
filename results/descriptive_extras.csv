@@ -1,0 +1,24 @@
+item,group,estimate,ci_lower,ci_upper,n_valid,n_category
+graduate_professional_capital,Emigrant,0.21058944913718594,0.12988883609969679,0.32282703167502813,78,18
+graduate_professional_capital,Stayer,0.04227408052449733,0.03298914655137656,0.05402629565858578,2766,131
+army_police_2021,Reported this industry,NA,NA,NA,NA,190
+army_police_2021,Outcome known,NA,NA,NA,NA,147
+army_police_2021,Emigrated,NA,NA,NA,NA,0
+army_police_2021,Outcome unknown,NA,NA,NA,NA,43
+emigration_rate_by_sex,female,0.02102776548792922,0.014542409396356424,0.0303163658169603,1661,45
+emigration_rate_by_sex,male,0.025023935076539466,0.018479077480673095,0.03380698715918736,1351,38
+wrong_direction_by_place_2022,Stayer,0.21489312394778448,0.19758907021616803,0.2332720434093903,2929,660
+wrong_direction_by_place_2022,"Emigrant, interviewed abroad in 2022",0.5119325978715367,0.26485524995060855,0.7533134451278903,30,19
+wrong_direction_by_place_2022,"Emigrant, interviewed in Russia in 2022",0.6475300817569913,0.4646204036302853,0.7954597100678964,53,32
+dont_know_mother_education,Emigrant,NA,NA,NA,NA,3
+dont_know_father_education,Emigrant,NA,NA,NA,NA,14
+hard_to_say_ready_abroad,Emigrant,NA,NA,NA,NA,6
+dont_know_mother_education,Stayer,NA,NA,NA,NA,335
+dont_know_father_education,Stayer,NA,NA,NA,NA,712
+hard_to_say_ready_abroad,Stayer,NA,NA,NA,NA,499
+moscow_spb_emigrants,Emigrants,NA,NA,NA,NA,90
+moscow_spb_emigrants,"Moscow or St Petersburg, 2021",NA,NA,NA,NA,37
+moscow_spb_emigrants,"Region unknown, 2021",NA,NA,NA,NA,4
+moscow_spb_emigrants,"School in Moscow or St Petersburg, 2011",NA,NA,NA,NA,11
+moscow_spb_emigrants,"School region unknown, 2011",NA,NA,NA,NA,12
+moscow_spb_emigrants,Moved to Moscow or St Petersburg after school,NA,NA,NA,NA,21

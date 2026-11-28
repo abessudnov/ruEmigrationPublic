@@ -1,0 +1,57 @@
+column,n_categories,labelled_share,label,subgroup,kept_after_cap
+bQ10,20,1,Field of vocational school specialization,vocational_education,FALSE
+vuz_spec,30,1,Specialty codes,higher_education,FALSE
+SPO_fgos,158,1,Codes for vocational education,vocational_education,FALSE
+eQ64,25,1,What is the field of the organization you work in?,job_characteristics,FALSE
+fQ4_coded,497,1,Full name of educational institution (coded),higher_education,FALSE
+fQ8_vo_coded,54,1,Specialty codes,higher_education,FALSE
+fQ8_spo_coded,36,1,Codes for vocational education,vocational_education,FALSE
+fQ12_coded_place1,96,1,Different institution (coded),education_reflection,FALSE
+fQ12_coded_spec1,35,1,Different specialty (coded),education_reflection,FALSE
+fQ24_coded,72,1,Full name of educational institution (coded),higher_education,FALSE
+fQ27_vo_coded,35,1,Specialty codes,higher_education,FALSE
+fQ27_spo_coded,38,1,Codes for vocational education,vocational_education,FALSE
+fQ30_coded,145,1,First subject`s name (coded),study_performance,FALSE
+fQ31_coded,156,1,Second subject`s name (coded),study_performance,FALSE
+fQ32_coded,154,1,Third subject`s name (coded),study_performance,FALSE
+fQ33_coded,143,1,Fourth subject`s name (coded),study_performance,FALSE
+fQ34_coded,136,1,Fifth subject`s name (coded),study_performance,FALSE
+fQ60,26,1,What is the field of the organization you work in?,job_characteristics,FALSE
+fQ94_1_coded_1,18,1,российские телеканалы (1),internet_media,FALSE
+fQ94_1_coded_2,21,1,Russian TV channels (2),internet_media,FALSE
+fQ94_1_coded_3,20,1,Russian TV channels (3),internet_media,FALSE
+fQ94_2_coded_1,27,1,Russian print mass-media (1),internet_media,FALSE
+fQ94_3_coded_1,34,1,Russian print mass-media (online versions) (1),internet_media,FALSE
+fQ94_3_coded_2,27,1,Russian print mass-media (online versions) (2),internet_media,FALSE
+fQ94_3_coded_3,16,1,Russian print mass-media (online versions) (3),internet_media,FALSE
+fQ94_4_coded_1,24,1,Social networks(1),internet_media,FALSE
+fQ94_4_coded_2,21,1,Social networks(2),internet_media,FALSE
+fQ100_1,19,1,Which characteristics of the listed below are important for you when choosing a profession? (1),attitudes_values,FALSE
+fQ100_2,18,1,Which characteristics of the listed below are important for you when choosing a profession? (2),attitudes_values,FALSE
+fQ100_3,17,1,Which characteristics of the listed below are important for you when choosing a profession? (3),attitudes_values,FALSE
+fQ100_4,16,1,Which characteristics of the listed below are important for you when choosing a profession? (4),attitudes_values,FALSE
+GQ6_coded,549,1,Full name of educational institution (coded),higher_education,FALSE
+GQ_15_1_coded,21,0.38181818181818183,Full name of educational institution (coded),future_expectations,FALSE
+GQ28_coded,46,1,First subject (coded),higher_education,FALSE
+GQ29_coded,49,1,Second subject (coded),higher_education,FALSE
+GQ30_coded,48,1,Third subject (Coded),higher_education,FALSE
+GQ31_coded,48,0.4448311869126349,Fourth subject (coded),higher_education,FALSE
+GQ32_coded,51,1,Fifth subject (coded),higher_education,FALSE
+GQ40_coded,113,0.9957264957264957,"What educational institution did you graduate from (interrupted studies, were expelled)?",higher_education,FALSE
+GQ48_coded,26,1,What is the field of the organization you work in?,job_characteristics,FALSE
+hQ7_coded,442,0.9229235880398671,Full name of educational institution.,higher_education,FALSE
+hQ17_coded,43,1,Do you know languages other than Russian / English? Answer about the level of proficiency of this language (write which one).,education_status,FALSE
+hQ18_coded,36,1,Do you know languages other than Russian / English? What language? (languages are coded),education_status,FALSE
+hQ19_coded,20,1,Do you know languages other than Russian / English? What language? (languages are coded),education_status,FALSE
+hQ33_coded,18,1,"Recoded hQ33_open_other, 5 new categories added (answer options 14-19).",employment,FALSE
+iQ7_corrected_coded,404,1,"Full name of educational institution. (Corrected: recoded answers from the ""other"", suitable for existing codes)",higher_education,FALSE
+iQ21_corrected_coded,18,1,"How did you find this job? (Corrected: recoded answers from the ""other"" or existing codes were changed)",employment,FALSE
+Corrected_jQ7,309,1,Full name of educational institution,higher_education,FALSE
+jQ30_corrected_coded,20,1,How did you find this job?,employment,FALSE
+Corrected_kQ6_merged,219,0.12381596752368065,The name of the educational institution,higher_education,FALSE
+kQ97,27,1,What industry did you work in?,job_characteristics,FALSE
+kQ6,67,0.029769959404600813,Name of the educational institution,higher_education,FALSE
+jQ6,181,1,Name of the educational institution,higher_education,FALSE
+kQ60,32,1,What industry do you work in?,job_characteristics,FALSE
+w10.jQ60,34,0.9936034115138592,What industry do you work in?,job_characteristics,FALSE
+NP_mf_edu2,16,0.803788903924222,Educational level of parents 2,parental_education,FALSE

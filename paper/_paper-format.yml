@@ -1,0 +1,158 @@
+# _paper-format.yml
+#
+# Format settings of the document (Bessudnov_Russian_emigration.qmd, the
+# paper followed by its online appendix). The document pulls this file in
+# with
+#
+#   metadata-files:
+#     - _paper-format.yml
+#
+# in its own YAML header, and keeps there only the title, author, date,
+# abstract and keywords. A setting repeated in the document's own header
+# overrides the one given here.
+
+bibliography: ../literature_notes/russian_emigration.bib
+
+# Citation style: APA 6th edition with different in-text rules (Author 2020;
+# Author and Coauthor 2020; Author et al. 2020). Made from the APA 6 style of
+# the CSL repository; see the summary inside the file.
+csl: citation-style.csl
+
+# Corrections to bibliography entries, applied by doi-link.lua before the
+# reference list is formatted (the .bib file is a Zotero export and is not
+# edited by hand). Working papers and reports get the form
+# "Title (Working Paper No. 101). Place: Institution." Field names are
+# those of CSL; "(none)" deletes a field. Institutions checked against the
+# title page of each document (27 November 2026).
+reference-fixes:
+  jensenReviewMethodsEstimating2013:
+    type: report
+    genre: Working Paper
+    number: "101"
+    publisher: U.S. Census Bureau, Population Division
+    publisher-place: Washington, DC
+    collection-title: (none)
+  azadiMigrationBrainDrain2020:
+    type: report
+    genre: Working Paper
+    number: "9"
+    publisher: Stanford University, Stanford Iran 2040 Project
+    publisher-place: Stanford, CA
+    collection-title: (none)
+  kamalovMoveMobilityIntegration2025:
+    type: report
+    genre: OutRush Report
+    number: (none)
+    publisher: OutRush
+    publisher-place: (none)
+  sergeevaYearHalfExile2024:
+    type: report
+    genre: OutRush Report
+    publisher: OutRush
+  krawatzekPoliticalDiversityNew2024:
+    type: report
+    genre: ZOiS Report
+    number: 4/2024
+    publisher: Centre for East European and International Studies (ZOiS)
+    publisher-place: Berlin, Germany
+  ruedinUkrainianRefugeesSwitzerland2025:
+    genre: Working Paper
+    publisher: SocArXiv
+    publisher-place: Charlottesville, VA
+  sivakBirthsAreDifficult2026a:
+    type: report
+    genre: arXiv Preprint
+    number: "2609.01194"
+    publisher: arXiv
+  # Books and chapters: the place of publication is given
+  # ("City, ST: Publisher" in the United States, "City, Country" elsewhere).
+  durandCrossingBorderResearch2004:
+    publisher-place: New York, NY
+  etteSurveyingBordersExperiences2021:
+    publisher: Springer
+    publisher-place: Cham, Switzerland
+  hastieElementsStatisticalLearning2009:
+    publisher: Springer
+    publisher-place: New York, NY
+  # Zotero holds the place as "New York" (no field for it in the Zotero
+  # connector); the publisher was corrected in Zotero on 27 November 2026.
+  jamesIntroductionStatisticalLearning2021:
+    publisher-place: New York, NY
+  jacobucciMachineLearningSocial2023:
+    publisher: Guilford Press
+    publisher-place: New York, NY
+  oecdPISA2012Results2014:
+    publisher-place: Paris, France
+  # The ampersand is stored as an HTML entity in Zotero ("&amp;").
+  sturgisSOCbotUsingLarge2026:
+    container-title: Sociological Methods & Research
+
+# why citeproc is off: Quarto's own citation step always runs last, after
+# every filter, so no filter could then edit the reference list. Instead the
+# filter doi-link.lua runs the same citation step itself and afterwards
+# replaces each printed DOI address with the linked word "DOI". Citations and
+# reference list are otherwise identical to "citeproc: true".
+citeproc: false
+filters:
+  # In Word, keywords are not printed by the template: add them under the
+  # abstract (does nothing for the PDF, where the template prints them).
+  - path: keywords-docx.lua
+    at: pre-quarto
+  # why "post-finalize" (= the last filter of all): cross-references such as
+  # @fig-age must already be resolved, or the citation step would report them
+  # as papers missing from the .bib file.
+  - path: doi-link.lua
+    at: post-finalize
+
+# Section numbers are typed into the headings (and cited as "Section 4" in
+# the text), so Quarto's automatic numbering stays off.
+number-sections: false
+
+# The whole caption goes below each table, as for figures (Quarto's default
+# for tables is above).
+tbl-cap-location: bottom
+
+format:
+  # PDF through Typst, with the page design of the "preprint" extension
+  # (_extensions/mvuorre/preprint): title block with author, date, abstract
+  # and keywords; running page numbers.
+  preprint-typst:
+    # why: the citations arrive from doi-link.lua already formatted, so pandoc
+    # must write them as plain text and not ask Typst to format them again
+    # (Typst cannot read the .bib outside paper/ and would use its own style)
+    variant: -citations
+    papersize: a4
+    # 12 point. Tables stay at 9pt and captions at 10pt (paper-layout.typ).
+    fontsize: 12pt
+    margin:
+      x: 2.5cm
+      y: 2.5cm
+    # One-and-a-half line spacing in the body. Tables and captions are set
+    # back to single spacing in paper-layout.typ.
+    linestretch: 1.5
+    # Gap between paragraphs. The gap between the lines of one paragraph is
+    # 0.975em at this line spacing (1.5 x 0.65em), so 1.5em sets paragraphs
+    # visibly apart. why: the template's own value (0.6em) is smaller than
+    # the gap between lines, which made the text look cramped. The template
+    # derives the space around lists, displayed equations and block quotes
+    # from this value, so they open up in step.
+    spacing: 1.5em
+    # Page numbers at the bottom right of every page, the first included.
+    # Without this line the template prints them at the top right from page 2
+    # on. The option is a local addition to the template: see the lines marked
+    # "LOCAL" in _extensions/mvuorre/preprint/typst-template.typ.
+    page-number-position: bottom
+    # Tables (9pt, single-spaced, no grid), captions and floating figures
+    include-before-body:
+      - file: paper-layout.typ
+  docx: default
+
+execute:
+  echo: false
+  warning: false
+  message: false
+knitr:
+  opts_chunk:
+    # why: Quarto's default SVG device for Typst needs cairo, which this R
+    # build cannot load; the paper's chunks draw no plots anyway
+    dev: png

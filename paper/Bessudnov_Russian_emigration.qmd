@@ -1,0 +1,1236 @@
+---
+# ---------------------------------------------------------------------------
+# The paper, one reference list, and then the online appendix, in one
+# document. To render it as a PDF (from the project folder):
+#   quarto render paper/Bessudnov_Russian_emigration.qmd --to preprint-typst
+# ---------------------------------------------------------------------------
+title: |
+  Estimating the Size and Selectivity of Emigration\
+  from Russia in 2022–2023
+author: "Alexey Bessudnov"
+# Printed by the PDF template as an unnumbered footnote on the title page.
+authornote: "University of Exeter, <a.bessudnov@exeter.ac.uk>"
+date: 2026-11-01
+date-format: "MMMM YYYY"
+abstract: |
+  Russia's invasion of Ukraine in 2022 was followed by a large emigration of Russian nationals, but its size and composition remain uncertain, as existing estimates rely on administrative records and convenience samples from destination countries. This paper uses a cohort panel that started from a nationally representative sample of Russian schoolchildren tested in TIMSS 2011 and PISA 2012 and followed them abroad. It asks how many people left Russia in 2022–2023, how emigrants differed from stayers, and how well emigration can be predicted from pre-war information. In the cohort born around 1996, 2.3% emigrated. Combined with the age profile of emigrants and population counts, this gives about 831,000 adult emigrants (95% confidence interval: 654,000–1,007,000). Emigrants were positively selected: they had higher test scores at ages 14–16, were more likely to have university degrees and professional occupations, and came disproportionately from Moscow and St Petersburg. The best model, with 2,692 pre-war variables, predicts emigration 5.4 times better than chance and places 48% of emigrants in the top tenth by predicted risk. A conventional logistic regression with four predictors performs similarly. The paper contributes to the literature on migrant selectivity and the limits of machine learning prediction in the social sciences.
+# Printed under the abstract by the PDF template; for Word, keywords-docx.lua
+# adds them to the abstract. (They are not typed into the abstract.)
+keywords: [emigration, Russia, migrant selectivity, panel data, machine learning]
+# Everything shared with the appendix lives in _paper-format.yml: the
+# bibliography and citation processing (with DOIs shown as the linked word
+# "DOI"), the output formats (PDF through Typst with the "preprint" template,
+# and Word), line spacing, table and caption layout, and the R chunk options.
+metadata-files:
+  - _paper-format.yml
+---
+
+```{=typst}
+// Combined document: the paper's own layout rules (floating figures and
+// tables, no equation number) are given inside this block and end with
+// it, where the appendix begins. See combine_paper_appendix.R.
+#[
+```
+
+
+```{r setup}
+#| include: false
+# Every computed number in the text and the tables is read from a file
+# written by one of the analysis scripts, so the paper cannot drift from
+# the analysis. paper_setup.R reads every results file and defines the
+# look-up and formatting helpers (it is shared with the appendix).
+# The abstract is the one exception: it sits in the header, where numbers
+# cannot be computed, so it is typed and kept up to date by hand.
+source("paper_setup.R")
+
+#' A date as day and month, e.g. "3 August".
+dm <- function(d) paste(as.integer(format(d, "%d")), format(d, "%B"))
+```
+
+```{=typst}
+// Layout specific to the paper (the shared rules are in paper-layout.typ).
+// Figures and tables "float": each goes to the top or the bottom of the page
+// where it is mentioned, or of the next page if it does not fit, and the text
+// carries on around it. Without this, a display that does not fit in what is
+// left of a page jumps to the next page and leaves the rest of the page
+// empty. "quarto-float-fig" and "quarto-float-tbl" are the names Quarto
+// gives to its figures and tables; place(auto, float: true, ...) is Typst's
+// command for a floating block. To keep every display exactly where it is
+// written in the text, delete the next two lines.
+#show figure.where(kind: "quarto-float-fig"): it => place(auto, float: true, it)
+#show figure.where(kind: "quarto-float-tbl"): it => place(auto, float: true, it)
+
+// No number beside the displayed equation. The template numbers every
+// displayed equation "(1)", "(2)", ...; the paper has one equation and never
+// refers to it by number (author's decision, 28 November 2026). Delete the
+// next line to bring the number back.
+#set math.equation(numbering: none)
+```
+
+# 1. Introduction {#paper-sec-1}
+
+The war between Russia and Ukraine has had severe humanitarian consequences and displaced millions of people [@unhcrGlobalReportForced2025]. At the end of 2025, about 5.9 million refugees from Ukraine were recorded abroad, most of them in Europe [@UkraineRefugeeSituation]. Less noticed, but substantial, was the emigration of Russian nationals that followed the invasion of Ukraine in February 2022. Its scale is still uncertain. Most existing estimates come from journalists and analysts rather than academics. They are built by adding up administrative data from the receiving countries (border crossings, residence permits and registrations), which are of uncertain quality and hard to reconcile across various sources. These estimates range from about 500,000 to 900,000 people [@800TysyachRossiyan; @HttpsRerussianetReview; @PosleNachalaVoyny1721109205000].
+
+This paper has three main objectives. First, I estimate the size of emigration from Russia in 2022–2023. Second, I address the question of who self-selects into emigration, comparing those who left with those who stayed on a wide range of characteristics measured before the war. The analysis rests on a rich longitudinal data set: a panel that followed a nationally representative sample of Russians born around 1996 from the age of 14 to 27, including those who moved abroad. As schoolchildren the same people took part in two international assessments of educational achievement. This allows for a much more nuanced estimation of emigration selectivity than the usual approaches that are only able to assess educational selectivity. Third, I establish to what extent emigration can be predicted from pre-war information, which stages of life carry this information and which characteristics predict emigration most strongly. The third aim follows the recent literature in the social sciences and demography that focuses on prediction of life outcomes.
+
+In the cohort born around 1996, `r p1(rate$estimate)`% emigrated in 2022–2023, which translates into about `r th(tot$estimate)` adult emigrants (95% interval from `r th(tot$ci_lower)` to `r th(tot$ci_upper)`), close to the estimates from destination records. Emigrants were strongly positively selected. They often came from better educated families, were more likely to have university degrees and professional occupations, lived disproportionately in Moscow and St Petersburg, and as schoolchildren on average scored well above their peers in international tests in mathematics, reading and science. This study confirms earlier findings that the gains in predictive power from the use of rich longitudinal data and machine learning are modest. A regression with four variables does almost as well in predicting emigration as a model with `r n0(n_pool)` predictors. The strongest predictors of emigration include educational attainment, English proficiency, migration intentions, as well as leisure and cultural activities.
+
+# 2. Background {#paper-sec-2}
+
+## Measuring emigration
+
+Emigration is one of the most difficult components of population change to measure. Immigrants live in the receiving country and can be counted there; emigrants are no longer resident in the country of origin, so its censuses and surveys cannot enumerate them [@jensenReviewMethodsEstimating2013]. Population registers undercount emigration, because people moving abroad have little incentive to deregister and often do not. Migration surveys in the country of origin usually rely on resident household members who report on relatives abroad, as in the Mexican Migration Project [@durandCrossingBorderResearch2004] and the Migration between Africa and Europe (MAFE) project [@vickstromQuantitativeSurveysMigration2024; @willekensEmigrationRatesSample2017].
+
+Less common are panel studies that follow their members when they move abroad. Where such a panel is large enough, emigration rates can be estimated directly, and emigrants can be compared with stayers directly without proxy respondents. @beaucheminMicroMethodsLongitudinal2016 point to the Malaysian and Mexican Family Life Surveys, the Kagera Health and Development Survey in Tanzania and the Nang Rong project in Thailand, which made some attempt to trace respondents who had migrated. The German Emigration and Remigration Panel Study follows emigrants drawn from municipal registers [@etteSurveyingBordersExperiences2021]. It first interviews them after they have left Germany, however, so the pre-emigration data are collected retrospectively.
+
+## Selectivity of emigration
+
+Emigrants are not a random sample of the population of the countries of origin. They are usually positively selected (younger, better educated and more skilled than those who stay), although negative selection may occur in some cases. Selection can take the form of self-selection, when people with particular characteristics are more likely to have emigration intentions, or selection by receiving countries, whose visa regimes admit some would-be migrants and exclude others. Refugees and asylum seekers, whose departure is driven by wars and political persecution rather than economic calculation, are usually expected to be less positively selected than economic migrants. However, forced migrants are not always negatively selected. @aksoyRefugeesIrregularMigrants2021 show that refugees who reached Europe in 2015–2016 came from the upper part of the skill distribution in their origin countries, and @guichardSelfselectionAsylumSeekers2020 finds that selection among asylum seekers in Germany varied considerably by country of origin.
+
+Emigration from authoritarian countries, the closest parallel to the Russian case, has often been highly positively selected. Cuba's first exiles after the revolution came disproportionately from the professional and propertied classes [@pedraza-baileyCubasExilesPortrait1985]. Emigration from Iran after 1979 has taken a large share of the country's graduates and researchers [@azadiMigrationBrainDrain2020; @haberfeldSelfSelectionEconomicAssimilation2014; @torbatBrainDrainIran2002], and Venezuela's exodus in its early phase drew mostly on the middle classes [@garciaariasDemographyCrisisDrivenOutflows2024].
+
+Exploring emigrant selectivity empirically is difficult. Emigrants are usually surveyed at the destination and compared with people of the same birth cohort at the origin, which requires two data sources that are rarely easy to reconcile. In practice, researchers mostly study the characteristics that the available data record: age, sex and, above all, education, which is measured in broadly similar ways across surveys and censuses [@felicianoImmigrantSelectivityEffects2020a; @ichouAreMigrantsSelect2024]. Economists have been interested mostly in selection on earnings before migration [@borjasSelfselectionEmigrantsTheory2018]. Panels that follow their members abroad avoid the problem, allowing for a direct comparison between emigrants and stayers.
+
+## Prediction of life outcomes and migration
+
+Over the last ten years, there has been an increasing interest in prediction in the social sciences, as a task different from description and causal inference [@hofmanPredictionExplanationSocial2017; @vanderijtLuckPredictabilityLife2026]. Perhaps the best-known example is the Fragile Families Challenge, in which multiple teams of social scientists tried to predict the outcomes of children and their families in the United States using machine learning techniques with rich longitudinal data with thousands of variables [@salganikMeasuringPredictabilityLife2020]. The best predictions were not very accurate, and only slightly better than those of a regression with four predictors. Recent studies of fertility and mortality report the same pattern [@sivakBirthsAreDifficult2026a; @badolatoLimitsPredictingIndividualLevel2026]: machine learning with large data sets, coming from either longitudinal surveys or administrative data, brings little or no improvement in predictive power over conventional statistical models, and simple models often perform as well.
+
+Machine learning has been applied to predicting individual migration as well, although less often. @molinaHowModelWeathermigration2022 fit random forests to migration histories from the Mexican Migration Project and find that weather predicts a first move to the United States about as well as economic and policy indicators, but less well than the characteristics of individuals and households. @bestApplyingMachineLearning2022 use random forests to rank about 2,000 variables from a household survey in south-western Bangladesh by their power to predict internal migration. Both studies rely on migration histories collected in retrospect. The methodological challenge is that unlike births or deaths, migration is a relatively rare event, and the data appropriate for the analysis of migration with machine learning are hard to find.
+
+## Emigration from Ukraine and Russia after 2022
+
+Russia's war against Ukraine led to mass emigration from both countries. Emigration from Ukraine was by far the larger and the easier to count, because most refugees registered with the authorities of European Union countries. Martial law barred most men of fighting age from leaving the country, and as a result the refugees are overwhelmingly women and children. On average, they are younger and better educated than those who stayed in Ukraine [@kohlenbergerHighSelfselectionUkrainian2023; @bruckerUkrainianRefugeesGermany2023; @ruedinUkrainianRefugeesSwitzerland2025]. Population projections that account for war deaths and emigration foresee a decline of Ukraine's population by about a third within two decades [@kuluWarRefugeesFuture2023].
+
+Emigration from Russia was smaller and considerably harder to measure. It came in two waves. The first followed the invasion in spring 2022. People left Russia because they disagreed with the government's decision to start the war, because political repression was intensifying, or because Western sanctions disrupted the work of Russians employed by international firms. Those who left were disproportionately young and urban, and many could work remotely for Russian or foreign employers, often (though not only) in the IT sector [@hansonExitVoiceEconomically2024]. The second wave followed the mobilisation order of September 2022 and included many men avoiding conscription. With most EU countries closed to them, emigrants in both waves went mostly to the countries that did not require visas from Russian nationals to enter, such as Georgia, Kazakhstan, Armenia, Turkey, Israel and Serbia.
+
+Russian statistics cannot establish the size of this outflow. Deregistration on leaving the country is neither compulsory nor enforced, so the population registers heavily understate emigration, and since 2011 the official emigration figures have included the return of labour migrants, mostly to Central Asia, which makes them almost useless for counting departing Russian nationals [@chudinovskikhKachestveFederalnogoStatisticheskogo2020]. The alternative is to use administrative statistics from the destination countries. Three estimates of this kind have been published by independent Russian media outlets. To Be Precise, a data journalism project, put the number of those who left in 2022 and had not returned at 500,000 to 650,000 [@800TysyachRossiyan]. Re:Russia counted 820,000 to 920,000 departures after February 2022, most of them in that year [@HttpsRerussianetReview]. The Bell found at least 650,000 people who had left since the start of 2022 and were still abroad in mid-2024 [@PosleNachalaVoyny1721109205000]. However, the administrative statistics in the receiving countries are of varying quality and cannot be completely relied on.
+
+The evidence on the characteristics of Russian emigrants comes from the surveys conducted in the destination countries. In 2024, @florinskayaGeographyNewRussian2025 ran an online survey of about 3,500 people who had left in 2022–2023, and @krawatzekPoliticalDiversityNew2024 interviewed over 4,000 Russians face to face in Armenia, Georgia, Turkey, Kazakhstan and Kyrgyzstan in summer 2023. The largest of these studies is OutRush, a longitudinal online survey of Russians who left Russia after February 2022 [@kamalovMoveMobilityIntegration2025; @sergeevaYearHalfExile2024], described in Section 3. All these surveys are convenience or snowball samples. They may over-represent the more educated and politically active, and they cannot establish the number of emigrants on their own.
+
+# 3. Data {#paper-sec-3}
+
+The analysis in this paper combines three data sources. The TrEC panel is used to estimate the emigration rate in one school cohort, aged 25 at the start of 2022, and the characteristics of emigrants and stayers before the war. Emigration rates vary strongly with age, so the cohort rate cannot simply be applied to the whole adult population. To extend it to other ages, I use the age distribution of emigrants in the OutRush survey and the population counts from Rosstat, the Russian statistical office.
+
+## The TrEC panel
+
+The Trajectories in Education and Careers (TrEC) study is a cohort panel run by HSE University in Moscow that follows a sample of Russians born mostly in 1996 [@malikRussianPanelStudy2019a]. It started from the Russian sample of the 2011 Trends in International Mathematics and Science Study (TIMSS), `r n0(res$attrition$n_total[1])` eighth-graders, who also took the tests of the Programme for International Student Assessment (PISA) in 2012, as an additional sample of that study in Russia. Between 2011 and 2023 TrEC collected twelve waves of data; the last two, fielded in 2022 and in autumn 2023, cover the period after the start of the full-scale war. No data have been collected since 2023. In 2022, the interviews were conducted between `r dm(iv22$first_date)` and `r dm(iv22$last_date)`, and `r p0(iv22$share_before_mobilisation)`% of them were completed before the mobilisation was announced in Russia on 21 September. The questionnaires followed the cohort through school, vocational and higher education and into the labour market, with questions on school marks and examinations, extracurricular activities, educational choices, employment and income, marriage and children, leisure, values and plans for the future. 
+
+The Russian TIMSS sample is a clustered national probability sample of 210 schools in 42 regions, with whole classes tested in each school [@HttpsTimssandpirlsbceduMethods]. TrEC used a mixed mode of data collection, and many interviews, especially in the later waves, were completed online. Crucially for this study, this allowed for following the members of the panel who moved abroad. Like any long-running panel, TrEC suffered from sample attrition. Of the pupils in the original TIMSS sample, `r p0(res$attrition$response_rate[res$attrition$wave == 10])`% took part in the survey in 2021 and `r p0(res$attrition$response_rate[res$attrition$wave == 12])`% in 2023 ([Appendix A.2](#app-a2)), which is still rather high by the standards of longitudinal surveys. Dropout is not random, and the TrEC team supply longitudinal weights, which combine each pupil's original probability of selection with an adjustment for the probability of remaining in the panel based on the characteristics of individuals collected in the survey. All population estimates in this paper use these weights and account for the survey design.
+
+## The OutRush survey
+
+OutRush is a survey of post-2022 Russian emigrants, initiated by a research team at the European University Institute. The respondents are recruited through Telegram channels, Russian-language media, advertisements on social media and personal referrals; about 16,000 people took part in its first four waves [@kamalovMoveMobilityIntegration2025; @sergeevaYearHalfExile2024]. This is a convenience sample, as a sampling frame for the emigrants does not exist. The individual-level data are not yet publicly available, but the OutRush team provided access to the age distribution of the respondents in the third wave, fielded in May–July 2023: counts by single year of age and sex (`r n0(res$n_outrush)` respondents), together with the weight coefficients ([Appendix A.5](#app-a5)). The weights adjust the sample to the composition of the respondents recruited through social media advertising in the fourth wave of the survey, which the OutRush team consider more heterogeneous and less biased towards politically active emigrants than, for example, the sample recruited through the media. The weights are based on age, sex, education, place of residence in Russia, experience of repression and time of emigration [@kamalovMoveMobilityIntegration2025]. I use these weights in the main estimate. As the reference group is itself a convenience sample, I also report the estimates from the unweighted counts.
+
+The key assumption made in the analysis is that the age distribution of emigrants in the OutRush sample is unbiased. The weighted mean age in the sample is `r f1(res$outrush_mean_age_raked)` years (`r f1(res$outrush_mean_age)` without the weights), close to the averages of 32 to 36 years that @krawatzekPoliticalDiversityNew2024 report for the five destination countries in their survey. As the key assumption cannot be tested empirically, I conduct multiple robustness checks under alternative assumptions for the age distribution. 
+
+## Population counts
+
+I use Rosstat estimates of the population resident in Russia by single year of age on 1 January 2022, which take into account the census held in autumn 2021. I subtract the counts for Crimea and Sevastopol, two regions that Russia annexed from Ukraine in 2014 and that were not part of the TIMSS sampling frame in 2011; the remaining population aged 18 to 70 is `r f1(res$total_pop_18_70 / 1e6)` million.
+
+# 4. Methods {#paper-sec-4}
+
+## Defining emigrants and stayers
+
+Emigration from Russia is measured using the country of residence recorded in TrEC in each wave. A respondent is defined as an emigrant if they lived in Russia in 2021 (wave 10) and were recorded abroad at the interview of 2022 or 2023 (waves 11 and 12). They are defined as a stayer if they lived in Russia in 2021 and were not recorded abroad in either 2022 or 2023. Where residence in 2021 is missing, I use the 2020 wave as the baseline. I exclude from the analysis respondents who were already abroad or were not interviewed in 2020 or 2021, and those who were not recorded abroad in 2022 and whose residence in 2023 is unknown.
+
+## Estimating the size of the emigration
+
+The estimation has two steps. First, I compute the emigration rate of the TrEC cohort, $\hat{p}$, as the weighted share of those in Russia at baseline who were recorded abroad in 2022 or 2023. Second, I use OutRush and Rosstat data to extend the emigration rate to other cohorts.
+
+For each age $a$, OutRush gives a weighted count of emigrants $n_a^{O}$ and Rosstat gives the population $N_a^{R}$; their ratio $q_a = n_a^{O} / N_a^{R}$ shows how the propensity to emigrate at that age compares with other ages in the OutRush data. I smooth these propensities with a five-year centred moving average, $\bar{q}_a$, and express each as a ratio to the average over the ages of the TrEC cohort, $\bar{q}_c = \sum_a w_a \bar{q}_a$, where $w_a$ is the weighted share of cohort members aged $a$. Multiplying that ratio by the TrEC rate $\hat{p}$ gives an emigration rate for every age from 18 to 70, and applying each rate to the Rosstat population of that age and summing gives the total number of emigrants,
+
+$$
+\hat{E} = \sum_{a=18}^{70} N_a^{R} \, \frac{\bar{q}_a}{\bar{q}_c} \, \hat{p} .
+$$
+
+The three sources refer to different dates: Rosstat counts people by their age on 1 January 2022, OutRush records age in mid-2023, and most members of the TrEC cohort were 25 on the first date and 26 or 27 on the second. I therefore express all ages as of 1 January 2022.
+
+The total estimate inherits sampling uncertainty from both TrEC and OutRush. To derive the confidence interval, for TrEC I use the rescaled bootstrap for complex surveys [@raoResamplingInferenceComplex1988], and for OutRush the respondents are resampled with replacement, keeping their weights (`r n0(res$n_replicates)` replicates; [Appendix A.1](#app-a1)).
+
+## Predicting emigration
+
+The analysis of selectivity of emigration uses TrEC data and has two parts. First, I provide a descriptive comparison of emigrants and stayers on selected characteristics. Such comparisons are easy to read, but the characteristics are correlated, and the descriptive comparisons cannot show how sharply the two groups are separated when all the data available in the surveys are taken into account. The second part of the analysis asks how well emigration can be predicted from the pre-war information collected across TrEC, TIMSS and PISA. If it can be predicted well, emigrants already were a distinct group before the war began; if not, emigration was driven mostly by the circumstances that the survey did not record. This design can also show at what point in the life course future emigrants began to differ from their peers, and which kinds of characteristics distinguish them most.
+
+The predictors come from TIMSS 2011, PISA 2012 and waves 1–10 of TrEC (2011–2021). The first task is data cleaning, which reduced `r n0(sum(blocks$before))` candidate variables to `r n0(n_pool)` (Appendix, @tbl-curation). I drop individual test items from TIMSS and PISA and only retain the scores, and remove most categorical predictors with more than 15 categories, as well as predictors that are missing for over 40% of the sample, nearly constant or near duplicates of other predictors. Missing values are treated as a separate category for categorical predictors and replaced by the median for continuous predictors. I divide all the predictors into four large groups, or life stages: family background (including some demographic characteristics such as sex or date of birth); TIMSS and PISA test scores; other characteristics from the school years, up to 2014; and adult life from 2015 to 2021. Each predictor is also assigned to one of `r length(unique(cons$subgroup))` smaller groups of variables by content, such as test scores, housing or migration intentions. Predictors are assigned to life stages and groups by a language model from the codebook labels of the variables. The outcome is emigration in 2022 or 2023.
+
+By the standards of machine learning the sample is very small and very unbalanced: `r res$n_emigrants_outcome` emigrants among `r n0(res$n_outcome_valid_all)` respondents. This affects the approach to validation and the choice of metrics. Setting part of the data aside as a test set is not feasible, because a fifth of the sample would hold fewer than twenty emigrants. Performance is therefore estimated by repeated cross-validation [@jacobucciMachineLearningSocial2023]. The sample is split into ten parts (folds), and each fold is predicted by a model fitted to the other nine. The cohort was sampled as school classes, and each school is kept whole within one fold. The strength of the penalty in the elastic net models (see below) is chosen by an inner five-fold cross-validation within the training folds. The procedure is repeated 50 times with different splits. In each repetition, the metrics are computed from the predictions for all held-out respondents, and they are then averaged over the 50 repetitions.
+
+The rare outcome also affects the choice of model metrics. The main metric is the area under the precision–recall curve (PR-AUC), which averages precision (the share of true emigrants among those the model ranks highest) over all levels of recall (the share of all emigrants found) [@saitoPrecisionRecallPlotMore2015]. In a model with no information it would be equal to the share of emigrants in the sample (`r f3(prev)`), so I show the PR-AUC as a multiple of this value. I report the ROC-AUC for comparability and, for the top 10% of respondents with the highest predicted probability of emigration, recall, precision and the F1 score. The 95% confidence intervals are bootstrapped from 2,000 resamples of schools; they take the fitted models as given and are likely too narrow [@batesCrossValidationWhatDoes2023].
+
+The main model is a logistic regression with elastic net regularisation, a penalty that shrinks the coefficients towards zero and sets most of them exactly to zero. @zouRegularizationVariableSelection2005 recommend it for the two conditions met in this analysis: when the number of predictors is high relative to the number of observations, and with groups of strongly correlated predictors, such as the scores in different tests. Below I call these models penalised regressions. As a check, I also fit a random forest model, which can capture non-linear relationships and interactions. Simpler models can sometimes perform better than more complex and flexible models, especially when there are few training cases [@jamesIntroductionStatisticalLearning2021, chaps. 2–3].
+
+The benchmark for the penalised regressions is a conventional logistic regression with nine predictors, chosen on theoretical grounds before the machine learning models were fitted: sex, the TIMSS mathematics score, residence in Moscow or St Petersburg, a professional occupation, a university degree, readiness to move abroad, advanced or fluent English, being married and having children. A reduced model keeps only four predictors that survive backward elimination on the BIC.
+
+The analysis follows the REFORMS recommendations for machine-learning-based science [@kapoorREFORMSConsensusbasedRecommendations2024]. The full checklist and more details about the machine learning workflow are in [Appendix C](#app-c).
+
+## Use of generative AI, software and data availability
+
+Generative AI was used throughout this project under my direction. The main tool was Claude Code (Anthropic), with Sonnet, Opus and Fable models used depending on the task. It supported the literature search, wrote most of the R and Python code to my specifications, classified the variables into groups, and assisted with some writing and fact-checking tasks using my drafts and following a specified style guide, in multiple rounds of human–AI interaction. Claude Sonnet 4.6 coded two variables from respondents' open text answers: ISCO-08 occupation codes and the official names of universities. Language models code occupations about as reliably as trained human coders [@sturgisSOCbotUsingLarge2026]. The code and the results were then reviewed by another model, GPT-6.2 Astra (OpenAI), and I made some corrections after this. I checked, reviewed, edited and rewrote the AI output at every step.
+
+The analysis was carried out in R `r r_version`, with the packages survey `r pkg_version("survey")` [@lumleyAnalysisComplexSurvey2004], glmnet `r pkg_version("glmnet")` [@friedmanRegularizationPathsGeneralized2010] and ranger `r pkg_version("ranger")` [@wrightRangerFastImplementation2017]. Python was used for API calls to the language model. The code, results and full documentation of the analysis are available in a public GitHub repository: <https://github.com/abessudnov/ruEmigrationPublic>. The analysis is fully reproducible, and all the numerical results reported in this paper are derived directly from the analysis scripts via a Quarto document.
+
+The TrEC data are proprietary and can be requested from HSE University (<https://trec.hse.ru/en/data>).
+
+## Ethics
+
+The study was approved by the Social Sciences and International Studies Ethics Committee of the University of Exeter (24 July 2025).
+
+# 5. The size of the 2022–2023 emigration wave {#paper-sec-5}
+
+```{r}
+#| include: false
+# Yearly rates, pre-war baseline and destinations (emigrants_estimate_6.R)
+yw <- function(y, col = "weighted_rate") yr[[col]][yr$year == y]
+prewar <- yr[yr$year <= 2021, ]
+
+# Destinations of the 88 emigrants of the outcome: the first country in which
+# each was recorded abroad. "Other" and "Europe" are answers that do not
+# name a country.
+d2 <- dest |> filter(n_2022_23_outcome > 0) |> arrange(desc(n_2022_23_outcome))
+d_named <- d2 |> filter(!country %in% c("Other", "Europe"))
+dn <- function(cn) d2$n_2022_23_outcome[d2$country == cn]
+lead5 <- c("Georgia", "Kazakhstan", "Turkey", "UAE", "Armenia")
+# The text names the leading destinations; stop if the data change.
+stopifnot(identical(d_named$country[1:5], lead5),
+          sum(d2$n_2022_23_outcome) == res$n_emigrants_outcome,
+          all(dn(c("Germany", "USA", "Serbia")) == 4))
+n_rest_countries <- nrow(d_named) - 8
+n_rest_people <- sum(d_named$n_2022_23_outcome) - sum(dn(lead5)) - 12
+n_unnamed <- sum(d2$n_2022_23_outcome) - sum(d_named$n_2022_23_outcome)
+# pre-war: events year by year, 2016-21 (whole panel)
+d_pre <- dest |> arrange(desc(n_2016_21_year_by_year))
+stopifnot(d_pre$country[1] == "Germany")
+
+rm_ <- res$return_migration
+# The text below says that the two-year rate of the pre-war years was about
+# a third of that of 2022-23; stop if the results no longer support it.
+stopifnot(base$prewar_window_share_of_cohort_rate > 0.28,
+          base$prewar_window_share_of_cohort_rate < 0.40)
+# emigrants without a wave-12 weight (recorded abroad in 2022, not
+# interviewed in 2023)
+n_no_w12 <- res$n_emigrants_outcome - res$n_emigrants_w12
+```
+
+Of the `r n0(fl("In Russia at baseline"))` TrEC cohort members who were recorded as living in Russia in 2021 (or 2020 when the data for 2021 were missing), `r n0(fl("Outcome known"))` have a known emigration outcome in 2022 and 2023; the outcomes for the other `r fl("Outcome unknown")` are missing, almost all due to sample attrition ([Appendix A.4](#app-a4)). Of those with a known outcome, `r res$n_emigrants_outcome` people were recorded abroad in 2022 or 2023, which produces an unweighted emigration rate of `r p1(res$n_emigrants_outcome / res$n_outcome_valid_all)`%. For `r n_no_w12` of these emigrants there is no longitudinal weight for wave 12 (they were observed abroad in 2022 but did not take part in the survey in 2023), so the weighted analysis rests on `r res$n_emigrants_w12` emigrants among `r n0(res$n_analytic)` respondents. With the weights and the survey design taken into account, the emigration rate in the TrEC cohort is `r p1(rate$estimate)`%, with a 95% confidence interval from `r p1(rate$ci_lower)` to `r p1(rate$ci_upper)`.
+
+Because TrEC records each individual's residence at every wave since 2015, we can calculate emigration rates year by year: an emigrant in year $Y$ is someone in Russia in $Y-1$ and abroad in $Y$ (@fig-yearly). Before 2022 the weighted yearly rate varied between `r p1(min(prewar$weighted_rate))` and `r p1(max(prewar$weighted_rate))`%, with no clear trend. It rose to `r p1(yw(2022))`% in 2022 and `r p1(yw(2023))`% in 2023. As most interviews of 2022 preceded the mobilisation announced in September, those who left after it are mostly first recorded abroad in 2023.
+
+The rate of 2022–2023 is measured over two years, and for the purpose of comparison we can calculate the same measure before 2022: of those in Russia at one wave, between `r p1(base$prewar_window_rate_min)` and `r p1(base$prewar_window_rate_max)`% were recorded abroad at either of the next two waves in the four two-year periods from 2017–2018 to 2020–2021, which is about a third of the rate of 2022–2023. However, this should not be taken as a counterfactual estimate of what would have happened without the war: the TrEC cohort was younger then, the probability of emigration varies strongly with age, and the opportunities for international migration were limited during the Covid pandemic.
+
+![Yearly emigration rates in the TrEC cohort, 2016–2023, weighted and unweighted, with 95% confidence intervals (logit scale for the weighted rates, exact binomial for the unweighted). An emigrant in a given year was recorded in Russia at the previous wave and abroad at the current one.](figures/yearly_rates.jpg){#fig-yearly}
+
+We can also explore the destination countries for the 2022–2023 emigration wave. Of the `r res$n_emigrants_outcome` emigrants, `r dn("Georgia")` were first recorded in Georgia, `r dn("Kazakhstan")` in Kazakhstan, `r dn("Turkey")` in Turkey, `r dn("UAE")` in the United Arab Emirates and `r dn("Armenia")` in Armenia. These are the countries that do not require visas from Russian nationals for short-term visits. This is a marked shift from 2016–2021, when Germany was the most common destination ([Appendix A.6](#app-a6)). Of the `r rm_$n_left_2022` TrEC members recorded abroad at the interview of 2022, `r rm_$n_left_2022_with_2023` were interviewed again in autumn 2023, and `r rm_$n_returned` of them were back in Russia.
+
+The TrEC emigration rate describes people aged about 25 at the start of 2022. Emigration propensity varies with age. The OutRush age distribution (@fig-age) shows that relative to the size of each age group, emigrants were most numerous in the late twenties and early thirties and far fewer after 40.
+
+![Estimated emigration rate (line, left axis) and number of emigrants (bars, right axis) by age on 1 January 2022, ages 18–70. The dashed line marks the age of most members of the TrEC cohort on that date (25).](figures/age_specific.jpg){#fig-age}
+
+Applying the age-specific rates to the population aged 18 to 70 and adding them together gives an estimate of `r th(tot$estimate)` emigrants in 2022–2023 (95% confidence interval: `r th(tot$ci_lower)` to `r th(tot$ci_upper)`). This estimate refers to adults only and does not include children who left with them. It also excludes Crimea and Sevastopol: when these two regions are included, the estimate is `r th(tot_crimea$estimate)`.
+
+The confidence interval reflects sampling error only. The estimate is sensitive to the age distribution of the OutRush respondents, which may differ from that of all emigrants (all the robustness checks are in [Appendix A.3](#app-a3)). Using the OutRush data without the supplied weights produces an estimate of `r th(sn("Unweighted OutRush counts"))`. An online survey recruited through social media may undercount older emigrants. If emigrants were in fact one year older on average than the OutRush respondents, the total would be about `r th(sn("1 year older"))`; if two years older, `r th(sn("2 years older"))`; and if three years older, `r th(sn("3 years older"))`. More generally, the total estimate is in effect the number of emigrants of about the cohort's age divided by their share among all emigrants in the OutRush data. Were the true share of emigrants aged 25 to 29 a fifth smaller than among the OutRush respondents, the total would be about `r th(sn("fifth smaller"))`. Therefore, the main estimate of the total emigration size of `r th(tot$estimate)` should be treated as conservative.
+
+# 6. Selection into emigration {#paper-sec-6}
+
+## Emigrants and stayers compared
+
+```{r}
+#| include: false
+# Rows of Table 1: weighted shares from results/composition_shares.csv
+# (descriptive_results_7.R). Occupation uses ISCO-08 major groups, which are
+# defined a priori. Work in the army, police or security services is the
+# respondent's own answer to the wave-10 question on the industry of the job.
+t1_rows <- tribble(
+  ~variable,                   ~category,                 ~label,
+  "sex_timss",                 "female",                  "Women",
+  "ethnic_russian_wave1",      "ethnic Russian",          "Ethnic Russian",
+  "mother_education_timss",    "higher education",        "Mother has a university degree",
+  "father_education_timss",    "higher education",        "Father has a university degree",
+  "education_level_wave10_en", "higher education",        "University degree",
+  "top_100_university_ever",   "Yes",                     "Attended a top-100 university",
+  "moscow_spb_wave10",         "Moscow / St Petersburg",  "Lives in Moscow or St Petersburg",
+  "marital_status_wave10_en",  "married",                 "Married",
+  "has_children_wave10",       "has children",            "Has children",
+  "isco_major_wave10",         "2 Professionals",         "Professional occupation (ISCO-08 major group 2)",
+  "isco_major_wave10",         "Not employed",            "Not employed",
+  "sector_wave10",             "State sector",            "Works in the state sector",
+  "army_police_wave10",        "Army, police or security services", "Works in the army, police or security services",
+  "ready_abroad_wave10",       "Ready to move abroad",    "Ready to move abroad",
+  "russia_direction3_wave11",  "Wrong direction",         "Russia's direction (2022): wrong",
+  "russia_direction3_wave11",  "Hard to say",             "Russia's direction (2022): hard to say",
+  "russia_direction3_wave11",  "Right direction",         "Russia's direction (2022): right"
+)
+stopifnot(all(paste(t1_rows$variable, t1_rows$category) %in% paste(comp$variable, comp$category)))
+#' One cell of Table 1: "share [interval]" in per cent. A share of exactly
+#' zero has no interval (nobody in the group falls in the category), so the
+#' share is printed alone.
+t1_cell <- function(v, c, g) {
+  lo <- cs(v, c, g, "ci_lower")
+  if (is.na(lo)) return(sprintf("%.1f", 100 * cs(v, c, g)))
+  est_ci(100 * cs(v, c, g), 100 * lo, 100 * cs(v, c, g, "ci_upper"), d = 1)
+}
+# Respondents working in the army, police or security services in 2021, and
+# a check on the sentence that none of them emigrated.
+army <- "Army, police or security services"
+# The sentence counts everyone in the panel who reported this industry and
+# whose outcome is known (with or without a wave-12 weight), and says how
+# many more have an unknown outcome.
+n_army <- ex("army_police_2021", "Outcome known", "n_category")
+n_army_unknown <- ex("army_police_2021", "Outcome unknown", "n_category")
+stopifnot(cs("army_police_wave10", army, "Emigrant", "n_category") == 0,
+          ex("army_police_2021", "Emigrated", "n_category") == 0)
+# "Wrong direction" among emigrants, by where they lived at the 2022 interview
+dir_ru <- "Emigrant, interviewed in Russia in 2022"
+dir_ab <- "Emigrant, interviewed abroad in 2022"
+# The text says that most emigrants answered while still in Russia.
+stopifnot(ex("wrong_direction_by_place_2022", dir_ru, "n_valid") >
+            ex("wrong_direction_by_place_2022", dir_ab, "n_valid"))
+cap_compare <- paste0(
+  "Emigrants and stayers compared: weighted shares with 95% ",
+  "confidence intervals in brackets. Characteristics refer to 2021 unless stated otherwise; parental ",
+  "education was reported in 2011 and ethnicity in 2011/2012. The question on the direction in which ",
+  "Russia is heading was asked at the interview of 2022. ",
+  "N gives the unweighted numbers of emigrants and stayers with a valid answer, out of ",
+  res$n_emigrants_w12, " and ", n0(res$n_analytic - res$n_emigrants_w12),
+  ". The full comparison is in [Appendix B](#app-b).")
+```
+
+@tbl-compare compares emigrants and stayers on characteristics measured before 2022. Emigrants came from a more socio-economically advantaged background: `r p0(cs("mother_education_timss", "higher education", "Emigrant"))`% of their mothers held a university degree, against `r p0(cs("mother_education_timss", "higher education", "Stayer"))`% among stayers. By 2021, `r p0(cs("education_level_wave10_en", "higher education", "Emigrant"))`% of emigrants had completed higher education, against `r p0(cs("education_level_wave10_en", "higher education", "Stayer"))`% of stayers, and `r p0(cs("top_100_university_ever", "Yes", "Emigrant"))`% attended one of the top 100 universities of the Interfax national ranking [@HttpsWwwinterfaxrussiaruAcademia], against `r p0(cs("top_100_university_ever", "Yes", "Stayer"))`%. Emigrants were three times as likely to live in Moscow or St Petersburg, and more than half of them worked in professional occupations, compared with about a fifth of stayers. They worked less often for the state, and none of the `r n_army` respondents employed in the army, the police or the security services in 2021 emigrated. Emigrants were less likely to be married, and very few of them had children (`r p0(cs("has_children_wave10", "has children", "Emigrant"))`%, against `r p0(cs("has_children_wave10", "has children", "Stayer"))`% of stayers). Women and men emigrated at similar rates (`r p1(ex("emigration_rate_by_sex", "female"))` and `r p1(ex("emigration_rate_by_sex", "male"))`%), and ethnic Russians made up about 80% of both emigrants and stayers.
+
+```{r}
+#| label: tbl-compare
+#| tbl-cap: !expr cap_compare
+#| tbl-colwidths: [40, 23, 23, 14]
+
+t1_rows |>
+  rowwise() |>
+  mutate(Emigrants = t1_cell(variable, category, "Emigrant"),
+         Stayers   = t1_cell(variable, category, "Stayer"),
+         N = paste0(cs(variable, category, "Emigrant", "n_valid"), "; ",
+                    n0(cs(variable, category, "Stayer", "n_valid")))) |>
+  ungroup() |>
+  select(Characteristic = label, `Emigrants (%)` = Emigrants, `Stayers (%)` = Stayers, N) |>
+  kable(align = "lccc")
+```
+
+Their social and political attitudes differed as well. In 2021, `r p0(cs("ready_abroad_wave10", "Ready to move abroad", "Emigrant"))`% of future emigrants said they were ready to move abroad for a more interesting or better-paid job, against `r p0(cs("ready_abroad_wave10", "Ready to move abroad", "Stayer"))`% of stayers. Political views were recorded at the interview of 2022, when the respondents were asked whether Russia was heading in the right or the wrong direction. Among emigrants, `r p0(cs("russia_direction3_wave11", "Wrong direction", "Emigrant"))`% answered that it was heading in the wrong direction, `r p0(cs("russia_direction3_wave11", "Hard to say", "Emigrant"))`% found it hard to say and only `r p0(cs("russia_direction3_wave11", "Right direction", "Emigrant"))`% chose the right direction. Among stayers the three answers were given by `r p0(cs("russia_direction3_wave11", "Wrong direction", "Stayer"))`, `r p0(cs("russia_direction3_wave11", "Hard to say", "Stayer"))` and `r p0(cs("russia_direction3_wave11", "Right direction", "Stayer"))`%. Stayers thus most often answered that it was hard to say, which in wartime Russia may express caution as well as uncertainty. Most emigrants answered this question before they moved abroad: `r ex("wrong_direction_by_place_2022", dir_ru, "n_valid")` of them were still living in Russia at that interview, and `r ex("wrong_direction_by_place_2022", dir_ab, "n_valid")` had already left. Of the former, `r p0(ex("wrong_direction_by_place_2022", dir_ru))`% answered that the country was heading in the wrong direction; of the latter, `r p0(ex("wrong_direction_by_place_2022", dir_ab))`%. The emigrants' critical view was thus not formed abroad, although the two groups are too small to draw definite conclusions.
+
+The clearest evidence of early selection comes from the test scores of TIMSS 2011 and PISA 2012, completed when the respondents were aged 14 to 16, a decade before the war. In PISA mathematics, future emigrants scored `r round(gp("pisa_math"))` points higher than stayers, or `r f2(gp("pisa_math", "gap_in_sd_cohort"))` of the standard deviation of scores in the cohort. Their average score of `r round(gp("pisa_math", "mean_emigrants"))` points, against `r round(gp("pisa_math", "mean_stayers"))` for stayers, is close to the averages of Hong Kong (561) and Taiwan (560), which were among the best-performing participants in PISA 2012 (the average for Russia was 482, lower than among the stayers, which suggests panel attrition of individuals with lower scores) [@oecdPISA2012Results2014]. The gaps in reading and science test scores are of similar size. The probability of emigration rises across the whole distribution of scores, most steeply at the top (@fig-testscores).
+
+Overall, emigrants were a strongly positively selected group. They grew up in better educated families, did better at school, more often studied at the leading universities, and by 2021 were concentrated in professional jobs and in the largest cities. Most were unmarried and almost none had children, and they were more willing to move abroad and more critical of the direction Russia was taking.
+
+![Probability of emigration in 2022–2023 by percentile of TIMSS (2011) and PISA (2012) scores, with weighted loess smoothing and 95% confidence bands.](figures/test_scores.jpg){#fig-testscores}
+
+## How well can emigration be predicted?
+
+```{r}
+#| include: false
+# Table 2 (ml_prediction_10.R): out-of-sample performance, main design,
+# unweighted; the weighted version and the paired differences between models
+# are in the Appendix.
+t2_models <- c(M1 = "M1: Family background", M2 = "M2: + Test scores",
+               M3 = "M3: + School years, to 2014", M4 = "M4: + Adult life, 2015–2021",
+               bench_full = "Logistic regression, nine predictors",
+               bench_reduced = "Logistic regression, BIC-reduced")
+# predictors in the reduced regression: those kept in the full-sample fit
+red_terms <- regc |> filter(model == "bic_reduced", spec == "unweighted", term != "(Intercept)") |> pull(label)
+n_pred <- sapply(names(t2_models), function(m) pv(m, "pr_auc", "n_predictors"))
+n_pred[["bench_reduced"]] <- length(red_terms)
+
+cap_ml <- paste0(
+  "Out-of-sample prediction of emigration in 2022–2023 from pre-2022 information. ",
+  "Models M1–M4 are logistic regressions with elastic net regularisation that add stages of life ",
+  "cumulatively. Family background (M1) also includes sex, date of birth, ethnicity, country of birth ",
+  "and the place of schooling in 2011. The conventional logistic regression has nine predictors ",
+  "specified in advance; its ",
+  "BIC-reduced version drops predictors by backward elimination, repeated within each training sample (",
+  length(red_terms), " remain in the full sample). ",
+  "Fifty repetitions of ten-fold cross-validation with whole schools kept within folds; each measure is ",
+  "computed within a repetition and averaged. A model with no information would score a PR-AUC of ",
+  f3(prev), " (the share of emigrants), a ROC-AUC of 0.50 and a recall of 0.10. Recall is the share of all ",
+  "emigrants found among the tenth of respondents with the highest predicted probabilities; precision ",
+  "is the share of that tenth who emigrated; F1 is the harmonic mean of the two. Brackets hold 95% ",
+  "intervals from 2,000 resamples of schools. N = ",
+  n0(res$n_outcome_valid_all), ", including ", res$n_emigrants_outcome, " emigrants; unweighted, so that all ",
+  "emigrants are used. Weighted results and paired differences between models are in the Appendix (@tbl-perf-w and @tbl-diff)."
+)
+```
+
+The comparisons made in the previous section are bivariate. This section asks how well emigrants can be told apart from stayers when all the data we have about them are used together, at which stage of life the differences between emigrants and stayers emerge, and which individual characteristics predict future emigration most strongly.
+
+```{r}
+#| label: tbl-ml
+#| tbl-colwidths: [30, 9, 16, 9, 8, 16, 7, 5]
+#| tbl-cap: !expr cap_ml
+
+tibble(
+  Model = unname(t2_models),
+  Predictors = n0(n_pred),
+  `PR-AUC` = sapply(names(t2_models), pc, "pr_auc"),
+  `Multiple of chance` = f1(sapply(names(t2_models), pv, "lift")),
+  `ROC-AUC` = f2(sapply(names(t2_models), pv, "roc_auc")),
+  `Recall, top tenth` = sapply(names(t2_models), pc, "recall_top10"),
+  Precision = f2(sapply(names(t2_models), pv, "precision_top10")),
+  F1 = f2(sapply(names(t2_models), pv, "f1_top10"))) |>
+  kable(align = "lrcccccc")
+```
+
+```{r}
+#| include: false
+# The two paragraphs below say which differences can be told from zero; stop
+# if the results no longer support the wording.
+stopifnot(dv("M2 - M1", "pr_auc", "ci_lower") > 0,
+          dv("M3 - M2", "pr_auc", "ci_lower") < 0,
+          dv("M4 - M3", "pr_auc", "ci_lower") > 0,
+          dv("M4 - bench_full", "pr_auc", "ci_lower") < 0,
+          dv("M4 - bench_full", "roc_auc", "ci_lower") < 0,
+          dv("M4 - forest", "pr_auc") > 0)
+```
+
+The results of the analysis are presented in @tbl-ml. In model M1 we only use information about family background, mostly measured when the TrEC members were in school (although some characteristics were measured retrospectively). These are parental education and occupation, family structure and relations, household income, parental involvement in children's lives, home possessions, ethnicity, immigrant background, as well as sex and date of birth. Using this information allows us to predict future emigration `r f1(pv("M1", "lift"))` times better than chance, according to the PR-AUC metric.
+
+Adding the TIMSS and PISA test scores at ages 14–16 (model M2) improves the prediction to `r f1(pv("M2", "lift"))` times the chance level. However, the many other characteristics recorded during the school years, from school and teacher characteristics to peer climate and learning self-concept (model M3), add almost nothing to the quality of prediction once family background and test scores are known.
+
+Finally, adding post-school characteristics up to 2021 in model M4 (participation in higher education, occupation, employment, housing, leisure and cultural activities, etc.) brings further gains, and the full model, with `r n0(n_pool)` predictors, reaches `r f1(pv("M4", "lift"))` times the chance level. The 10% of respondents to whom this model assigns the highest probabilities of emigration contains `r p0(pv("M4", "recall_top10"))`% of all emigrants, against 10% expected by chance (recall). Of the top 10% by predicted probability of emigration, `r p0(pv("M4", "precision_top10"))`% emigrated, against `r p1(prev)`% in the whole sample (precision). A random forest did not improve on the model performance, and the results change little with weighting and other designs of the cross-validation (Appendix, @tbl-robust to @tbl-perf-w).
+
+The benchmark is the conventional logistic regression with nine predictors (Section 4). It predicts emigration almost as well as the full model. Its recall in the top tenth is `r f2(pv("bench_full", "recall_top10"))`, against `r f2(pv("M4", "recall_top10"))` for the full model with over 2,000 predictors, and the PR-AUC is `r f2(pv("bench_full", "pr_auc"))` against `r f2(pv("M4", "pr_auc"))`. The reduced regression model, which keeps only four predictors, performs at about the same level.
+
+```{r}
+#| include: false
+# Table 3 (ml_prediction_10.R, stage 5): survey-weighted fits with the five
+# plausible values of the maths score combined by Rubin's rules.
+reg <- regc |> filter(spec == "weighted_pv_combined", model %in% c("a_priori", "bic_reduced"))
+rg <- function(m, t, col = "coef") reg[[col]][reg$model == m & reg$term == t]
+max_miss <- regm[which.max(regm$share_missing_weighted_sample), ]
+# The caption names the predictor with the most missing values.
+stopifnot(max_miss$term == "bench_move_abroad")
+
+cap_reg <- paste0(
+  "Logistic regressions of emigration in 2022–2023 on pre-war characteristics, ",
+  "fitted to the whole sample. Log-odds coefficients, with design-based standard errors in ",
+  "parentheses. Survey weights applied. The TIMSS mathematics score is ",
+  "standardised and enters as five plausible values, whose estimates are combined; all other ",
+  "predictors are 0/1 indicators. Model 2 keeps the predictors selected from Model 1 by backward ",
+  "elimination on the BIC in the unweighted data. ",
+  "* p < 0.05, ** p < 0.01, *** p < 0.001."
+)
+```
+
+```{r}
+#| label: tbl-reg
+#| tbl-cap: !expr cap_reg
+#| tbl-colwidths: [50, 25, 25]
+
+# why: escaped asterisks, so Markdown prints the stars instead of reading
+# them as bold/italic markers
+stars <- function(p) case_when(p < 0.001 ~ "\\*\\*\\*", p < 0.01 ~ "\\*\\*",
+                               p < 0.05 ~ "\\*", TRUE ~ "")
+# Predictors in Model 1 order, constant last (the usual convention)
+terms <- reg |> filter(model == "a_priori") |> pull(term)
+terms <- c(setdiff(terms, "(Intercept)"), "(Intercept)")
+cell <- function(m, t, what) {
+  if (!length(rg(m, t))) return("")          # predictor not in this model
+  if (what == "coef") paste0(f2(rg(m, t)), stars(rg(m, t, "p_value"))) else
+    paste0("(", f2(rg(m, t, "se")), ")")
+}
+# Two rows per predictor: coefficient with stars, then standard error
+body <- map_dfr(terms, function(t) {
+  tibble(Predictor = c(reg$label[match(t, reg$term)], ""),
+         m1 = c(cell("a_priori", t, "coef"), cell("a_priori", t, "se")),
+         m2 = c(cell("bic_reduced", t, "coef"), cell("bic_reduced", t, "se")))
+})
+fit_col <- function(m) {
+  f <- regf[regf$model == m, ]
+  c(n0(f$n_weighted), as.character(f$emigrants_weighted))
+}
+fit_rows <- tibble(Predictor = c("N", "Emigrants"),
+                   m1 = fit_col("a_priori"), m2 = fit_col("bic_reduced"))
+
+bind_rows(body, fit_rows) |>
+  kable(col.names = c("", "Model 1: Nine predictors", "Model 2: BIC-reduced"), align = "lcc")
+```
+
+```{r}
+#| include: false
+# The text below names the predictors kept by the BIC; stop if they change.
+four <- c("bench_move_abroad", "bench_english", "bench_prof_isco2", "bench_moscow_spb")
+stopifnot(setequal(regc$term[regc$model == "bic_reduced" & regc$spec == "unweighted"],
+                   c("(Intercept)", four)))
+# odds ratios of these four predictors in Model 1 and in the reduced Model 2
+or4    <- exp(sapply(four, function(t) rg("a_priori", t)))
+or_red <- exp(sapply(four, function(t) rg("bic_reduced", t)))
+# The text says that having children is negatively associated with emigration
+# in Model 1, and that the coefficients of the degree, sex and marriage are
+# small and imprecise; stop if the results no longer support the wording.
+stopifnot(rg("a_priori", "bench_children", "p_value") < 0.05,
+          rg("a_priori", "bench_maths", "p_value") > 0.05,
+          all(sapply(c("bench_degree", "bench_male", "bench_married"),
+                     function(t) rg("a_priori", t, "p_value")) > 0.3))
+# How often the backward elimination kept each predictor in the 500 training
+# samples of the cross-validation (a predictor never kept is not in the file).
+bs <- function(t) { s <- bic_stab$share_kept[bic_stab$term == t]; if (length(s)) s else 0 }
+others <- setdiff(regc$term[regc$model == "a_priori" & regc$spec == "unweighted"],
+                  c("(Intercept)", four, "bench_maths"))
+# The text says "every time or all but once" for three of the four.
+stopifnot(all(sapply(setdiff(four, "bench_moscow_spb"), bs) > 0.995),
+          max(sapply(others, bs)) < 0.10)
+```
+
+@tbl-reg reports the two regressions fitted once to the whole sample in the format conventional for the social sciences. In Model 1, readiness to move abroad in 2021, advanced or fluent English, a professional occupation and living in Moscow or St Petersburg each at least doubles the odds of emigrating, holding the other characteristics constant. Having children is negatively associated with emigration, with the largest coefficient in absolute size, but the estimate is imprecise, as very few emigrants had children. The coefficient of the TIMSS mathematics score is positive, but the confidence interval includes zero. The coefficient of a university degree is small and imprecise once the other characteristics are held constant, as are those of sex and marriage.
+
+<!-- The three chunks below build Table 4, which belongs to the section
+     "Which characteristics predict emigration?" further down. They are
+     written here, one paragraph early, so that the floating table is
+     placed on the page where that section begins and not a page later. -->
+
+```{r}
+#| include: false
+# Table 4 (ml_prediction_10.R, stages 1 and 4): one elastic net per
+# construct, fitted to that construct's items alone.
+cw <- cons |> filter(weighting == "unweighted") |>
+  select(subgroup, n_items, measure, estimate, ci_lower, ci_upper) |>
+  pivot_wider(names_from = measure, values_from = c(estimate, ci_lower, ci_upper))
+top_cons <- cw |> arrange(desc(estimate_pr_auc)) |> slice_head(n = 10)
+top1 <- top_cons$subgroup[1]
+stopifnot(cdiff$top_construct[1] == top1)
+# constructs whose PR-AUC cannot be told apart from the leader's: the 95 per
+# cent interval of the paired difference includes zero
+cd <- cdiff |> filter(weighting == "unweighted", measure == "pr_auc")
+tied_with_top <- cd$other_construct[cd$ci_lower <= 0]
+n_constructs <- nrow(cw)
+```
+
+```{r}
+#| include: false
+# The readable names of the groups (cons_label) are defined in paper_setup.R,
+# which the appendix shares, so both documents print the same names.
+stopifnot(all(top_cons$subgroup %in% names(cons_label)))
+
+# Example items: for each construct in the table, the item the full model
+# keeps most often, with the group most likely to emigrate (fixed rule; see
+# ml_prediction_10.R, stage 4). The readable label of each item is written by
+# hand here, together with the group it describes; the check below stops the
+# render if the rule picks a different group, so a label cannot drift from
+# the data.
+#   group_starts = the beginning of the category the rule should pick
+ex_lab <- tribble(
+  ~variable,          ~group_starts,                      ~label_expected,
+  "pvmean_MACQ",      "top quarter",                      "Top quarter of PISA mathematics scores (quantity), 2012",
+  "hQ16",             "at an advanced level",             "Advanced English, 2018",
+  "kQ31_18",          "to engage with a psychologist",    "Saw a psychologist or psychotherapist in the past year, 2021",
+  "jQ89",             "to another country",               "Ready to move to another country for work, 2020",
+  "cQ86",             "Master",                           "Parents wanted them to obtain a master's degree, 2014",
+  "Corrected_jQ31_3", "I started working remotely",       "Started working remotely in the pandemic, 2020",
+  "iQ68_6",           "Credit card opened by you",        "Had a credit card of their own, 2019",
+  "isco1_wave10",     "2",                                "Professional occupation (ISCO-08 major group 2), 2021",
+  "fQ66_1",           "Irregular job",                    "Worked irregularly (neither full-time nor part-time), 2016",
+  "cQ76_1_49",        "Other universities of St. Peters", "Applied to a St Petersburg university not on the survey's list, 2014"
+)
+# why the second sort key: several items of a group can be kept in every fit
+# of the full model (three leisure items are); among such ties the example is
+# the item whose category has the higher share of emigrants.
+ex_items <- cex |> filter(construct %in% top_cons$subgroup, !is.na(group)) |>
+  group_by(construct) |> arrange(desc(selection_freq), desc(rate_group), .by_group = TRUE) |>
+  slice_head(n = 1) |> ungroup() |>
+  left_join(ex_lab, by = "variable")
+if (identical(Sys.getenv("ML_RESULTS"), "")) {
+  stopifnot(!anyNA(ex_items$label_expected), all(startsWith(ex_items$group, ex_items$group_starts)))
+} else {
+  # trial runs: fall back on the codebook label
+  ex_items$label_expected <- coalesce(ex_items$label_expected, paste0(substr(ex_items$label, 1, 50), ": ", ex_items$group))
+}
+# The text below describes the leading constructs; stop if they change.
+tied_in_table <- intersect(top_cons$subgroup[-1], tied_with_top)
+# The first two are level to one decimal, and the text names them together.
+stopifnot(setequal(top_cons$subgroup[1:2], c("education_status", "test_scores")),
+          f1(top_cons$estimate_lift[1]) == f1(top_cons$estimate_lift[2]),
+          all(c("leisure_culture", "migration_intentions",
+                "aspirations_expectations", "employment", "income_adult", "occupation") %in% top_cons$subgroup))
+
+cap_cons <- paste0(
+  "Top ten groups of variables with the highest PR-AUC out of ", n_constructs,
+  ". Each row is a logistic regression with elastic net regularisation fitted to the items of one ",
+  "group alone, evaluated as in @tbl-ml ",
+  "(95% confidence intervals in brackets). The PR-AUC is ",
+  "shown as a multiple of its chance level, the share of emigrants (", f3(prev), "); recall is the share of ",
+  "all emigrants in the tenth of respondents with the highest predicted probabilities. The example is ",
+  "the item of the group that the full model keeps most often, ",
+  "and, in parentheses, the share of that category who emigrated; ",
+  "the overall share is ", p1(prev), "%. All ", n_constructs, " groups are in the Appendix ",
+  "(@tbl-allcons), with the items that the full model keeps most often (@tbl-items)."
+)
+# The text below says that the ten groups in the table cannot be ranked: for
+# every one of the other nine, the interval of the difference from the first
+# includes zero. Stop if that is no longer so.
+stopifnot(length(tied_in_table) == 9)
+```
+
+```{r}
+#| label: tbl-constructs
+#| tbl-cap: !expr cap_cons
+#| tbl-colwidths: [24, 7, 16, 16, 37]
+
+top_cons |>
+  left_join(ex_items |> select(subgroup = construct, label_expected, rate_group), by = "subgroup") |>
+  transmute(`Variable group` = unname(cons_label[subgroup]), Items = n_items,
+            `PR-AUC, multiple of chance` = est_ci(estimate_lift, ci_lower_lift, ci_upper_lift, 1),
+            `Recall, top tenth` = est_ci(estimate_recall_top10, ci_lower_recall_top10, ci_upper_recall_top10),
+            `Example: category most likely to emigrate (share who emigrated)` =
+              ifelse(is.na(label_expected), "", paste0(label_expected, " (", p1(rate_group), "%)"))) |>
+  kable(align = "lcccl")
+```
+
+Model 2, the result of backward elimination on the BIC, keeps the four predictors named above, with somewhat larger coefficients. People who in 2021 were ready to move abroad had odds of emigrating about `r f1(or_red[["bench_move_abroad"]])` times as high as others; those with advanced or fluent English, about `r f1(or_red[["bench_english"]])` times; professionals, about `r f1(or_red[["bench_prof_isco2"]])` times; and residents of the two largest cities, about `r f1(or_red[["bench_moscow_spb"]])` times. Four characteristics, all measured between 2018 and 2021, thus identify the most likely emigrants about as well as everything else in the data.
+
+## Which characteristics predict emigration?
+
+In this section, I explore the individual characteristics that predict emigration best. Since the variables in the data are sometimes highly correlated and measure the same underlying concept (for example, migration intentions reported in different waves), I combine them into `r n_constructs` groups and fit a penalised regression to each group of variables separately. @tbl-constructs lists the ten variable groups that predict emigration best.
+
+Two variable groups give the strongest predictive power: level of education (including English proficiency) and the TIMSS and PISA test scores. A model that knows only one of them predicts emigration `r f1(top_cons$estimate_lift[1])` times better than chance. In fact, the PR-AUC of the model that only knows the TIMSS and PISA scores is about the same as for the one that combines those scores with over 200 family background predictors in @tbl-ml. Other top predictors are mostly related to education, occupation and job characteristics, as well as migration intentions. Interestingly, leisure and cultural activities are also a strong predictor: this group includes such items as visiting museums, taking online courses or seeing a psychotherapist (which is interpreted here as a lifestyle rather than a mental health characteristic). These results show where the predictive information about emigration lies, and none of these associations should be interpreted causally.
+
+# 7. Limitations {#paper-sec-7}
+
+The TrEC sample is small and unbalanced for machine learning purposes, and all the findings rely on `r res$n_emigrants_w12` emigrants in the weighted analyses. These are the best data we have for the analysis of Russian emigration at the individual level, and it is remarkable that even with a small sample it is possible to estimate the size and characteristics of the emigration flow. Yet the confidence intervals for the estimates are wide, and it is possible (although not guaranteed) that the predictive power of the machine learning models would increase with the sample size. However, the TrEC sample size is similar to that of the Fragile Families study [@salganikMeasuringPredictabilityLife2020], and larger samples do not necessarily improve the quality of prediction [@sivakBirthsAreDifficult2026a].
+
+The OutRush survey used to estimate the age profile of emigrants is not a probability sample and its age distribution can be biased. The most likely direction of the bias is towards underestimating the number of older emigrants. Robustness checks show that if the true emigration age distribution is older than in OutRush, the total emigration estimate would be higher, so the main estimate of the size of the emigration flow in 2022–2023 is conservative. The estimate also does not account for the children who left Russia with their parents. 
+
+Another limitation is sample attrition. Of the `r n0(res$attrition$n_total[1])` eighth-graders tested in TIMSS in 2011, `r n0(fl("In Russia at baseline"))` were observed in Russia at the baseline in 2021 or 2020, and for `r fl("Outcome unknown")` of those the emigration outcome is unknown. Applying longitudinal weights corrects for dropout only if it depends on the characteristics observed in previous waves. It is reasonable to assume that the attrition could be higher for emigrants. If TrEC members with unknown outcomes emigrated at the same rate as those who stayed in the sample, the estimated total would be about `r th(nr("same rate", "total"))`; if they emigrated at twice the rate, it would be about `r th(nr("twice the rate", "total"))` ([Appendix A.4](#app-a4)). As was the case with modelling the OutRush age distribution, the main estimate is conservative.
+
+The results on selection into emigration refer to one cohort, aged 25–26 in 2022. People of this age have mostly finished their education and many have not yet started families, and selection may be driven by other factors at other ages.
+
+In the machine learning analysis, the contribution of each 'stage of life' variable group depends on the order in which it enters the model. Adult characteristics contribute to the predictive power of the model when they are added to the family background, test score and school attainment variables. It is reasonable to follow the chronological principle when adding the variables, but if, for example, the family background variables were entered after the test scores, their contribution would have been different.
+
+# 8. Discussion {#paper-sec-8}
+
+```{r}
+#| include: false
+# The 2022-23 estimate as a share of the population, and the same for earlier
+# and comparable waves (emigrants_estimate_6.R).
+sc_get <- function(case_, col) scale_cmp[[col]][scale_cmp$case == case_]
+# The Discussion says that more than half of the emigrants are outside the
+# top tenth of predicted risk, and that most future emigrants could not be
+# recognised from family background and test scores; stop if that is no
+# longer so.
+stopifnot(pv("M4", "recall_top10") < 0.5, pv("M2", "recall_top10") < 0.5)
+# Emigrants in Moscow or St Petersburg in 2021 and at school there in 2011
+# (unweighted counts among all emigrants with a known outcome,
+# descriptive_results_7.R, item (f)). The text says that most of those living
+# in the two cities in 2021 had moved there after school; stop if not.
+msp <- function(group_) ex("moscow_spb_emigrants", group_, "n_category")
+stopifnot(msp("Moved to Moscow or St Petersburg after school") >
+            msp("Moscow or St Petersburg, 2021") / 2)
+```
+
+About `r th(tot$estimate)` adults left Russia in 2022 and 2023, or `r p1(sc_get("Russia, adults aged 18-70", "share_low"))`% of the population aged 18 to 70, in what is likely to be a conservative estimate. This figure agrees with the previous estimates made with records from the destination countries. The methodology and data used in this paper are entirely different, and the agreement across the approaches gives confidence in the derived emigration size.
+
+Earlier waves of emigration from Russia give a sense of scale. Around 1.5 to 3 million people emigrated in 1918–1922, in the period following the Russian Revolution, in what is known as the first wave of Russian emigration [@polyan2005]. This was between `r p0(sc_get("Russia, post-revolutionary emigration", "share_low"))` and `r p0(sc_get("Russia, post-revolutionary emigration", "share_high"))`% of the roughly 150 million people who lived in the Russian Empire, without Poland and Finland, on the eve of the First World War [@markevichGreatWarCivil2011]. Emigration in the post-Soviet period was larger still, between 4.3 and 6.3 million people in 1990–2020 according to @aleshkovskiChangingLandscapeRussias2023, but it was spread over three decades. In this sense, the emigration in the post-2022 period can be seen as a continuation and acceleration of an earlier trend.
+
+Emigration from other authoritarian countries has been larger in relative terms. Close to a million Cubans, `r p0(sc_get("Cuba, emigration to the United States", "share_low"))` to `r p0(sc_get("Cuba, emigration to the United States", "share_high"))`% of the population of 1960, moved to the United States in the two decades after the revolution [@pedraza-baileyCubasExilesPortrait1985]. Iranian-born emigrants numbered 3.8% of the population of Iran forty years after the revolution of 1979 [@azadiMigrationBrainDrain2020], and over a fifth of Venezuelans left within a decade [@garciaariasDemographyCrisisDrivenOutflows2024]. Of course, it is hard to compare the emigration size accumulated over two years with that accumulated over several decades.
+
+The Russian emigration of 2022–2023 was strongly positively selected and included highly educated younger professionals, often from the major urban centres. This is not particularly surprising, as most migration flows are positively selected [@felicianoImmigrantSelectivityEffects2020a], and in particular this applies to politically motivated emigration from authoritarian countries (many with an anti-Western political agenda), which often comprises the middle classes and professionals with pro-Western social and political attitudes [@kapurPoliticalEffectsInternational2014]. An innovative feature of this study is that it provides direct evidence on selectivity of migration on academic test scores that can be interpreted as a proxy for cognitive ability. However, we should not overestimate the homogeneity of emigration. Most graduates, professionals and high test scorers stayed in Russia, and some emigrants had none of these characteristics. Only `r msp("Moscow or St Petersburg, 2021")` of the `r msp("Emigrants")` emigrants in the sample lived in Moscow or St Petersburg in 2021, and only `r msp("School in Moscow or St Petersburg, 2011")` of them had studied at a school in these cities in 2011. This suggests the mechanism of step migration, when initial internal migration (in most cases to study at a university) was followed by a move abroad.
+
+It is not possible to reliably estimate return migration with the TrEC data. In the sample, `r rm_$n_returned` of the `r rm_$n_left_2022_with_2023` emigrants of 2022 who were interviewed a year later were back in Russia, but the numbers are too small to draw definite conclusions. Surveys of emigrants provide better evidence and suggest that the return migration rate is low: 8% of OutRush respondents returned to Russia between summer 2023 and summer 2024 [@kamalovMoveMobilityIntegration2025], and about 10% of the emigrants surveyed by @florinskayaGeographyNewRussian2025 had returned by 2024. For most emigrants, the first destination countries were comparable to or lower than Russia in terms of the level of economic development (such as Turkey, Georgia or Kazakhstan), and many emigrants intend to move on to more developed Western countries. In the OutRush survey, 21% changed their country of residence between summer 2023 and summer 2024, and another 28% planned to do so within a year [@kamalovMoveMobilityIntegration2025]. While it is not clear how many of the 2022–2023 emigration wave will eventually return to Russia, the probability of return migration diminishes with time.
+
+The results on predicting emigration with longitudinal survey data are strikingly similar to those of other studies conducted in a very different context. @salganikMeasuringPredictabilityLife2020 show that four variables do about as well as thousands in predicting children's grade point average and other outcomes in the United States. In this study, the following four characteristics predicted individual emigration at about the same level as the full model: readiness to move abroad, advanced or fluent English, a professional occupation and living in Moscow or St Petersburg, all measured shortly before emigration. These are all proximate factors that facilitate moving abroad, reducing the cost of emigration and improving life chances in destination countries. Other predictors of emigration include the ability to work remotely and, interestingly, cultural and educational activities such as visiting museums and taking online courses (@tbl-constructs). Participation in cultural activities of this kind is a conventional measure of cultural capital, and its predictive power suggests that some emigrants were set apart not only by their skills and resources but also by their lifestyle. Knowing foreign languages, familiarity with foreign culture and the habit of self-education make life abroad easier to imagine and to manage. They also mark membership of a milieu, concentrated in the largest cities, in which opposition to the war was more common and leaving the country was a shared response. People whose friends and colleagues were emigrating could follow their example.
+
+Prediction and causal inference are different tasks, and the selection of the four factors associated with emigration does not rule out the effects of more structural characteristics. Both a more advantaged family background and academic test scores are strongly associated with emigration, and the more proximate factors are themselves the outcomes of social stratification. Fluent English, professional work and residence in Moscow or St Petersburg are more common among the children of educated parents who did well at school and went to good universities. The absence of parental education, test scores and university degrees from the short regression model does not mean that they are unimportant. More likely, their influence works through the proximate characteristics.
+
+Taken together, the results describe a societal divide that the war has made visible and that has affected different parts of Russian society in different ways. Younger people from the more educationally and socio-economically privileged groups were more likely to move abroad, although emigration was still a minority response. People without higher education, in manual and service occupations, living outside the largest cities or working for the state were much less likely to emigrate, and among the TrEC respondents who worked in the army, the police or the security services nobody did. It is this other part of society that has borne most of the military losses. Death records from Rosstat leaked in 2026 suggest that at least half a million Russians have been killed in the war since 2022 [@HttpsWwweconomistcomGraphicdetail; also see @kobakWarFatalitiesRussia2025]. Military recruitment and fatality numbers were highest in the economically disadvantaged regions of Siberia and the Far East and lowest in Moscow and St Petersburg [@bessudnovEthnicRegionalInequalities2023]. The war reduced the population in both the upper and the lower parts of Russian society, by two different routes: emigration among the advantaged and death at the front among the disadvantaged.
+
+# References
+
+::: {#refs}
+:::
+
+```{=typst}
+// End of the block opened before the paper. The appendix starts on a new
+// page, and its tables are counted from one again (A1, A2, ...).
+]
+#pagebreak(weak: true)
+#counter(figure.where(kind: "quarto-float-tbl")).update(0)
+```
+
+# Appendix
+
+```{r setup-appendix}
+#| include: false
+# Reads every results file and defines the helpers (shared with the paper).
+source("paper_setup.R")
+
+MEASURE_LABELS <- c(pr_auc = "PR-AUC", lift = "PR-AUC, multiple of chance", roc_auc = "ROC-AUC",
+                    recall_top10 = "Recall, top tenth", precision_top10 = "Precision, top tenth")
+DIGITS <- c(pr_auc = 3, lift = 1, roc_auc = 2, recall_top10 = 2, precision_top10 = 2)
+MODEL_NAMES <- c(M1 = "M1: Family background", M2 = "M2: + Test scores",
+                 M3 = "M3: + School years, to 2014", M4 = "M4: + Adult life, 2015–2021",
+                 M2_alt = "M2 with state examinations",
+                 forest = "Random forest, all predictors",
+                 bench_full = "Logistic regression, nine predictors",
+                 bench_reduced = "Logistic regression, BIC-reduced",
+                 bench_missind = "Logistic regression with missing-value indicators",
+                 participation = "Participation in waves only",
+                 availability = "Which questions were answered, only",
+                 M1_early = "M1 without items reported in 2015–2021",
+                 M2_early = "M2 without items reported in 2015–2021",
+                 M3_early = "M3 without items reported in 2015–2021")
+
+#' Wide table of performance: one row per model, "estimate [interval]" cells.
+perf_table <- function(design_, weighting_, models,
+                       measures = c("pr_auc", "lift", "roc_auc", "recall_top10")) {
+  perf |> filter(design == design_, weighting == weighting_, measure %in% measures, model %in% models) |>
+    mutate(cell = mapply(est_ci, estimate, ci_lower, ci_upper, DIGITS[measure]),
+           measure = factor(MEASURE_LABELS[measure], MEASURE_LABELS[measures]),
+           model = factor(model, models)) |>
+    arrange(model) |>
+    transmute(Model = MODEL_NAMES[as.character(model)], measure, cell) |>
+    pivot_wider(names_from = measure, values_from = cell)
+}
+
+#' Number of predictors in a model, formatted (from the performance table).
+npred <- function(m) n0(pv(m, "pr_auc", "n_predictors"))
+
+#' One line of the hardware and software record written when the models were
+#' run (results/session_info_script10.txt), without its label. For example,
+#' hw("Memory") returns "16 GB".
+hw <- function(key) sub(paste0("^", key, ": *"), "", grep(paste0("^", key, ":"), sess, value = TRUE)[1])
+
+# Composition of the cross-validation folds of the main design
+# (ml_prediction_10.R): respondents, emigrants and schools in every fold.
+folds <- rd("ml_fold_check.csv", ML)
+
+#' Ranges of years and ages as the journal prints them: with an en dash, and
+#' years in full ("2016-21" becomes "2016–2021", "2011/12" becomes
+#' "2011/2012", "25-29" becomes "25–29").
+#' why: the labels in the results files are typed with hyphens and short
+#' years. Only a hyphen between two digits is changed, so "5-year", "Top-50"
+#' and "ISCO-08" stay. The second step puts the century of the first year
+#' before a two-digit second year.
+en_dash <- function(x) {
+  x <- gsub("(?<=[0-9])-(?=[0-9])", "–", x, perl = TRUE)
+  gsub("\\b((19|20)[0-9]{2})([–/])([0-9]{2})\\b(?![0-9–/])", "\\1\\3\\2\\4", x, perl = TRUE)
+}
+```
+
+```{r}
+#| include: false
+# Captions that quote numbers are built here, before the tables that use them.
+cap_sens <- paste0("The estimated number of emigrants aged 18–70 under alternative specifications. The main estimate counts OutRush respondents with the weights of the OutRush team, expresses all ages as ages on 1 January 2022 and smooths over five years of age; its 95% sampling interval runs from ", th(tot$ci_lower), " to ", th(tot$ci_upper), ". In the rows 'OutRush ages' every OutRush respondent is made one, two or three years older, while the ages of the TrEC cohort are unchanged.")
+cap_nonresp <- paste0("The emigration rate of the cohort and the implied number of emigrants aged 18–70 under other definitions of the rate and under assumptions about cohort members whose outcome is unknown. N is the unweighted number of respondents on whom the rate is computed. The last three rows use the wave-10 weight, fixed in 2021, and respondents interviewed in Russia in wave 10; ", p1(res$unknown_outcomes$share_unknown_w10), "% of them (weighted) have an unknown outcome.")
+cap_attr <- paste0("Participation in the TrEC panel by wave: the number of respondents and their share of the original TIMSS 2011 sample of ", n0(res$attrition$n_total[1]), " pupils.")
+# Destinations (A.6): only countries with at least DEST_MIN moves or emigrants
+# are shown; the caption says how many moves and emigrants that leaves out.
+DEST_MIN <- 3
+# Answers that do not name a country ("Other", and the region "Europe") are
+# not shown either.
+DEST_UNNAMED <- c("Other", "Europe")
+dest_hidden <- function(col) sum(dest[[col]][dest[[col]] < DEST_MIN | dest$country %in% DEST_UNNAMED])
+cap_dest <- paste0("Countries of destination before and after February 2022, each period sorted by frequency (unweighted). 2016–2021: moves, where a move is a respondent recorded in Russia at one wave and abroad at the next, by the country at the later wave; a respondent who left, returned and left again is counted more than once. 2022–2023: the first country in which each emigrant was recorded abroad. Only named countries with at least three moves or three emigrants are shown: this leaves out ", dest_hidden("n_2016_21_year_by_year"), " of the ", sum(dest$n_2016_21_year_by_year), " moves and ", dest_hidden("n_2022_23_outcome"), " of the ", res$n_emigrants_outcome, " emigrants.")
+cap_comp <- paste0("Emigrants and stayers compared on all characteristics: weighted shares (%) with design-based 95% confidence intervals (logit scale). N is the unweighted number with a valid answer in each group, out of ", res$n_emigrants_w12, " emigrants and ", n0(res$n_analytic - res$n_emigrants_w12), " stayers. A dash marks a category with no emigrants.")
+cap_miss <- paste0("Missing values among the ", n0(n_pool), " predictors, by stage of life: the share of missing cells (one cell is one respondent's answer on one predictor) among all ", n0(res$n_outcome_valid_all), " respondents, the ", res$n_emigrants_outcome, " emigrants and the stayers.")
+cap_perf_u <- paste0("Out-of-sample performance of all models, unweighted (N = ", n0(res$n_outcome_valid_all), ", ", res$n_emigrants_outcome, " emigrants). Chance: PR-AUC ", f3(prev), ", ROC-AUC 0.50, recall 0.10. 95% intervals from 2,000 resamples of schools.")
+cap_perf_w <- paste0("Out-of-sample performance of all models, weighted by the wave-12 longitudinal weight (N = ", n0(res$n_analytic), ", ", res$n_emigrants_w12, " emigrants). Chance: PR-AUC ", f3(prev_w), " (the weighted share of emigrants), ROC-AUC 0.50, recall 0.10. 95% intervals from 2,000 sets of replicate weights (rescaled bootstrap).")
+cap_missreg <- paste0("Missing values on the nine predictors of the logistic regression, and the regression with indicators for missing values (survey-weighted, plausible values combined; log-odds coefficients with standard errors in parentheses). 'Missing' is the share of the ", n0(res$n_analytic), " respondents in the weighted sample whose answer was missing and replaced by the median. Predictors missing for exactly the same respondents share one indicator; indicators with no emigrants among the missing are not shown. The last column gives the coefficients of the nine predictors fitted to the ", n0(regf$n_weighted[regf$model == "a_priori_complete"]), " respondents who answered all nine questions (", regf$emigrants_weighted[regf$model == "a_priori_complete"], " emigrants).")
+cap_allcons <- paste0("All groups of variables: a logistic regression with elastic-net regularisation fitted to the items of each group alone (unweighted, 95% intervals). 'Kept' is the share of the ", n_fits, " fits of the full model in which at least one item of the group has a non-zero coefficient; 'by chance' is the same share if the model had picked the same number of items at random from all ", n0(n_pool), ".")
+cap_items <- paste0("The fifteen items that the full model keeps most often, each also fitted alone in a logistic regression through the same folds (unweighted, 95% intervals). 'Kept' is the share of the ", n_fits, " fits of the full model in which the item has a non-zero coefficient. Labels are those of the codebooks, shortened; three are reworded.")
+```
+
+```{=typst}
+// Layout specific to the appendix (the shared rules are in paper-layout.typ).
+// Typst keeps a table on one page by default, moving it to the next page if
+// it does not fit in what is left of the current one. That is what we want
+// for every table except the two that are longer than a page (the comparison
+// of emigrants and stayers, and the groups of variables); only these two are
+// allowed to run over a page break. "<tbl-comp>" is the label Quarto gives to
+// the table whose chunk is labelled tbl-comp.
+// The text of the appendix is set at 11pt, one point smaller than the paper
+// (12pt, in _paper-format.yml); the title block above is not affected.
+// why: at 12pt the note under the comparison of emigrants and stayers ran
+// over by two lines onto a page of its own. Tables and captions keep their
+// sizes (9pt and 10pt). Delete the next line for 12pt.
+#set text(size: 11pt)
+
+// The comparison of emigrants and stayers has slightly tighter rows than the
+// other tables (5pt of padding in each cell, not 6pt).
+// why: with its 55 rows this saves the few lines by which the note under
+// the table still ran over onto a page of its own at 11pt.
+#show <tbl-comp>: set table(inset: 5pt)
+
+#show <tbl-comp>: set block(breakable: true)
+#show <tbl-allcons>: set block(breakable: true)
+
+// Tables are numbered within the three sections: A1, A2, ... in Section A,
+// B1 in Section B, C1, C2, ... in Section C. The line below puts "A" before
+// the number, in the captions and in every reference to a table in the
+// text; it applies until the same rule is given again with "B" and with "C"
+// before the headings of those sections, where the count of tables also
+// starts again from zero. PDF only: Word keeps one running number.
+#set figure(numbering: (..nums) => "A" + str(nums.pos().first()))
+```
+
+Section A covers the panel and the size of the emigration, Section B the comparison of emigrants and stayers, and Section C the prediction of emigration, following the REFORMS checklist [@kapoorREFORMSConsensusbasedRecommendations2024].
+
+# A. The panel and the size of the emigration
+
+## A.1 Sample design and the estimation of variance {#app-a1}
+
+The Russian TIMSS sample has 210 schools in 42 regions [@HttpsTimssandpirlsbceduMethods]. For the estimation of variance TIMSS supplies `r res$n_zones` zones of two halves each, declared here as strata and sampling units. The intervals for the cohort emigration rate, the yearly rates and the shares in @tbl-comp use linearised standard errors on the logit scale. The interval for the total number of emigrants uses the rescaled bootstrap [@raoResamplingInferenceComplex1988]: each replicate keeps one randomly chosen half of every zone and doubles its weights.
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## A.2 Panel attrition {#app-a2}
+
+```{r}
+#| label: tbl-attrition
+#| tbl-cap: !expr cap_attr
+#| tbl-colwidths: [25, 25, 25, 25]
+
+# One row per wave (emigrants_estimate_6.R), with the original TIMSS sample,
+# from which every share is computed, as the first row.
+att <- res$attrition
+bind_rows(tibble(Wave = "TIMSS", Year = "2011", n = att$n_total[1], rate = 1),
+          tibble(Wave = as.character(att$wave), Year = en_dash(as.character(att$year)),
+                 n = att$n_responded, rate = att$response_rate)) |>
+  transmute(Wave, Year, Respondents = n0(n), `Share of the original sample (%)` = p1(rate)) |>
+  kable(align = "llrr")
+```
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## A.3 The estimated number of emigrants under alternative specifications {#app-a3}
+
+```{r}
+#| label: tbl-sens
+#| tbl-cap: !expr cap_sens
+#| tbl-colwidths: [22, 48, 15, 15]
+
+# why the filter: the rows on other ways of matching the ages of the three
+# sources ("Alignment of ages") are left out of the table at the author's
+# decision (27 November 2026); they remain in results/emigrants_sensitivity.csv
+# and in the estimation report.
+stopifnot("Alignment of ages" %in% sens$check)
+sens |>
+  filter(check != "Alignment of ages") |>
+  transmute(Check = en_dash(check), Specification = en_dash(specification), Total = n0(total),
+            `Difference (%)` = ifelse(check == "Main estimate", "", gsub("-", "−", sprintf("%+.1f", pct_diff_from_main)))) |>
+  kable(align = "llrr")
+```
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## A.4 Cohort members whose outcome is unknown {#app-a4}
+
+```{r}
+#| label: tbl-nonresp
+#| tbl-cap: !expr cap_nonresp
+#| tbl-colwidths: [50, 10, 12, 12, 16]
+
+# why the filter: the row in which those with unknown outcomes emigrate at
+# three times the rate of the others is left out at the author's decision
+# (27 November 2026); it remains in
+# results/emigrants_nonresponse_sensitivity.csv. The caption counts the rows
+# that use the wave-10 weight ("the last three"), so stop if that changes.
+three_times <- grepl("three times the rate", nonresp$specification)
+stopifnot(sum(three_times) == 1,
+          sum(grepl("wave-10 weights", nonresp$check) & !three_times) == 3)
+nonresp |>
+  filter(!three_times) |>
+  transmute(Specification = specification, N = n0(n), Emigrants = n_emigrants,
+            `Rate (%)` = sprintf("%.2f", 100 * rate), Total = n0(total)) |>
+  kable(align = "lrrrr")
+```
+
+Of the `r n0(fl("In Russia at baseline"))` cohort members who lived in Russia at baseline, `r fl("Outcome unknown")` have an unknown outcome: `r fl("Outcome unknown: in Russia in 2022, not interviewed in 2023")` were interviewed in Russia in 2022 and not in 2023, and `r fl("Outcome unknown: interviewed in neither year")` in neither year.
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## A.5 The ages of the OutRush respondents {#app-a5}
+
+```{r}
+#| label: tbl-outrush
+#| tbl-cap: "OutRush respondents by age (wave 3, May–July 2023), as supplied by the OutRush team: unweighted counts, and shares without and with the team's weights. The main estimate uses the weighted distribution."
+#| tbl-colwidths: [25, 25, 25, 25]
+
+outrush_age |>
+  mutate(Age = cut(age, c(17, 24, 29, 34, 39, 44, 49, 59, Inf),
+                   labels = c("18–24", "25–29", "30–34", "35–39", "40–44", "45–49", "50–59", "60 and over"))) |>
+  group_by(Age) |>
+  summarise(n = sum(n_raw), w = sum(n_raked), .groups = "drop") |>
+  mutate(`Respondents` = n0(n), `Share (%)` = p1(n / sum(n)), `Weighted share (%)` = p1(w / sum(w))) |>
+  select(Age, Respondents, `Share (%)`, `Weighted share (%)`) |>
+  kable(align = "lrrr")
+```
+
+```{=typst}
+#pagebreak(weak: true)
+```
+
+## A.6 Countries of destination {#app-a6}
+
+```{r}
+#| label: tbl-dest
+#| tbl-cap: !expr cap_dest
+#| tbl-colwidths: [32, 18, 32, 18]
+
+#' Countries with their counts in one period, most frequent first (ties in
+#' alphabetical order). `col` is the column of first_destinations.csv to
+#' show; countries with fewer than DEST_MIN (three) and answers that do not
+#' name a country are left out.
+dest_block <- function(col) {
+  dest |> filter(.data[[col]] >= DEST_MIN, !country %in% DEST_UNNAMED) |> arrange(desc(.data[[col]]), country) |>
+    transmute(country, n = as.character(.data[[col]]))
+}
+pre  <- dest_block("n_2016_21_year_by_year")   # moves before the war
+post <- dest_block("n_2022_23_outcome")        # emigrants of 2022-23
+stopifnot(sum(dest$n_2022_23_outcome) == res$n_emigrants_outcome)
+
+# The two lists stand side by side, each in its own order, so a row does not
+# describe one country. The shorter list is filled up with empty cells.
+#' Lengthen a block to `n` rows with empty cells.
+pad <- function(d, n) bind_rows(d, tibble(country = rep("", n - nrow(d)), n = ""))
+n_rows <- max(nrow(pre), nrow(post))
+bind_cols(pad(pre, n_rows), setNames(pad(post, n_rows), c("country2", "n2"))) |>
+  kable(col.names = c("2016–2021", "Moves", "2022–2023", "Emigrants"), align = "lrlr")
+```
+
+```{=typst}
+#pagebreak(weak: true)
+// The tables of Section B are numbered B1, ... (see the note at the top).
+#counter(figure.where(kind: "quarto-float-tbl")).update(0)
+#set figure(numbering: (..nums) => "B" + str(nums.pos().first()))
+```
+
+# B. Emigrants and stayers {#app-b}
+
+```{r}
+#| label: tbl-comp
+#| tbl-cap: !expr cap_comp
+#| tbl-colwidths: [26, 26, 18, 18, 12]
+
+cell <- function(s, lo, hi) ifelse(is.na(lo), ifelse(s == 0, "–", p1(s)), est_ci(100 * s, 100 * lo, 100 * hi, 1))
+# Four categories are named in shorthand in the results file
+# (composition_shares.csv); the table prints them in full. Stop if the
+# results file renames one of them, so that no label is silently left raw.
+CATEGORY_LABELS <- c("50k+ rub" = "50,000 roubles or more", "less than 50k rub" = "Less than 50,000 roubles",
+                     "Bottom (<= 20th pct)" = "Bottom (≤ 20th percentile)",
+                     "Top (>= 80th pct)" = "Top (≥ 80th percentile)")
+stopifnot(all(names(CATEGORY_LABELS) %in% comp$category))
+#' A category as printed: its full name, starting with a capital letter.
+tidy_category <- function(x) sub("^(\\w)", "\\U\\1", coalesce(unname(CATEGORY_LABELS[x]), x), perl = TRUE)
+comp |> filter(a_priori) |>
+  mutate(cell = cell(share, ci_lower, ci_upper)) |>
+  select(variable_order, variable_label, category, group, cell, n_valid) |>
+  pivot_wider(names_from = group, values_from = c(cell, n_valid)) |>
+  arrange(variable_order) |>
+  group_by(variable_label) |>
+  mutate(Characteristic = ifelse(row_number() == 1, en_dash(variable_label), "")) |>
+  ungroup() |>
+  transmute(Characteristic, Category = tidy_category(category), `Emigrants (%)` = cell_Emigrant, `Stayers (%)` = cell_Stayer,
+            N = paste0(n_valid_Emigrant, "; ", n0(n_valid_Stayer))) |>
+  kable(align = "llccc")
+```
+
+Shares are among respondents with a valid answer; 'do not know' (parents' education) and 'hard to say' (readiness to move) are treated as missing. The top-100 and top-50 universities are those of the Interfax National University Ranking for 2020 [@HttpsWwwinterfaxrussiaruAcademia]; the names that respondents typed in between 2016 and 2021 were converted into official names by a language model and matched to the ranking by fixed rules. Occupation is that of the current job or, for respondents on parental leave, of the job held before the leave. Work in the army, police or security services is the respondent's own answer on the industry of their job in 2021.
+
+```{=typst}
+#pagebreak(weak: true)
+// The tables of Section C are numbered C1, C2, ... (see the note at the
+// top). The first line starts the count of tables again from zero; the
+// second puts "C" before the number. Both apply to the end of the document.
+#counter(figure.where(kind: "quarto-float-tbl")).update(0)
+#set figure(numbering: (..nums) => "C" + str(nums.pos().first()))
+```
+
+# C. Prediction: the REFORMS checklist {#app-c}
+
+This section answers the 32 items of the REFORMS checklist [@kapoorREFORMSConsensusbasedRecommendations2024]. The repository holds the full documentation of the analysis.
+
+## C.1 Study goals
+
+**1a. Population.** The cohort that attended the eighth grade of Russian schools in 2011 (born mostly in 1996) and lived in Russia in 2021. The outcome is emigration in 2022 or 2023.
+
+**1b. Motivation for the population.** The TrEC panel starts from a probability sample, follows its members abroad and offers a rich longitudinal data set. It can also be merged with TIMSS 2011 and PISA 2012 data.
+
+**1c. Motivation for machine learning.** The questions require out-of-sample prediction from many predictors: with `r n0(n_pool)` predictors and `r res$n_emigrants_outcome` emigrants, the in-sample fit of a conventional regression would be uninformative. Prediction serves description; there is no causal claim, and no model is meant to be deployed.
+
+## C.2 Computational reproducibility
+
+**2a. Data.** The TrEC panel (waves 1–12, 2011–2023), linked to the Russian sample of TIMSS 2011 and to PISA 2012, which the panel members took as an additional sample in Russia. The TIMSS data are public. The PISA data of the additional sample are not public: they are distributed with the TrEC data, which are proprietary and have no DOI and can be requested from HSE University (<https://trec.hse.ru/en/data>).
+
+**2b. Code.** The scripts, the numerical results and the documentation are available in a public GitHub repository: <https://github.com/abessudnov/ruEmigrationPublic>
+
+**2c. Computing infrastructure.** The models were fitted on one laptop (`r hw("Processor")`, `r hw("Memory")` of memory, `r hw("Workers used")` parallel workers) under `r hw("Running under")`, with R `r r_version` and the packages glmnet `r pkg_version("glmnet")`, ranger `r pkg_version("ranger")` and survey `r pkg_version("survey")`.
+
+**2d. README.** `README.md` in the repository gives the order of the scripts and the commands that run them.
+
+**2e. Reproduction script.** `run_pipeline.sh` runs the whole analysis in order, except the coding of universities and occupations by a language model, whose saved output is used (a rerun would not return identical results). Random numbers are seeded.
+
+## C.3 Data quality
+
+**3a. Sources and timing.** TIMSS 2011, PISA 2012 and waves 1–10 of TrEC (2011 to autumn 2021). Waves 11 and 12 supply the outcome only. There is no separate dataset for evaluation (item 5c).
+
+**3b. Sampling frame.** The Russian TIMSS 2011 sample of eighth-grade classes: `r n0(res$attrition$n_total[1])` pupils in 210 schools in 42 regions (Section A.1).
+
+**3c. Suitability of the data.** Emigrants and stayers were measured in the same way before the war, and emigrants were followed abroad. Standardised test scores at ages 14–16 are available for nearly all respondents.
+
+**3d. Outcome.** A respondent is defined as an emigrant if they lived in Russia in 2021 (wave 10) and were recorded abroad at the interview of 2022 or 2023 (waves 11 and 12). They are defined as a stayer if they lived in Russia in 2021 and were not recorded abroad in either 2022 or 2023. Where residence in 2021 is missing, I use the 2020 wave as the baseline. I exclude from the analysis respondents who were already abroad or were not interviewed in 2020 or 2021, and those who were not recorded abroad in 2022 and whose residence in 2023 is unknown. A respondent who reported living in another country is counted as abroad whether or not the country was named, unless the answer names a place in Russia. One respondent recorded in 2023 in occupied Ukrainian territory, presumably on military service, is counted as not having emigrated. Of the `r n0(res$n_outcome_valid_all)` respondents with a defined outcome, `r res$n_emigrants_outcome` (`r p1(prev)`%) emigrated.
+
+```{r}
+#| include: false
+# Item 3e says that the respondents without a wave-12 weight are all
+# emigrants; stop if that is no longer so.
+n_no_weight <- res$n_outcome_valid_all - res$n_analytic
+stopifnot(n_no_weight == res$n_emigrants_outcome - res$n_emigrants_w12)
+```
+
+**3e. Sample size.** `r n0(res$n_outcome_valid_all)` respondents, of whom `r res$n_emigrants_outcome` are emigrants. Of the emigrants, `r n_no_weight` have no wave-12 weight, so the weighted measures rest on `r n0(res$n_analytic)` respondents and `r res$n_emigrants_w12` emigrants.
+
+**3f. Missing data.** @tbl-miss gives the share of missing values among the predictors. They arise because a respondent did not take part in a wave or was not asked a question (the PISA questionnaire was given in rotated forms, and many TrEC questions depend on earlier answers); a model that knows only in which waves a respondent took part predicts at about chance (@tbl-perf-u). A missing answer on a categorical predictor is a category of its own (item 4c). A model that knows only for which predictors each respondent has an answer predicts `r f1(pv("availability", "lift"))` times better than chance, against `r f1(pv("M4", "lift"))` times for the full model. @tbl-missreg shows the missing values on the nine predictors of the conventional regression and the regression with indicators for them.
+
+```{r}
+#| label: tbl-miss
+#| tbl-cap: !expr cap_miss
+#| tbl-colwidths: [36, 16, 16, 16, 16]
+
+STAGES <- c(B1 = "Family background", B2 = "Test scores", B3 = "School years, to 2014",
+            B4 = "Adult life, 2015–2021", all = "All predictors")
+miss |> mutate(block = factor(block, names(STAGES))) |> arrange(block) |>
+  transmute(`Stage of life` = STAGES[as.character(block)], Predictors = n0(n_predictors),
+            `All (%)` = p1(share_missing), `Emigrants (%)` = p1(share_missing_emigrants),
+            `Stayers (%)` = p1(share_missing_stayers)) |>
+  kable(align = "lrrrr")
+```
+
+```{r}
+#| label: tbl-missreg
+#| tbl-cap: !expr cap_missreg
+#| tbl-colwidths: [34, 12, 18, 18, 18]
+
+mi <- regc |> filter(model == "a_priori_missind", spec == "weighted_pv_combined")
+cc <- regc |> filter(model == "a_priori_complete", spec == "weighted_pv_combined")
+cf <- function(d, t) { r <- d[d$term == t, ]; if (!nrow(r) || abs(r$coef) > 10) "" else sprintf("%s (%s)", f2(r$coef), f2(r$se)) }
+tibble(term = regm$term, Predictor = regm$label,
+       `Missing (%)` = p1(regm$share_missing_weighted_sample)) |>
+  rowwise() |>
+  mutate(`Coefficient` = cf(mi, term), `Coefficient of the missing-value indicator` = cf(mi, paste0("miss_", term)),
+         `Complete cases` = cf(cc, term)) |>
+  ungroup() |>
+  select(Predictor, `Missing (%)`, Coefficient, `Coefficient of the missing-value indicator`, `Complete cases`) |>
+  kable(align = "lcccc")
+```
+
+**3g. Representativeness.** The frame is a probability sample of the cohort. The main threat is attrition (@tbl-attrition); every measure is reported without and with the longitudinal weights (@tbl-perf-u and @tbl-perf-w).
+
+## C.4 Data preprocessing
+
+**4a. Excluded respondents.** I exclude from the analysis respondents who were already abroad or were not interviewed in 2020 or 2021, and those who were not recorded abroad in 2022 and whose residence in 2023 is unknown. No respondent is dropped for missing predictors.
+
+**4b. Impossible or corrupt records.** Labelled codes for answers that were not given (in PISA, 9997, 9998 and 9999) were set to missing. 'Do not know' and 'hard to say' were kept as categories of categorical predictors, and set to missing on continuous predictors and in the nine-predictor regression. The records were not otherwise screened for implausible values.
+
+**4c. Transformations.** @tbl-curation shows how rules that never use the outcome reduced the candidate predictors to those kept in the model. A language model assigned every predictor a stage of life and a group of variables from the codebook labels. Three steps are learned within the training folds only: missing values of continuous predictors are replaced by the median, categories with fewer than 20 respondents are merged, and the strength of the penalty is tuned. A missing answer on a categorical predictor is a category of its own.
+
+```{r}
+#| label: tbl-curation
+#| tbl-cap: "Candidate predictors and the predictors kept, by stage of life, with the number removed by each rule. Rules were applied in the order shown and never used the outcome."
+#| tbl-colwidths: [40, 12, 12, 12, 12, 12]
+
+RULE_LABELS <- c(R1_items_to_scores = "Individual test item (scores kept)",
+                 R1_pv_collapse = "Plausible value (mean kept)",
+                 R1_benchmark_level = "TIMSS benchmark level (scores kept)",
+                 R1_derived_over_raw = "Raw input of a derived variable",
+                 R2_identifier = "Identifier",
+                 R2_high_cardinality = "More than 15 categories",
+                 R3_low_coverage = "Observed for under 60%",
+                 R3_nzv = "Nearly constant",
+                 R3_near_duplicate = "Near-copy of a continuous predictor",
+                 R3_duplicate_categorical = "Duplicate of a categorical predictor")
+ord <- c("fixed_background", "timss_pisa_scores", "before_age_18", "after_age_18")
+top <- blocks |> mutate(group = factor(group, ord)) |> arrange(group)
+rows <- bind_rows(
+  tibble(Rule = "Candidates", !!!setNames(as.list(top$before), ord), total = sum(top$before)),
+  rules |> mutate(rule = factor(rule, names(RULE_LABELS))) |> arrange(rule) |>
+    transmute(Rule = paste0("− ", RULE_LABELS[as.character(rule)]), fixed_background, timss_pisa_scores,
+              before_age_18, after_age_18, total),
+  tibble(Rule = "Kept", !!!setNames(as.list(top$kept), ord), total = sum(top$kept)))
+# Checks: every rule has a label, and in every column the candidates less
+# the removals equal the number kept.
+stopifnot(all(rules$rule %in% names(RULE_LABELS)),
+          all(sapply(rows[-1], function(x) x[1] - sum(x[-c(1, length(x))]) == x[length(x)])))
+rows |> mutate(across(-Rule, n0)) |>
+  kable(col.names = c("", "Family background", "Test scores", "School years", "Adult life", "All"), align = "lrrrrr")
+```
+
+## C.5 Modelling
+
+```{r}
+#| include: false
+# The table of models names the four predictors that the backward elimination
+# on the BIC keeps in the whole sample; stop if the results change.
+bic_kept <- c("bench_move_abroad", "bench_english", "bench_prof_isco2", "bench_moscow_spb")
+stopifnot(setequal(regc$term[regc$model == "bic_reduced" & regc$spec == "unweighted"],
+                   c("(Intercept)", bic_kept)))
+```
+
+**5a. Models.** @tbl-models lists every model fitted. In the cross-validation all are fitted without survey weights, which are added only at evaluation; the regressions fitted to the whole sample (@tbl-missreg) are weighted.
+
+| Model | Predictors | Type |
+|:------|:-----------|:--------------|
+| M1–M4 | Stages of life added cumulatively: `r npred("M1")`, `r npred("M2")`, `r npred("M3")` and `r npred("M4")` predictors | Logistic regression with elastic-net regularisation|
+| M2 with state examinations | Family background, test scores and state examinations (`r npred("M2_alt")`) | As above |
+| One model per group of variables (`r length(unique(cons$subgroup))` groups) | The items of the group | As above |
+| Participation in waves only | Whether the respondent took part in PISA and in each TrEC wave to 2021, and the number of waves missed (`r npred("participation")`) | As above |
+| Which questions were answered, only | For every predictor of M4, whether the respondent has an answer | As above |
+| M1–M3 without items reported in 2015–2021 | As M1–M3, less the predictors of the first and third stages that come from the waves of 2015–2021: `r npred("M1_early")`, `r npred("M2_early")` and `r npred("M3_early")` predictors | As above |
+| Random forest | All `r npred("forest")` | Probability forest of 2,000 trees, no split of a node with fewer than 15 respondents, emigrants drawn into the trees more often, in the ratio of stayers to emigrants |
+| Logistic regression, nine predictors | Sex, the TIMSS mathematics score, residence in Moscow or St Petersburg, a professional occupation, a university degree, readiness to move abroad, advanced or fluent English, being married and having children; chosen on theoretical grounds before the machine learning models were fitted | Logistic regression without a penalty |
+| Logistic regression, BIC-reduced | Those of the nine that survive the elimination; in the whole sample, four: readiness to move abroad, advanced or fluent English, a professional occupation and residence in Moscow or St Petersburg | Backward elimination on the BIC, repeated in every training set |
+| Logistic regression with missing-value indicators | The nine and indicators for their missing values | Logistic regression without a penalty|
+
+: The models fitted, with their predictors. {#tbl-models tbl-colwidths="[27,33,40]"}
+
+**5b. Justification of the models.** The elastic net suits many strongly correlated predictors with few events; the random forest checks for non-linear relationships and interactions; the conventional regression is what a social scientist would specify from the literature on migration.
+
+```{r}
+#| include: false
+# Item 5c says how many emigrants every fold holds: the range over all folds
+# and repetitions, which must not be wider than one (an even spread).
+fold_range <- range(folds$emigrants)
+stopifnot(diff(fold_range) <= 1)
+fold_words <- c("eight", "nine", "ten")[fold_range - 7]
+fold_text <- if (diff(fold_range) == 0) fold_words[1] else paste(fold_words, collapse = " or ")
+```
+
+**5c. Evaluation.** Fifty repetitions of ten-fold cross-validation with whole schools within folds: each fold is predicted by a model fitted to the other nine. Schools with emigrants are dealt into the folds first, so that every fold holds `r fold_text` emigrants. All models use the same folds, so the comparisons between them are paired.
+
+```{r}
+#| include: false
+# Item 5d says that the random forest performs similarly to the main model:
+# the interval of the difference in PR-AUC includes zero. Stop if not.
+stopifnot(dv("M4 - forest", "pr_auc", "ci_lower") < 0, dv("M4 - forest", "pr_auc", "ci_upper") > 0)
+```
+
+**5d. Model selection.** No model was selected on its performance. Penalised elastic net logistic regression was specified as the main model in advance, with the random forest as a check; the two perform similarly (@tbl-diff).
+
+**5e. Tuning.** Only the strength of the penalty is tuned: by five-fold cross-validation inside each training set, with whole schools in the inner folds, as the value with the lowest binomial deviance among 30. @tbl-robust gives the results with a more cautious choice.
+
+**5f. Baselines.** There are three: chance (a PR-AUC equal to the share of emigrants, a ROC-AUC of 0.50 and a tenth of the emigrants in the top tenth), the conventional regression with nine predictors, and, for each stage of life, the model with the stages before it.
+
+## C.6 Data leakage
+
+**6a. Separation of training and held-out data.** Every step that depends on the data (item 4c) is learned within the training folds. The rules of @tbl-curation are applied once to the whole sample, but they never use the outcome.
+
+**6b. Dependence between training and held-out data.** Classmates share a school, and the predictors that describe a school are identical for all its pupils, so whole schools are kept on one side of every split, in the outer and in the inner folds. @tbl-robust shows the results when the folds ignore schools.
+
+```{r}
+#| label: tbl-robust
+#| tbl-cap: "The four cumulative logistic regressions with elastic-net regularisation under alternative designs (unweighted, 95% intervals). The main design keeps whole schools within folds and chooses the penalty with the lowest cross-validated deviance. 'Cautious penalty' uses the strongest penalty within one standard error of the best. 'Folds ignoring schools' assigns respondents to folds individually (ten repetitions). 'Leave one emigrant out' uses as many folds as there are emigrants."
+#| tbl-colwidths: [24, 28, 16, 16, 16]
+
+ladder <- c("M1", "M2", "M3", "M4")
+designs <- c(main = "Main design", main_1se = "Cautious penalty",
+             ungrouped = "Folds ignoring schools", loeo = "Leave one emigrant out")
+map_dfr(names(designs), function(d)
+  perf_table(d, "unweighted", ladder, c("pr_auc", "roc_auc", "recall_top10")) |>
+    mutate(Design = c(designs[[d]], rep("", 3)), .before = 1)) |>
+  kable(align = "llccc")
+```
+
+**6c. Legitimacy of the predictors.** Nothing measured in 2022 or later is among the predictors. Survey weights and design variables are excluded (the wave-12 weight reflects the probability of responding in 2022–2023). Intentions to move, places of residence and earlier moves recorded before the war are kept.
+
+## C.7 Metrics and uncertainty
+
+**7a. Measures.** The PR-AUC, also as a multiple of its chance level; the ROC-AUC; and recall for the tenth of respondents with the highest predicted probabilities. Precision and the F1 score for that tenth are in the paper (@tbl-ml). No measure uses a threshold of 0.5. The weighted measures (@tbl-perf-w) lead to the same conclusions as the unweighted ones (@tbl-perf-u): the weighted PR-AUCs are lower because their chance level, the weighted share of emigrants, is lower. @tbl-allcons and @tbl-items give the measures for every group of variables and for the items that the full model keeps most often.
+
+```{r}
+#| label: tbl-perf-u
+#| tbl-cap: !expr cap_perf_u
+#| tbl-colwidths: [36, 17, 15, 16, 16]
+
+all_models <- c("M1", "M2", "M3", "M4", "M2_alt", "M1_early", "M2_early", "M3_early", "forest",
+                "bench_full", "bench_reduced", "bench_missind", "participation", "availability")
+kable(perf_table("main", "unweighted", all_models), align = "lcccc")
+```
+
+```{r}
+#| label: tbl-perf-w
+#| tbl-cap: !expr cap_perf_w
+#| tbl-colwidths: [36, 17, 15, 16, 16]
+
+kable(perf_table("main", "weighted", all_models), align = "lcccc")
+```
+
+```{r}
+#| label: tbl-allcons
+#| tbl-cap: !expr cap_allcons
+#| tbl-colwidths: [31, 9, 10, 11, 21, 18]
+
+cw <- cons |> filter(weighting == "unweighted", measure %in% c("lift", "recall_top10", "pr_auc")) |>
+  mutate(cell = mapply(est_ci, estimate, ci_lower, ci_upper, DIGITS[measure])) |>
+  select(subgroup, n_items, share_fits_any, share_fits_chance, measure, cell, estimate) |>
+  pivot_wider(names_from = measure, values_from = c(cell, estimate))
+cw |> arrange(desc(estimate_pr_auc)) |>
+  # why cons_label: the readable names of the groups, as in Table 4 of the
+  # paper (defined once, in paper_setup.R)
+  transmute(`Variable group` = unname(cons_label[subgroup]), Items = n_items,
+            `Kept (%)` = p0(share_fits_any), `By chance (%)` = p0(share_fits_chance),
+            `PR-AUC, multiple of chance` = cell_lift, `Recall, top tenth` = cell_recall_top10) |>
+  kable(align = "lccccc")
+```
+
+```{r}
+#| label: tbl-items
+#| tbl-cap: !expr cap_items
+#| tbl-colwidths: [42, 20, 8, 15, 15]
+
+# Three of the fifteen items have a codebook label that a reader cannot
+# follow (an abbreviation of PISA, or a label that starts with the variable
+# name); they are reworded here, by variable name.
+ITEM_LABELS <- c(pvmean_MACQ = "PISA mathematics score, quantity", pvmean_SCIE = "PISA science score",
+                 aS9_5 = "Number of bathrooms")
+uni |> filter(weighting == "unweighted", measure %in% c("lift", "roc_auc"), rank <= 15) |>
+  mutate(label = coalesce(unname(ITEM_LABELS[variable]), label)) |>
+  mutate(cell = mapply(est_ci, estimate, ci_lower, ci_upper, DIGITS[measure]), measure = MEASURE_LABELS[measure]) |>
+  select(rank, label, subgroup, selection_freq, measure, cell) |>
+  pivot_wider(names_from = measure, values_from = cell) |>
+  arrange(rank) |>
+  transmute(Item = ifelse(nchar(label) > 75, paste0(substr(label, 1, 72), "..."), label),
+            `Variable group` = unname(cons_label[subgroup]), `Kept (%)` = p0(selection_freq),
+            `PR-AUC, multiple of chance`, `ROC-AUC`) |>
+  kable(align = "llccc")
+```
+
+**7b. Uncertainty.** Percentile intervals (95%) from 2,000 resamples: of schools for the unweighted measures, and of replicate weights (rescaled bootstrap) for the weighted ones. The resamples are the same for every model, so a difference between two models is computed on identical samples (@tbl-diff). The intervals take the out-of-fold predictions as given and are too narrow [@batesCrossValidationWhatDoes2023].
+
+```{r}
+#| label: tbl-diff
+#| tbl-cap: "Paired differences between models in out-of-sample performance (unweighted; M1–M4 are the logistic regressions with elastic-net regularisation that add stages of life cumulatively). Each difference is computed on the same 2,000 resamples of schools; brackets hold 95% intervals."
+#| tbl-colwidths: [40, 20, 20, 20]
+
+contrasts <- c("M2 - M1" = "M2 − M1 (test scores)", "M3 - M2" = "M3 − M2 (school years)",
+               "M4 - M3" = "M4 − M3 (adult life)", "M4 - bench_full" = "M4 − nine-predictor regression",
+               "M4 - bench_reduced" = "M4 − BIC-reduced regression", "M4 - forest" = "M4 − random forest",
+               "M1 - M1_early" = "M1 − M1 without items reported in 2015–2021",
+               "M2 - M2_early" = "M2 − M2 without items reported in 2015–2021",
+               "M3 - M3_early" = "M3 − M3 without items reported in 2015–2021",
+               "availability - participation" = "Questions answered − participation in waves",
+               "M4 - availability" = "M4 − questions answered")
+tibble(Difference = unname(contrasts),
+       `PR-AUC` = sapply(names(contrasts), dc, "pr_auc"),
+       `ROC-AUC` = sapply(names(contrasts), dc, "roc_auc"),
+       `Recall, top tenth` = sapply(names(contrasts), dc, "recall_top10")) |>
+  kable(align = "lccc")
+```
+
+**7c. Statistical tests.** The measures are reported with confidence intervals and without $p$-values. A difference between two models is described as distinguishable from zero when its 95% interval excludes zero. The regressions fitted to the whole sample (@tbl-reg) report $t$ tests with design-based standard errors.
+
+## C.8 Generalisability and limitations
+
+**8a. External validity.** No second sample exists on which the models could be tested. The cross-validated measures estimate how well the models would predict for other members of the same cohort.
+
+**8b. Where the findings may not hold.** The models describe one cohort, aged 25–26 in 2022, and selection may differ at other ages and in other periods. With `r res$n_emigrants_outcome` emigrants the confidence intervals are wide. The gain from each stage depends on the order of entry ([Section 7](#paper-sec-7)). The groups of variables are one division of the questionnaire among several possible divisions.
+
