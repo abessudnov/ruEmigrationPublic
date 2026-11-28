@@ -1,6 +1,8 @@
 # ruEmigrationPublic
 
-This repository provides materials and replication code for Alexey Bessudnov, "Estimating the Size and Selectivity of Emigration from Russia in 2022–2023".
+This repository provides materials and replication code for the paper:
+
+Bessudnov, A. (2026). Estimating the size and selectivity of emigration from Russia in 2022–2023. *SocArXiv*. <https://doi.org/10.31235/osf.io/yvjf6_v1>
 
 ## Contents
 
